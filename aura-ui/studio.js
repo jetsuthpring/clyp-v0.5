@@ -1,4 +1,4 @@
-// Clyp front end. Plain JS, no build step. Talks only to the local server (server.js).
+// Edit Studio front end. Plain JS, no build step. Talks only to the local server (server.js).
 // The app collects decisions; Claude does the editing. Every "Next" writes a handoff that wakes Claude.
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 { const ap = Element.prototype.append; Element.prototype.append = function (...a) { return ap.apply(this, a.filter(x => x != null && x !== false)); }; }      // an empty slot (cond ? el : null) must never print "null"
@@ -14,7 +14,7 @@ const clone = o => o == null ? o : JSON.parse(JSON.stringify(o));
 const tt = (s, v) => window.t ? window.t(s, v) : s.replace(/\{(\w+)\}/g, (m, k) => (v && k in v ? v[k] : m));
 const poss = n => /s$/i.test(n) ? n + "'" : n + "'s";            // "Instagram's buttons", "Shorts' buttons"
 // what to tell the creator when a request fails: a stopped app reads very differently from a refused request
-const errText = e => { const m = String(e && e.message || e || ""); return /failed to fetch|networkerror|load failed|network/i.test(m) ? "Couldn't reach the Studio. In Claude, say “open Clyp” to restart it." : "That didn't work: " + m; };
+const errText = e => { const m = String(e && e.message || e || ""); return /failed to fetch|networkerror|load failed|network/i.test(m) ? "Couldn't reach the Studio. In Claude, say “open my edit studio” to restart it." : "That didn't work: " + m; };
 // one press at a time: the button stays disabled (showing what it's doing) until its request is back; errors become a toast
 async function busy(btn, label, fn, restore) {           // restore: give the button back afterwards even when it worked (nothing redraws it)
   if (btn && btn.disabled) return false; const old = btn && btn.textContent;
@@ -36,11 +36,11 @@ const NEXT_NAME = { cut: "rough cut", hook: "hook", look: "the look", visuals: "
 const BEFORE_PREVIEW = STAGES.map(s => s[0]).slice(0, STAGES.findIndex(s => s[0] === "preview"));
 // where Next on this stage leads: the next stage that isn't done yet (Claude finishes Visuals with nothing to swap, and Faces
 // with only you on camera, on its own), or the build when only the preview is left. null = this stage has no Next.
-// Short-form styles (catalog kind "reel" or "caption") have no Faces step (the owner 2026-11-13: "remove this face section from shortform"):
+// Short-form styles (catalog kind "reel" or "caption") have no Faces step (Jet 2026-11-13: "remove this face section from shortform"):
 // the main face stays in frame, nobody is hidden, and the build never waits on it. Caption templates are short-form too
 // (2026-11-16, the six-step flow: Style, Rough cut, Hook, The look, Visuals, Preview & export).
 const facesHidden = () => { try { return !!CAT && ["reel", "caption"].includes(styleOf().kind); } catch { return false; } };
-const shownStages = () => STAGES.filter(s => s[0] !== "more" && s[0] !== "hook" && !(s[0] === "faces" && facesHidden()));     // Hook is a tab of The look (the owner 2026-12-13), not a step of its own     // the owner 2026-11-13: "More from this video" left the step bar: step 6's buttons and the sidebar pages open it
+const shownStages = () => STAGES.filter(s => s[0] !== "more" && s[0] !== "hook" && !(s[0] === "faces" && facesHidden()));     // Hook is a tab of The look (Jet 2026-12-13), not a step of its own     // Jet 2026-11-13: "More from this video" left the step bar: step 6's buttons and the sidebar pages open it
 // the status line under a working stage (clyp-job.js) says which step of the edit it is: "Step 3 of 6 · Hook" on the open video
 // (the same numbers as the step bar), the stage's name alone on a card
 window.clypStageStep = (id, s) => { const n = (STAGES.find(x => x[0] === s) || [0, ""])[1]; if (!n) return ""; if (!P || P.id !== id) return tt(n);
@@ -137,7 +137,7 @@ async function boot() {
   } catch (e) {                                                                // never a blank page: say what broke and how to get going again
     const v = $("#view"); v.innerHTML = "";
     v.append(h("div", { class: "wrap" }, h("div", { class: "banner bad" }, h("div", { class: "grow" }, h("b", {}, "The Studio couldn't load."),
-      h("div", { class: "small" }, String(e && e.message || e)), h("div", { class: "small muted" }, "In Claude, say “open Clyp” to restart it, then press Try again.")),
+      h("div", { class: "small" }, String(e && e.message || e)), h("div", { class: "small muted" }, "In Claude, say “open my edit studio” to restart it, then press Try again.")),
       h("button", { class: "btn sm", onclick: () => location.reload() }, "Try again"))));
   }
 }
@@ -203,7 +203,7 @@ async function poll() {
       else if (s !== sig || (onPv && pvKey !== window._pvKey) || ((csChanged || (volOf(d) !== volSig && !liveOnly())) && claudeDep())) { window._pvKey = pvKey; window._barKey = barKey; volSig = volOf(d); const first = !P || P.id !== d.id, notes = P && P._notesDirty ? P.notes : null; P = d; if (first) { CH = d.choices || {}; seedCapFrom(); } if (notes) { P.notes = notes; P._notesDirty = true; } sig = s; render(true); }
       else if (csChanged || volOf(d) !== volSig) { volSig = volOf(d); P = { ...d, choices: P.choices, notes: P.notes, _notesDirty: P._notesDirty }; chrome(); liveProgs(); }    // progress ticks: the header light and the live bars (a redraw would wipe what's on screen)
     } else if (cur.stage === "home") renderHome(true);
-  } catch (e) { console.error("Clyp:", e); }                               // a page that failed to draw: the Studio is still running, the next round tries again
+  } catch (e) { console.error("Edit Studio:", e); }                               // a page that failed to draw: the Studio is still running, the next round tries again
   setTimeout(poll, 2000);
 }
 const barKeyOf = d => JSON.stringify([d.exports, d.state && d.state.stages, d.state && d.state.message]), pvKeyOf = d => JSON.stringify([d.preview, d.previewStat || null]);
@@ -233,7 +233,7 @@ const sigOf = d => JSON.stringify([d.state && { ...d.state, progress: undefined 
 function pill(c) {
   const el = $("#claudePill"); el.className = "pill " + (c.on ? "on" : c.working ? "work" : "");
   el.lastChild.textContent = c.err ? "Studio app stopped" : c.on ? "Claude is connected" : c.working ? "Claude is working" : "Claude isn't connected";
-  el.title = c.err ? "The Studio app isn't running. In Claude, say: open Clyp" : c.on ? "Claude is connected and waiting for your next step" : c.working ? "Claude is working" : "Claude isn't connected. In Claude Code, say: open Clyp";
+  el.title = c.err ? "The Studio app isn't running. In Claude, say: open my edit studio" : c.on ? "Claude is connected and waiting for your next step" : c.working ? "Claude is working" : "Claude isn't connected. In Claude Code, say: open my edit studio";
 }
 // choices save 350 ms after the last change, for the video they were made on (switching videos or closing the page sends them at once)
 const putChoices = (id, json) => api(`/api/projects/${id}/choices`, { method: "PUT", body: json });
@@ -370,7 +370,7 @@ function chrome() {
   if (nextTarget(st) && !readOnly(st)) { nb.textContent = NEXT_BUSY ? "Sending…" : nextTarget(st) === "preview" && buildSent() ? (rerendering() ? "Rendering the final…" : "Building your preview…") : nextLabel(st) + " →"; nb.classList.remove("hidden"); }      // a finished edit's locked stages have no Next
   else nb.classList.add("hidden");
   const why = NEXT_BUSY ? "" : nextBlock(st); nb.disabled = NEXT_BUSY || !!why; nb.title = why || "Shortcut: ⌘↩";
-  // "Build my preview" beside Next (the owner 2026-11-21: "either i go step by step or just click directly build my preview cuz sometime
+  // "Build my preview" beside Next (Jet 2026-11-21: "either i go step by step or just click directly build my preview cuz sometime
   // i want speed"): on every stage before the preview, only before anything is built (never while a preview or the final renders,
   // or once it's made), and not where Next already builds (only the preview is left) or on a finished edit's locked stages
   const sb = $("#skipBtn"), sWhy = NEXT_BUSY ? "" : skipBlock();
@@ -457,12 +457,12 @@ function styleBlock() {
 }
 // long-form styles (16:9 YouTube edits) have no text hook, no phone buttons and no trial reels. A saved style follows the style it was made from.
 const isLong = (s = styleOf()) => { const b = (s && s.mine && CAT.styles.find(x => x.id === s.base)) || s || {}; return b.kind === "long" || b.aspect === "16:9" || (s || {}).aspect === "16:9"; };
-// AURAi (the owner 2026-11-08): the edit's FRAME, the same rule as scripts/edit_frame.py. A long-form style is 16:9; so is horizontal footage on a
+// AURAi (Jet 2026-11-08): the edit's FRAME, the same rule as scripts/edit_frame.py. A long-form style is 16:9; so is horizontal footage on a
 // short-form template that edits wide (catalog "wideFootage"): that edit keeps its hook, layouts and captions, on a 16:9 canvas, nothing on black bars
 const isWideReel = (s = styleOf()) => { const b = (s && s.mine && CAT.styles.find(x => x.id === s.base)) || s || {}; return !isLong(s) && !!b.wideFootage && (b.kind === "reel" || b.kind === "caption" || !b.kind) && !!(P && P.media && P.media.aspect === "16:9"); };
-// AURAi (the owner 2026-11-08: "for those horizontal video, text should be a bit more smaller"): a wide reel's text is 0.7 of the 9:16 size, as the engine renders it
+// AURAi (Jet 2026-11-08: "for those horizontal video, text should be a bit more smaller"): a wide reel's text is 0.7 of the 9:16 size, as the engine renders it
 const WTXT = () => isWideReel() ? 0.7 : 1;
-// a long-form style with a 9:16 build (catalog "tallFootage") keeps vertical footage vertical (the owner 2026-11-27: "if its vertical, keep it vertical")
+// a long-form style with a 9:16 build (catalog "tallFootage") keeps vertical footage vertical (Jet 2026-11-27: "if its vertical, keep it vertical")
 const isTallLong = (s = styleOf()) => { const b = (s && s.mine && CAT.styles.find(x => x.id === s.base)) || s || {}; return isLong(s) && !!b.tallFootage && !!(P && P.media && P.media.aspect === "9:16"); };
 const isWide = (s = styleOf()) => (isLong(s) && !isTallLong(s)) || isWideReel(s);
 
@@ -561,7 +561,7 @@ function mixCard() {
 }
 
 // ---------------------------------------------------------------- actions
-// The rough cut changed after it was locked (words, pauses or timeline cuts, the owner 2026-12-16: "make sure all the changes I make on
+// The rough cut changed after it was locked (words, pauses or timeline cuts, Jet 2026-12-16: "make sure all the changes I make on
 // the transcript and also on the timeline ... get picked up if I click Next, for all templates"): the next press of any stage
 // carries recut: true and the skill locks the cut again first (studio_cut.py --final, footage, cut-clock timings). Taken once.
 const takeRecut = st => { if (!CH.cutDirty) return {}; delete CH.cutDirty; return st === "cut" ? {} : { recut: true }; };
@@ -581,7 +581,7 @@ async function next() {
 }
 async function skip() {
   const sb = $("#skipBtn"), id = cur.id; if (sb.disabled || NEXT_BUSY) return;
-  const why = skipBlock(); if (why) return toast(why, 5000);           // one press, no "press again": the owner uses it for speed
+  const why = skipBlock(); if (why) return toast(why, 5000);           // one press, no "press again": Jet uses it for speed
   if (Date.now() - stageAt < 700) return;                                 // the second click of a double-click that pressed something else
   NEXT_BUSY = true; sb.disabled = true; chrome();
   try {
@@ -610,7 +610,7 @@ function cmdEnter() {
   next();
 }
 // Preview & export: a button just clicked up here (Export, What changed…) keeps the focus, and a button presses on Space's keyup.
-// window._keys (rPreview) sends Space and Enter to the player instead, so this only stops that press (the owner 2026-11-10: "when i click enter, or space i want the video to stop")
+// window._keys (rPreview) sends Space and Enter to the player instead, so this only stops that press (Jet 2026-11-10: "when i click enter, or space i want the video to stop")
 document.addEventListener("keyup", e => { const f = document.querySelector(".rvFrame"); if (e.code === "Space" && f && f.offsetParent && !typing() && !document.querySelector(".askBg, dialog[open]")) e.preventDefault(); });
 function globalKeys(e) {
   if ((e.metaKey || e.ctrlKey) && e.key === "Enter") { e.preventDefault(); if (!e.repeat) cmdEnter(); return; }
@@ -620,7 +620,7 @@ function globalKeys(e) {
 const KEY_LIST = [
   ["Anywhere", [["⌘ ↩", "Next stage (Build my preview on the last one). On Preview & export: send your notes to Claude"], ["?", "Show these shortcuts"], ["Esc", "Close this list, a menu or an earlier preview"]]],
   ["Rough cut", [["Space / K", "Play / pause"], ["← / J", "Back 5 seconds"], ["→ / L", "Forward 5 seconds"], ["Home", "Back to the start"], ["⌘ Z", "Undo your last change to the cut"], ["⇧ ⌘ Z", "Redo"], ["Double-click a word", "Cut it or put it back"], ["⌘ B / S", "Split at the playhead"], ["Drag a clip's edge", "Cut more or put it back"], ["⌫", "Cut this part"], ["⌘ + / ⌘ −", "Zoom in / out"]]],
-  // the review player keeps AURAi's shortcuts (the owner 2026-11-10: "i want to use our old auraai shortcut list to here as well")
+  // the review player keeps AURAi's shortcuts (Jet 2026-11-10: "i want to use our old auraai shortcut list to here as well")
   ["Playback", [["Space / ↩", "Play or pause"], ["←", "Back 1 frame"], ["→", "Forward 1 frame"], ["⇧ ←", "Back 1 second"], ["⇧ →", "Forward 1 second"], ["J / K / L", "Back 5 s / pause / play"], ["O", "Switch between your edit and the original"]]],
   ["On the video", [["Click", "Pick a graphic"], ["Drag", "Move it"], ["Drag a corner", "Make it bigger or smaller"]]],
   ["Timeline", [["⌫", "Delete the selection"], ["Esc", "Clear the selection"], ["⌘ + / ⌘ −", "Zoom in / out"], ["[ / ]", "Previous / next edit"], ["⌥ + drag", "Move without snapping to cuts and words"], ["⇧ + drag", "Select a stretch on any row of the timeline"], ["⌘ B / S", "Split at the playhead"]]],
@@ -645,7 +645,7 @@ function closeMenus() {
 function closeKeys() { const k = $("#keySheet"); if (k) k.remove(); return !!k; }
 const batchBtn = () => P.project.batch ? h("button", { class: "btn sm", onclick: e => applyToBatch(e.currentTarget) }, "Use for every video in this batch") : null;
 const noClaude = () => !CLAUDE.on && !CLAUDE.working;
-const connectHint = () => h("div", { class: "banner connect", style: { maxWidth: "620px", textAlign: "left" } }, h("div", { class: "grow" }, h("b", {}, "Claude isn't connected yet, so nothing is happening."), h("div", { class: "small muted" }, "Your video is safely queued. Open a new Claude Code chat and say “open Clyp”. Claude picks it up straight away and the light at the top turns green.")));
+const connectHint = () => h("div", { class: "banner connect", style: { maxWidth: "620px", textAlign: "left" } }, h("div", { class: "grow" }, h("b", {}, "Claude isn't connected yet, so nothing is happening."), h("div", { class: "small muted" }, "Your video is safely queued. Open a new Claude Code chat and say “open my edit studio”. Claude picks it up straight away and the light at the top turns green.")));
 // a progress bar for long steps (state.json "progress" for this stage, or a job file's pct / eta_s)
 // (left: seconds left now, from etaLeft; the text counts down on its own)
 // (live: {src, k} marks a bar liveProgs() repaints in place when only the numbers move; it keeps an empty slot to fill later)
@@ -703,10 +703,10 @@ function problemBanners() {
   }
   // a question in the Claude chat (the message is often that same sentence, so it isn't repeated)
   const name = x => (STAGES.find(y => y[0] === x) || [x, x])[1], msg = P.state.message || "", ownMsg = msg && !/^Claude has a question for you/i.test(msg) ? msg : "";
-  // the owner 2026-11-12: the question is answered right here (keyframes-api.js /aurai/kf/answer), not only in the Claude chat
+  // Jet 2026-11-12: the question is answered right here (keyframes-api.js /aurai/kf/answer), not only in the Claude chat
   const chatBanner = on => {
     const stage = on || st, k = id + "/" + stage, D = (window.QA_DRAFT = window.QA_DRAFT || {}), SENT = (window.QA_SENT = window.QA_SENT || {});
-    // the owner 2026-11-13: "its not disappearing even when i answer": an answered question goes away (remembered on this computer)
+    // Jet 2026-11-13: "its not disappearing even when i answer": an answered question goes away (remembered on this computer)
     // until Claude asks something new; the step's "?" stays until Claude has read the answer.
     const hk = "clyp.qaHide." + k + "." + (ownMsg || "").length + "." + (ownMsg || "").slice(0, 40), sk = hk + ".sent";
     if (lsGet(sk) === "1") return null;
@@ -717,7 +717,7 @@ function problemBanners() {
       try { const r = await fetch(`/aurai/kf/answer/${encodeURIComponent(id)}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ stage, text }) }); if (!r.ok) throw new Error((await r.json()).error || "Couldn't send it");
         D[k] = ""; SENT[k] = 1; lsSet(sk, "1"); toast("Sent to Claude. It carries on from here.", 4500); sig = ""; try { render(); } catch { location.reload(); }
       } catch (e) { sendB.disabled = false; toast(String(e.message || e), 6000); } }, disabled: !!SENT[k] }, SENT[k] ? "Sent" : "Send to Claude");
-    // the owner 2026-11-13: "i cant click cross to remove the question": the X folds it to one slim line (remembered per question, so
+    // Jet 2026-11-13: "i cant click cross to remove the question": the X folds it to one slim line (remembered per question, so
     // the video gets the room back); the line opens it again. A new question from Claude shows in full.
     const folded = lsGet(hk) === "1";
     const redraw = () => { sig = ""; try { render(); } catch { location.reload(); } };
@@ -804,7 +804,7 @@ function lockView(root) {
 function queueBanner(q) {
   if (!q) return null;
   const txt = q.behind ? [h("b", {}, "Queued: "), `Claude is on “${q.behind.title}”${q.behind.message ? " (" + q.behind.message.replace(/…$/, "") + ")" : ""}. It picks this video up straight after.`]
-    : q.listening ? [h("b", {}, "Claude has this. "), "It's reading what you sent now."] : [h("b", {}, "Waiting for Claude. "), "Your choices are saved; Claude picks them up when it's listening again (say “open Clyp” in Claude Code)."];
+    : q.listening ? [h("b", {}, "Claude has this. "), "It's reading what you sent now."] : [h("b", {}, "Waiting for Claude. "), "Your choices are saved; Claude picks them up when it's listening again (say “open my edit studio” in Claude Code)."];
   return h("div", { class: "banner queue", style: { margin: "10px 24px 0" } }, h("div", { class: "spin" }), h("div", { class: "grow small" }, ...txt),
     q.behind ? h("a", { class: "small", href: `#/p/${q.behind.id}` }, "Go to it") : null);
 }
@@ -885,7 +885,7 @@ function renderHome(soft) {
       h("div", { class: "hint" }, trHint(tr)),
       h("div", { class: "row", style: { marginTop: "10px" } }, h("a", { href: "#/settings", class: "small" }, "All settings: language, folders, notifications →"))),
     h("div", { class: "card", style: { marginTop: "16px" } }, h("h2", {}, "Is Claude connected?"),
-      h("p", { class: "muted small", style: { margin: 0 } }, "Claude does the editing. Keep a Claude Code chat open and say ", h("b", {}, "\"open Clyp\""), ". The dot at the top turns green while it is waiting for you.")));
+      h("p", { class: "muted small", style: { margin: 0 } }, "Claude does the editing. Keep a Claude Code chat open and say ", h("b", {}, "\"open my edit studio\""), ". The dot at the top turns green while it is waiting for you.")));
   w.append(h("div", { class: "homeGrid" }, left, right)); v.append(w); fillCards($("#vcards")); if (top) v.scrollTop = top;
 }
 // settings can change outside this page (Settings in another tab, Claude in the chat): the home Transcription card reads them fresh
@@ -912,18 +912,18 @@ function cardProgs(g) { for (const p of LIST) { const el = $(`.vcard[data-id="${
 function fillCards(g) {
   g.innerHTML = "";
   if (!LIST.length) {                                                       // nothing yet: the sample is the quickest way to see how it works
-    // the sample video was the pack's own footage and was removed (the owner 2026-12-07), so there is no sample button
+    // the sample video was the pack's own footage and was removed (Jet 2026-12-07), so there is no sample button
     g.append(h("div", { class: "card emptyHome" }, h("b", {}, "No videos yet.")));   // the drop zone sits right above
     return;
   }
-  // the owner 2026-11-09: "these unfinished video should go to the gallery section as well, i want to make that video tab clean":
+  // Jet 2026-11-09: "these unfinished video should go to the gallery section as well, i want to make that video tab clean":
   // every video, in progress or finished, is a card in the Gallery (#/gallery, aurai-pages.js, its own sections); this
   // tab keeps only the way in (drop, paths, Sort my footage) and one line to the Gallery.
   const fin = LIST.filter(p => isFinishedP(p) && !p.sample), act = LIST.filter(p => !fin.includes(p));
   const go = (sec, txt) => h("a", { class: "vgal", href: "#/gallery/" + sec }, txt);
   g.append(h("div", { class: "vgalRow" }, act.length ? go("progress", `${act.length} in progress →`) : null, fin.length ? go("ready", `${fin.length} finished videos →`) : null));
 }
-// the owner 2026-12-04: "if its stop, it stop, if its progressing, show looping". A card's stage bars loop only while work on that video
+// Jet 2026-12-04: "if its stop, it stop, if its progressing, show looping". A card's stage bars loop only while work on that video
 // is really moving, never just because its state.json still says "working" (a stale stage pulsed forever before):
 //  - files moved in the last 2 min (a render writing its progress, a job ticking): live, whoever runs it;
 //  - otherwise a stage is working, it's Claude's turn, Claude is connected and the video changed in the last 15 min: live;
@@ -1027,7 +1027,7 @@ function askMany(items) {
     choose();
   });
 }
-// a voiceover with no picture (the owner 2026-12-15) is taken wherever a video is: the Studio makes it a video and tells Claude it's voice only
+// a voiceover with no picture (Jet 2026-12-15) is taken wherever a video is: the Studio makes it a video and tells Claude it's voice only
 const VOICE_FILE = /\.(m4a|mp3|wav|aac|aif|aiff|flac|ogg|oga|opus|caf)$/i;
 // the template picked on the Templates page (clyp-tpl-first.js): a 16:9 one makes a voiceover's video wide
 const pickShape = () => { try { const p = JSON.parse(localStorage.getItem("clyp.tplFirst") || "null"); return p && p.aspect === "16:9" ? "16:9" : undefined; } catch { return undefined; } };
@@ -1073,7 +1073,7 @@ async function setCfg(patch, ok) {      // PUT /api/config answers with every se
     if (gone.length) toast("Saved, but " + MISSING_DIR.charAt(0).toLowerCase() + MISSING_DIR.slice(1), 7000); else toast(ok || "Saved", 2600); return true; }
   catch (e) { toast(errText(e), 7000); return false; }
 }
-// Settings (the owner 2026-11-09, after AURAi's own Settings): a small menu on the left, one part at a time on the right, every
+// Settings (Jet 2026-11-09, after AURAi's own Settings): a small menu on the left, one part at a time on the right, every
 // setting one row (what it is on the left, the control on the right). "Connect your apps" comes first: a new creator opens
 // Settings once and connects everything there, each button opening that app's own connect page.
 // An edition may name the only parts it shows (Clyp v0.5: AI and model, Brand kits); groups left empty go.
@@ -1132,8 +1132,8 @@ function setConnect(b, again) {
   const home = String(CFG.home || "").replace(/\/\.studio-data\/?$/, "");
   const mark = k => h("button", { class: "btn sm quiet", onclick: async () => { if (await setPrefs({ marked: { [k]: !mk[k] } }, mk[k] ? null : "Marked as connected")) again(); } }, mk[k] ? "Not yet" : "I've done this");
   const C = [
-    { id: "claude", name: "Claude Code", need: true, on: connectOn("claude"), notYet: "Open Claude Code in your Clyp folder and say “open Clyp”.", about: "The editor. Claude does every edit; Clyp is where you steer it.", url: "https://claude.com/download", btn: "Get Claude",
-      steps: ["Install the Claude app and sign in with your Claude plan.", h("span", {}, tt("Open Claude Code in your Clyp folder:"), " ", h("code", { class: "notr" }, home || "Clyp")), "Say “open Clyp”. The light at the top of Clyp turns green."] },
+    { id: "claude", name: "Claude Code", need: true, on: connectOn("claude"), notYet: "Open Claude Code in your Clyp folder and say “open my edit studio”.", about: "The editor. Claude does every edit; Clyp is where you steer it.", url: "https://claude.com/download", btn: "Get Claude",
+      steps: ["Install the Claude app and sign in with your Claude plan.", h("span", {}, tt("Open Claude Code in your Clyp folder:"), " ", h("code", { class: "notr" }, home || "AI-Editor-Package")), "Say “open my edit studio”. The light at the top of Clyp turns green."] },
     { id: "elevenlabs", name: "ElevenLabs", on: connectOn("elevenlabs"), notYet: "Press Connect, copy your key on the ElevenLabs page, then come back here.", about: "The most accurate transcript, so the cut lands on every word. Without it, Clyp transcribes on this Mac for free.", url: EL_KEYS, btn: "Connect",
       steps: ["ElevenLabs opens in a small window. Sign in (or make a free account).", "Press “Create API Key”, keep Speech to Text on, then press Copy.", "Come back here: Clyp picks up the key by itself and checks it. Or paste it in the box below."] },
     { id: "chrome", name: "Claude in Chrome", on: !!mk.chrome, about: "Lets Claude open pages in your Chrome, so it can collect Pinterest pictures for your edits.", url: "https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn", btn: "Add to Chrome",
@@ -1149,7 +1149,7 @@ function setConnect(b, again) {
   b.append(stCard(...C.map(c => {
     const open = setOpen === c.id;
     const act = c.on ? [h("span", { class: "sxTag ok" }, "Connected"), c.steps ? h("button", { class: "btn sm quiet", "aria-expanded": String(open), onclick: () => { setOpen = open ? null : c.id; again(); } }, open ? "Hide steps" : "Steps") : h("a", { class: "btn sm quiet", href: c.go }, "Change")]
-      // Claude Code (the owner 2026-11-12 "should be directing me to connecting"): Connect copies “open Clyp”, opens the
+      // Claude Code (Jet 2026-11-12 "should be directing me to connecting"): Connect copies “open my edit studio”, opens the
       // Claude app and shows the steps; the light flips to Connected by itself once Claude answers. Get Claude stays as the
       // quiet second button for someone who hasn't installed it yet.
       : c.id === "claude" ? [h("button", { class: "btn sm primary", onclick: e => connectClaude(e.currentTarget, () => { if (!open) { setOpen = c.id; setTimeout(again, 50); } }) }, "Connect"),
@@ -1171,7 +1171,7 @@ const connectOn = id => ({ claude: !!(CLAUDE.on || CLAUDE.working), elevenlabs: 
   music: !!CFG.music_dir && !(CFG.missing || []).includes("music_dir"), sfx: !!CFG.sfx_dir && !(CFG.missing || []).includes("sfx_dir") })[id];
 const CONNECT_NAMES = { claude: "Claude Code", elevenlabs: "ElevenLabs", music: "Your music", sfx: "Your sound effects" };
 
-// Check (the owner 2026-12-13: "put check icon on those connect so claude check the update then confirm. cuz rn i need to come back
+// Check (Jet 2026-12-13: "put check icon on those connect so claude check the update then confirm. cuz rn i need to come back
 // to claude chat for the confirmation or refresh"): looks again right now and says what it found.
 async function checkConnect(c, btn) {
   const label = btn.textContent; btn.disabled = true; btn.textContent = tt("Checking…");
@@ -1214,10 +1214,10 @@ function connectWatch() {
   cnWatchT = setTimeout(tick, 4000);
 }
 
-// Connect (the owner 2026-11-14 "its not driving me the connect page"): the Clyp server opens Claude Code in a Terminal window in the
-// Clyp folder and starts it with “open Clyp”. No Claude Code command → the Claude app opens and the line is copied;
+// Connect (Jet 2026-11-14 "its not driving me the connect page"): the Clyp server opens Claude Code in a Terminal window in the
+// Clyp folder and starts it with “open my edit studio”. No Claude Code command → the Claude app opens and the line is copied;
 // no Claude at all → the download page.
-// ElevenLabs in one go (the owner 2026-12-18: "go to connect, eleven lab pop up, authorize done"). ElevenLabs has no sign-in that
+// ElevenLabs in one go (Jet 2026-12-18: "go to connect, eleven lab pop up, authorize done"). ElevenLabs has no sign-in that
 // hands a key to another app, so: Connect opens its API key page in a small window, the creator presses Copy there, and when
 // they come back to Clyp the key is read from the clipboard (Chrome asks once to allow it) or pasted, then saved and checked
 // by Clyp's own server (connect-elevenlabs.js). The key never shows on the page and never goes through the chat.
@@ -1259,7 +1259,7 @@ async function connectClaude(btn, showSteps) {
   showSteps();
   let r = null; try { r = await api("/aurai/connect/claude", { method: "POST" }); } catch {}
   if (r && r.mode === "terminal") toast("Opening Claude Code in Terminal. Keep that window open; the light at the top turns green by itself.", 6000);
-  else if (r && r.mode === "app") { copyLine("open Clyp"); toast("Claude is opening. Start Claude Code in your Clyp folder and paste the line.", 6000); }
+  else if (r && r.mode === "app") { copyLine("open my edit studio"); toast("Claude is opening. Start Claude Code in your Clyp folder and paste the line.", 6000); }
   else window.open("https://claude.com/download", "_blank", "noopener");
 }
 
@@ -1287,7 +1287,7 @@ function setPlan(b, again) {
   setPlanRest(b);
 }
 function setPlanRest(b) {
-  // no Clyp plans any more (the owner 2026-12-13: "remove this since im not seling software anymore, just show their connect account plan and usge"):
+  // no Clyp plans any more (Jet 2026-12-13: "remove this since im not seling software anymore, just show their connect account plan and usge"):
   // the connected AI account's plan (above), then this Mac's edits and storage, with no plan limit
   const st = USE && USE.storage, use = h("div", { class: "sxCard sxUse" }, h("div", { class: "useWl" }, h("span", {}, "Edits this month"), h("b", {}, USE ? String(USE.edits) : "…")));
   if (st) { use.append(h("div", {}, h("div", { class: "useWl" }, h("span", {}, "Storage used"), h("b", {}, gbs(st.total)))),
@@ -1350,7 +1350,7 @@ function setWorkspace(b, again) {
 }
 
 // ---------- Speed and alerts
-// ---------- AI and model (the owner 2026-12-13): which AI edits, its model and the effort. "they can set model so that if they want
+// ---------- AI and model (Jet 2026-12-13): which AI edits, its model and the effort. "they can set model so that if they want
 // better quality they gonna swtih to better, if they want lower model they will"; "just do aniti gravity for now. sicne im using
 // that free usage to edit free"; "model selection and effot mode swtich ... make sure it use the one we chose". Saved in the
 // account prefs; both workers read them when each run starts. Picking an AI that isn't ready opens its connect steps.
@@ -1362,7 +1362,7 @@ async function aiLoad(again, fresh) {
 }
 const EFFORT = [["", "Auto"], ["low", "Low"], ["medium", "Medium"], ["high", "High"], ["xhigh", "Extra high"], ["max", "Max"]];
 function setAI(b, again) {
-  // Claude only (the owner 2026-12-13: "just put claude connect then"; Antigravity's free week ran out on the first step of a test edit)
+  // Claude only (Jet 2026-12-13: "just put claude connect then"; Antigravity's free week ran out on the first step of a test edit)
   const pr = (ACC && ACC.prefs) || {}, c = AIST && AIST.claude;
   if (!AIST && !AIBUSY) aiLoad(again);
   // 1. connect Claude
@@ -1409,7 +1409,7 @@ function setLanguage(b, again) {
   const sel = h("select", { onchange: async e => { if (e.target.value === "_other") { other.classList.remove("hidden"); code.focus(); return; } other.classList.add("hidden"); if (await setCfg({ language: e.target.value }, "Language saved")) again(); } },
     ...LANGS.map(([k, n]) => h("option", { value: k, selected: k === lang }, k === "en" ? "English (the default)" : n)), h("option", { value: "_other", selected: !known }, known ? "Another language…" : `Another language (${lang})`));
   b.append(stCard(
-    // one language per account (the owner 2026-11-09): Myanmar turns the app's words and the videos Burmese
+    // one language per account (Jet 2026-11-09): Myanmar turns the app's words and the videos Burmese
     stRow("App language", "The language of Clyp and of your videos. Myanmar shows the app in Myanmar, and Claude transcribes, captions and writes your hook and on-screen words in Burmese.",
       h("div", { class: "seg langSeg" }, ...[["en", "English"], ["my", "မြန်မာ"]].map(([k, n]) => h("button", { class: appLang === k ? "on" : "", lang: k, "data-notr": "", onclick: () => { if (k !== appLang && window.setAuraiLang) window.setAuraiLang(k); } }, n)))),
     h("div", { class: "sxRow col" }, h("div", { class: "sxL" }, h("b", {}, "Language you speak"), h("small", {}, "Telling the transcriber gets the words right. “Detect it” works for most videos, but pick the language if a transcript comes back in the wrong one.")), h("div", { class: "sxC" }, sel), other),
@@ -1421,7 +1421,7 @@ function setLanguage(b, again) {
 // ---------- Folders (paste a path; the Mac's folder picker for music)
 function setFolders(b, again) {
   const folder = (key, title, sub, shown, opts = {}) => {
-    const cur0 = CFG[key] || "", inp = h("input", { value: cur0, placeholder: "Paste a folder path, e.g. " + (opts.eg || "~/Music/Clyp"), spellcheck: "false" });
+    const cur0 = CFG[key] || "", inp = h("input", { value: cur0, placeholder: "Paste a folder path, e.g. " + (opts.eg || "~/Music/Edit Studio"), spellcheck: "false" });
     const save = async () => { const val = inp.value.trim(); if (val === cur0) return toast("No change to save"); if (await setCfg({ [key]: val || null }, val ? title + " saved" : title + ": back to the default")) { if (val) FROM_SETUP.delete(key); again(); } };
     const setupOwned = !!cur0 && FROM_SETUP.has(key);           // Clear can't forget a folder creator setup saved: say where it comes from instead
     const warn = opts.warn || ((CFG.missing || []).includes(key) ? MISSING_DIR : null);       // a folder that isn't there (a typo, a drive not plugged in)
@@ -1437,8 +1437,8 @@ function setFolders(b, again) {
   b.append(h("p", { class: "sxIntro" }, "Paste a folder's path (in Finder: right-click it, hold Option, Copy “…” as Pathname)."), stCard(
     folder("music_dir", "Music", "Songs Claude picks from for your edits, and the ones you choose from on The look.", CFG.music_dir, { pick: musicPick, none: "No music folder yet: edits have no music" }),
     folder("sfx_dir", "Sound effects", "Your sound-effects pack (whooshes, pops, clicks). If you change it, tell Claude in the chat so it learns which sound is which.", CFG.sfx_dir, { none: "No sound effects folder yet", eg: "~/Music/Sound effects" }),
-    folder("uploads_dir", "Uploads", "Videos are used where they are on your computer. Only one that can't be found is copied here.", CFG.uploads || CFG.uploads_dir, { warn: CFG.uploadsError, none: "The Studio's own folder", eg: "~/Movies/Clyp uploads" }),
-    folder("media_dir", "Media drive", "Where Claude keeps the heavy working footage for each video (the cut footage and camera layers for the build). A drive with plenty of space is best. Empty = inside each video's own Studio folder. The small playback copy always stays in the video's folder.", CFG.media_dir, { none: "Inside each video's folder", eg: "/Volumes/Your Drive/Clyp media" })));
+    folder("uploads_dir", "Uploads", "Videos are used where they are on your computer. Only one that can't be found is copied here.", CFG.uploads || CFG.uploads_dir, { warn: CFG.uploadsError, none: "The Studio's own folder", eg: "~/Movies/Edit Studio uploads" }),
+    folder("media_dir", "Media drive", "Where Claude keeps the heavy working footage for each video (the cut footage and camera layers for the build). A drive with plenty of space is best. Empty = inside each video's own Studio folder. The small playback copy always stays in the video's folder.", CFG.media_dir, { none: "Inside each video's folder", eg: "/Volumes/Your Drive/Edit Studio media" })));
 }
 
 // ---------- Safe zones
@@ -1454,7 +1454,7 @@ function setZones(b) {
 let galleryTab = null, galleryFor = null;            // "short" | "long" | "caption" on Style; null = the tab that holds this video's style
 // which Style tab a template sits in. Clips from a long video aren't in the gallery: clipping happens in the chat.
 // A saved style ("mine") goes with the template it was saved from.
-// AI animation (the owner 2026-12-03: "a specific place for ai animation for both lf and sf"): these Clyp styles live on their own
+// AI animation (Jet 2026-12-03: "a specific place for ai animation for both lf and sf"): these Clyp styles live on their own
 // tab with Full Visual (clyp-keyframes.js) and the Wanted Reel / Motion Studio cards (clyp-anim.js)
 const ANIM_STYLES = new Set(["explainer-studio"]);
 const GAL_TABS = [["short", "Short-form templates", "Vertical reels, Shorts and TikToks"], ["long", "Long-form templates", "Horizontal YouTube videos"], ["anim", "AI animation", "Animated videos, short-form and long-form"], ["caption", "Caption templates", "Captions only, on your footage as it is"]];
@@ -1495,7 +1495,7 @@ function rStyle(v) {
   else if (!P.suggest && pj.status !== "failed") w.append(h("div", { class: "banner blue claudeDep" }, h("div", { class: "spin" }), h("div", { class: "grow" }, h("b", {}, "Claude is watching your video"), h("div", { class: "small muted" }, prepStep() ? prepStep() + "…" : "Its recommendation appears here. You can pick a style now."),
     prepProg(""))));
   else if (r) { const S = CAT.styles.find(s => s.id === r) || { name: r }; w.append(h("div", { class: "banner recPick", role: "button", tabindex: "0", title: "Use this style and show it below",
-      // the owner 2026-11-12 "i cant click the claude recommend": the banner picks Claude's style (the same as clicking its card), switching to its tab and scrolling to it
+      // Jet 2026-11-12 "i cant click the claude recommend": the banner picks Claude's style (the same as clicking its card), switching to its tab and scrolling to it
       onclick: e => { if (e.target.closest("button, a")) return; const k = tabOf(S); const find = () => $(`.scard[data-sid="${r}"]`), flash = () => { const c = find(); if (!c) return; c.scrollIntoView({ block: "center", behavior: "smooth" }); c.classList.remove("recFlash"); void c.offsetWidth; c.classList.add("recFlash"); };
         const show = () => { const c = find(); if (!c) return; if (CH.style !== r) { c.click(); setTimeout(flash, 80); } else flash(); };
         if (k && k !== tab) { galleryTab = k; render(); setTimeout(show, 60); } else show(); },
@@ -1612,7 +1612,7 @@ function cutPlayer(src, getK, D, onTick, start) {
   const vbox = h("div", { class: "vbox" }, act, idle); videoWait(act, vbox);
   const el = h("div", { class: "cplayer" }, vbox, bar,
     h("div", { class: "transport" }, btn("⏮", "Back to the start (Home)", () => seekSrc(mode === "cut" ? (getK()[0] || [0])[0] : 0)), btn("↺ 5", "Back 5 seconds (←)", back), playB, btn("5 ↻", "Forward 5 seconds (→)", fwd), modeSeg, h("div", { class: "spacer" }), tEl));
-  // the chief reads this when the owner sends a message (chief.js playhead(), the owner 2026-12-05 "at 11 seconds, fix that"): the time on
+  // the chief reads this when Jet sends a message (chief.js playhead(), Jet 2026-12-05 "at 11 seconds, fix that"): the time on
   // this player's own clock (the cut's, not the recording's), so "at 0:11" means what he saw at 0:11
   window.ClypPlayhead = { el, t: () => pos(), d: () => total(), label: () => mode === "cut" ? "rough cut" : "original recording", playing: () => playing };
   window._keys = e => {                                   // space play/pause, arrows and J/L skip, Home restart
@@ -1626,7 +1626,7 @@ function cutPlayer(src, getK, D, onTick, start) {
   act.addEventListener("loadedmetadata", () => { seekSrc(start.t != null ? start.t : mode === "cut" && getK()[0] ? getK()[0][0] : 0); redraw(); }, { once: true });
   return { el, seekSrc, tick, redraw, pause, now: () => act.currentTime, mode: () => mode, playing: () => playing };
 }
-// The fine cut (the owner 2026-11-10: "the little timeline section just for cut ... cut mili sec that might not be seen on text"; then
+// The fine cut (Jet 2026-11-10: "the little timeline section just for cut ... cut mili sec that might not be seen on text"; then
 // "just make it like drag in out, just the way we do in our timeline ... click the cut button or use short cut and drag with my
 // own hand to drag back or add"; "make original work on timeline as well"). A close-up timeline under the player, drawn like
 // the Preview timeline: a ruler, the words, and each kept part as a clip with its sound inside. It follows the player's switch:
@@ -1816,7 +1816,7 @@ function rCut(v, keep) {
   const pl = cutPlayer(media(cur.id, "proxy.mp4"), () => K, D, (t, playing) => {          // highlight the word being spoken
     // the word that started last at or before t (a frame of slack for the seek), while it's still being said. Not the first word
     // whose end + slack covers t: Burmese syllables are often shorter than that slack, so a click lit a syllable two back
-    // (the owner 2026-12-15: "its not selecting the right words")
+    // (Jet 2026-12-15: "its not selecting the right words")
     let sp = null; for (const x of spans) { if (!x._w) continue; if (x._w.s > t + 0.02) break; sp = x; }
     if (sp && t >= sp._w.e + 0.25) sp = null;
     if (sp !== lastNow) { lastNow && lastNow.classList.remove("now"); if (sp) { sp.classList.add("now"); if (playing) follow(sp); } lastNow = sp; }
@@ -1872,11 +1872,11 @@ function rCut(v, keep) {
     }
     const tgt = blockEl || line;
     if (prev && w.s - prev.e >= 0.3) { const g = h("span", { class: "gap", title: "pause: double-click to keep or cut it", onclick: () => pl.seekSrc(prev.e), ondblclick: () => toggleRange(prev.e, w.s) }, `⋯${(w.s - prev.e).toFixed(1)}s`); g._r = [prev.e, w.s]; spans.push(g); tgt.append(" ", g); }
-    const sp = h("span", { class: "w", onclick: () => pl.seekSrc(w.s), ondblclick: e => { e.preventDefault(); window.getSelection && window.getSelection().removeAllRanges(); toggleRange(w.s, w.e); } }, w.w);   /* click: the video goes to the word; double-click: cut it / put it back (the owner 2026-11-10) */ sp._w = w; sp._m = mi; spans.push(sp); tgt.append(w.g ? "" : " ", sp); lineWords++;   /* g: a Burmese syllable of the phrase before it, drawn joined */
+    const sp = h("span", { class: "w", onclick: () => pl.seekSrc(w.s), ondblclick: e => { e.preventDefault(); window.getSelection && window.getSelection().removeAllRanges(); toggleRange(w.s, w.e); } }, w.w);   /* click: the video goes to the word; double-click: cut it / put it back (Jet 2026-11-10) */ sp._w = w; sp._m = mi; spans.push(sp); tgt.append(w.g ? "" : " ", sp); lineWords++;   /* g: a Burmese syllable of the phrase before it, drawn joined */
     if (mi >= 0 && mIdx(words[i + 1] || {}) !== mi) { blockEl = null; curBlock = -2; }
   });
   // [s, e] taken out of a list of the creator's own edits: an edit that overlaps it is trimmed or split, never dropped whole
-  // (the owner 2026-12-15: double-clicking one word brought back a whole stretch he had cut, because the edit touching it was deleted)
+  // (Jet 2026-12-15: double-clicking one word brought back a whole stretch he had cut, because the edit touching it was deleted)
   const minus = (L, s, e) => (L || []).flatMap(([a, b]) => b <= s || a >= e ? [[a, b]] : [...(a < s - 0.02 ? [[a, +s.toFixed(3)]] : []), ...(b > e + 0.02 ? [[+e.toFixed(3), b]] : [])]);
   function toggleRange(s, e) {
     change(() => {
@@ -1949,7 +1949,7 @@ function rCut(v, keep) {
   window._keepView = () => ({ t: pl.now(), mode: pl.mode(), scroll: tx.scrollTop });
   const playerKeys = window._keys; document.removeEventListener("keydown", playerKeys);       // ⌘Z / ⇧⌘Z first, then the player's own keys
   // select words in the transcript, then Backspace / Delete: they're cut; if all of them are cut already, they're put back
-  // (the owner 2026-12-15: "i can't cut when clicking backspace on the word or select")
+  // (Jet 2026-12-15: "i can't cut when clicking backspace on the word or select")
   const txKeys = e => {
     if (ro || typing() || e.metaKey || e.ctrlKey || e.altKey || (e.key !== "Backspace" && e.key !== "Delete")) return false;
     const S = window.getSelection(); if (!S || S.isCollapsed || !tx.contains(S.anchorNode)) return false;
@@ -2090,7 +2090,7 @@ function placeClearOfFace(L) {
   if ((L.autoPos && (L.autoPos.dy || 0) === reDy()) || !cuMain()) return;  // place hook + captions clear of the face (text never covers it)
   const B = cuMain().boxes, med = k => { const a = B.map(b => b[k]).sort((x, y) => x - y); return a[a.length >> 1]; }, dy = reDy();
   const top = med(2) + dy, bot = med(2) + med(4) + dy;
-  L.autoPos = { hook: { x: .5, y: +Math.max(.13, top - .12).toFixed(3) },   // .13: a two-line hook's top stays under the app's top bar (safe area, the owner 2026-11-27)
+  L.autoPos = { hook: { x: .5, y: +Math.max(.13, top - .12).toFixed(3) },   // .13: a two-line hook's top stays under the app's top bar (safe area, Jet 2026-11-27)
   full: { x: .5, y: +Math.min(.82, bot + .15).toFixed(3) }, ...(dy ? { dy } : {}) };
   // AURAi 2026-11-08, a 16:9 edit of a short-form template: little room above the head on a wide frame, so the hook sits in the
   // middle of the space above the hair (hairline = face top - 0.3 face height, as headBox), captions just under the chin, and
@@ -2402,7 +2402,7 @@ function rLook(v) {
   const driftOn = l => Z.drift[l] !== undefined ? Z.drift[l] : l !== "split";
   const zv = () => $("video", phone) || $("img", phone);
   // quick preview on the phone when a zoom option is picked: a label says what is showing, so the size is easy to judge
-  // (the owner 2026-11-27: "when i click theese, show the qucik preview on the side so ican see how much is it")
+  // (Jet 2026-11-27: "when i click theese, show the qucik preview on the side so ican see how much is it")
   const zBadge = (txt, ms) => { let b = $(".zBadge", phone); if (!b) { b = h("div", { class: "zBadge", style: { position: "absolute", left: "50%", top: "12px", transform: "translateX(-50%)", zIndex: 30, padding: "4px 10px", borderRadius: "999px", background: "rgba(0,0,0,.72)", color: "#fff", font: "600 12px/1.4 system-ui", pointerEvents: "none", whiteSpace: "nowrap" } }); if (getComputedStyle(phone).position === "static") phone.style.position = "relative"; phone.append(b); }
     b.textContent = txt; b.style.opacity = "1"; clearTimeout(b._t); b._t = setTimeout(() => { b.style.opacity = "0"; }, ms); };
   const demoPunch = k => { const v0 = zv(); if (!v0) return; if (!k) { zBadge("No zoom on new sentences", 1200); return; } v0.style.transformOrigin = eyeAt(); const z = `scale(${1 + k / 100})`;
@@ -2466,7 +2466,7 @@ function rLook(v) {
       h("button", { class: auto ? "" : "on", onclick: () => iChoose(data) }, "I'll choose")));
     if (auto) { mus.append(h("div", { class: "hint" }, `Claude picks a song from ${data.files.length ? `your ${data.files.length} songs` : "your music folder"} to suit the video, and where it starts.`)); return; }
     if (!data.files.length) { mus.append(h("div", { class: "hint" }, data.dir ? `No songs found in ${data.dir}` : "Choose your music folder first.")); return; }
-    // the songs, as on the Preview's Edit tab (the owner 2026-11-09: "i want the music selection to have click button to listen"):
+    // the songs, as on the Preview's Edit tab (Jet 2026-11-09: "i want the music selection to have click button to listen"):
     // cover, title, artist; click a row to hear it from where it would start, "Use" to pick it; a chip per mood (music-profile.json)
     const prof = f => (musicProf && musicProf.get(f.path)) || null, vibesOf = f => { const p = prof(f); return p && p.vibes && p.vibes.length ? p.vibes : ["More songs"]; };
     const startOf = f => { const p = prof(f), sf = p && p.start_for; if (!sf) return 0; const len = (P && P.cut && P.cut.dur) || 60, k = ["30", "60", "90"].find(k => +k >= len) || "90"; return +(sf[k] ?? sf["60"] ?? 0) || 0; };
@@ -2492,7 +2492,7 @@ function rLook(v) {
     let cat = window._songCat || "all";
     const fill = () => {
       const all = data.files, ql = search.value.trim().toLowerCase(), n = new Map(); all.forEach(f => vibesOf(f).forEach(v => n.set(v, (n.get(v) || 0) + 1)));
-      const picks = all.filter(f => (prof(f) || {}).jet_taste).length, cats = [["all", "All", all.length], ...(picks ? [["picks", "Top picks", picks]] : []), ...[...n].sort((a, b) => b[1] - a[1]).map(([v, c]) => [v, v, c])];
+      const picks = all.filter(f => (prof(f) || {}).jet_taste).length, cats = [["all", "All", all.length], ...(picks ? [["picks", "Jet's picks", picks]] : []), ...[...n].sort((a, b) => b[1] - a[1]).map(([v, c]) => [v, v, c])];
       if (!cats.some(([k]) => k === cat)) cat = "all";
       chips.innerHTML = ""; for (const [k, label, c] of cats) chips.append(h("button", { type: "button", class: "sgChip" + (cat === k ? " on" : ""), onclick: () => { cat = window._songCat = k; fill(); list.scrollTop = 0; } }, label, h("i", {}, String(c))));
       const hit = f => { const p = prof(f) || {}; return !ql || [f.name, f.folder, p.title, p.artist, ...(p.vibes || [])].some(x => x && String(x).toLowerCase().includes(ql)); };
@@ -2537,7 +2537,7 @@ function rLook(v) {
   load();
   // The box shows only the user's own note. Lines the app writes for Claude (the client's B-roll folder, Clip Finder's clip
   // notes, variation briefs) stay in look.note so Claude still reads them, but are kept out of the box and put back on every
-  // save (the owner 2026-11-27: "why those notes showing here? ... no more space or looking messy").
+  // save (Jet 2026-11-27: "why those notes showing here? ... no more space or looking messy").
   const SYS_NOTE = /^(B-ROLL \(Clip Finder\):|CLIP FINDER NOTE: |VARIATION \d+ of \d+ \(Clip Finder\):)/;
   const noteLines = String(L.note || "").split("\n"), sysNote = noteLines.filter(l => SYS_NOTE.test(l)), ownNote = noteLines.filter(l => !SYS_NOTE.test(l)).join("\n").trim();
   side.append(h("h3", {}, "Anything else?"), h("textarea", { rows: 3, placeholder: "None of these quite right? Mix two hook or caption styles, a font you want, a colour... tell Claude.",
@@ -2777,11 +2777,11 @@ function noTextHook() {
   if (!(CH.style || rec())) return false; const S = styleOf();
   return isLong() || S.kind === "caption" || !!S.clone || ((CH.look && CH.look.hook) || effective().hook) === "none";
 }
-// the owner 2026-11-16 "all our new templates follow the editing process": a style with no text hook still gets a Hook step when
+// Jet 2026-11-16 "all our new templates follow the editing process": a style with no text hook still gets a Hook step when
 // Claude wrote opening-only options (hookOptions with openOnly: the line the video opens on, nothing on screen). Clone keeps none.
 const openOnlyOpts = () => hookOptions().filter(o => o.openOnly);
 const hookOff = () => noTextHook() && !(openOnlyOpts().length && !styleOf().clone);
-// the owner 2026-11-26 "add the option of No hook": the creator turned the hook off (look.hook "none" on a style that opens on a text hook).
+// Jet 2026-11-26 "add the option of No hook": the creator turned the hook off (look.hook "none" on a style that opens on a text hook).
 // The build then draws no hook text and no hook pictures and opens straight on the speaker; the Hook step still shows, so it can be turned back on.
 function noHookPicked() {
   if (!(CH.style || rec()) || !CH.look || CH.look.hook !== "none") return false; const S = styleOf();
@@ -2860,7 +2860,7 @@ function hookVisualCard(v, c) {
   return { phone, play: () => parts.forEach(p => { p.el.getAnimations().forEach(a => a.cancel()); p.el.animate(p.frames, { delay: p.at * 1000, duration: p.dur * 1000, easing: HV_EASE, fill: "backwards" }); }) };
 }
 // the Hook step for a style with no text hook: pick the line the video opens on (Claude's options, each heard from the recording)
-// The look holds the hook (the owner 2026-12-13: "merge them, put that hook section in the look process with one tab"): one step with
+// The look holds the hook (Jet 2026-12-13: "merge them, put that hook section in the look process with one tab"): one step with
 // two tabs and one Next, so Claude gets one press (look next, with hook: true while the hook was still to pick) instead of two.
 // A style with no hook to choose shows The look alone. A video parked on the old Hook step opens on the Hook tab.
 const lookTab = {};
@@ -2969,7 +2969,7 @@ function rHook(v) {
 // time since Next was pressed, and the newest pictures as they arrive. It refreshes itself every 4 s while on screen.
 function visProgress() {
   const id = cur.id, box = h("div", { class: "waiting vprog" }), steps = h("ol", { class: "vpSteps" }), meta = h("div", { class: "small vpMeta" }), strip = h("div", { class: "vpStrip" });
-  // the owner 2026-11-12 "show me loading tab as well with percent": a percent and a bar, worked out from the three steps (reading
+  // Jet 2026-11-12 "show me loading tab as well with percent": a percent and a bar, worked out from the three steps (reading
   // 0-15%, pictures 15-85% by how many of the moments' pictures are in, choices 85-98%); it never goes back and stops at 98%
   // until the choices are on screen
   const pctN = h("b", { class: "vpPct" }, "0%"), pctBar = h("div", { class: "vpBar" }, h("i", { style: { width: "0%" } }));
@@ -2982,7 +2982,7 @@ function visProgress() {
     spin.classList.toggle("hidden", asking); box.classList.toggle("vpAsk", asking);
     title.textContent = asking ? tt("Paused: Claude is waiting for your answer above") : tt("Claude is planning the B-roll and graphics");
     if (asking) { pctN.textContent = Math.round(pctWas) + "%"; return; }
-    // real only (the owner 2026-12-04): the step it's on and the pictures found per moment, no time-based creep
+    // real only (Jet 2026-12-04): the step it's on and the pictures found per moment, no time-based creep
     const want = Math.max(3, (g.moments || 0) * 3), byStep = at === 0 ? 3 : at === 1 ? 15 + 70 * Math.min(1, (g.pictures || 0) / want) : 85;
     pctWas = Math.min(98, Math.max(pctWas, byStep));
     pctN.textContent = Math.round(pctWas) + "%"; pctBar.firstChild.style.width = pctWas.toFixed(1) + "%";
@@ -3012,29 +3012,29 @@ function visProgress() {
 }
 
 
-// Clyp (the owner 2026-11-09: "i want to add this a loading preview so we can see how much it left to finish, and see its being work
+// Clyp (Jet 2026-11-09: "i want to add this a loading preview so we can see how much it left to finish, and see its being work
 // on"): the first preview build's waiting screen. Four steps read off the disk (aurai-api.js buildProgress), a bar and the
 // minutes left (Claude's own percent when it gives one, else from how long this creator's previews usually take), when the
 // last file was written (it's moving), and the newest pictures the build made. Refreshes every 4 s while on screen.
-// The build's percent, step and time left, worked out once and shared by the build screen and the top pill (the owner 2026-11-09:
+// The build's percent, step and time left, worked out once and shared by the build screen and the top pill (Jet 2026-11-09:
 // "show estimate time in our web privew as well"). The percent moves through each step's share of the bar with time, so it
 // never disagrees with the time left, and never goes back.
 const BP_NAMES = ["Reading your picks", "Building the graphics and captions", "Rendering the preview", "Checking it before you see it"];
 const BP_SHARE = [[0, 8], [8, 55], [55, 92], [92, 99]];
 const BP = { id: null, floor: 0, calc: null, timer: 0, g: null, gAt: 0, step: -1, stepAt: 0 };
 const bpMins = ms => Math.max(1, Math.round(ms / 60e3));
-// the owner 2026-11-09: "show real progess percent ... so they can see its moving even if its slow. 55-56-57 ect ... not stting there
+// Jet 2026-11-09: "show real progess percent ... so they can see its moving even if its slow. 55-56-57 ect ... not stting there
 // too long". Inside each step the percent climbs with the time that step usually takes (steady, then easing, never stopping),
 // and real signals push it ahead: the overlaps fixed in a check loop, the frames rendered, Claude's own percent. Redrawn every
 // second from the last reading, so the number visibly moves between readings.
-function bpFeed(id, g) { if (BP.id !== id) { BP.id = id; BP.floor = 0; BP.step = -1; BP.stepAt = 0; } BP.g = g; BP.gAt = Date.now(); return bpCompute(); }
+function bpFeed(id, g) { if (BP.id !== id) { BP.id = id; BP.floor = 0; BP.step = -1; BP.stepAt = 0; BP.stepBytes = null; } BP.g = g; BP.gAt = Date.now(); return bpCompute(); }
 function bpCompute() {
   const g = BP.g, id = BP.id; if (!g) return null;
   const now = (g.now || Date.now()) + (Date.now() - BP.gAt), at = Math.min(3, g.step || 0), el = g.since ? now - g.since : 0, typ = g.typical || 20 * 60e3, [lo, hi] = BP_SHARE[at];
   const exp = Math.max(30e3, typ * (hi - lo) / 100);                 // how long this step usually takes
-  if (BP.step !== at) { BP.step = at; BP.stepAt = BP.stepAt && at > 0 ? now : Math.min(now, (g.since || now) + typ * lo / 100); }
+  if (BP.step !== at) { BP.step = at; BP.stepBytes = null; BP.stepAt = BP.stepAt && at > 0 ? now : Math.min(now, (g.since || now) + typ * lo / 100); }
   const t = Math.max(0, now - BP.stepAt);
-  // REAL progress only (the owner 2026-12-04: "show real progress: if it is 10% finished, show 10%, or if it's stuck at 10%, it makes
+  // REAL progress only (Jet 2026-12-04: "show real progress: if it is 10% finished, show 10%, or if it's stuck at 10%, it makes
   // sense"): the step read off the disk, the share of problems fixed, the share of frames rendered, Claude's own percent. No
   // time-based creep any more (it replaced the 2026-11-09 "keep it moving" curve); the status line under the bar says whether
   // the job is working, stuck or stopped, and the time left stays an estimate
@@ -3042,17 +3042,24 @@ function bpCompute() {
   const cl = g.claude, is = cl && cl.issues;
   if (at === 1 && is && is.most) f = Math.max(0, 1 - is.now / is.most);                    // checking: share of the problems fixed
   if (at === 2 && g.renderFrac != null) f = g.renderFrac;                                  // rendering: share of the frames written
+  // the work Claude has done in this step (Jet 2026-12-19: "if it is stuck ... they're going to think it's not working"): its
+  // session log grows with every action, so the bar climbs while it plans and builds, slowing toward the step's end, and
+  // stands still only when Claude does (still real progress, never time-based creep)
+  if (cl && cl.bytes > 0) {
+    if (BP.stepBytes == null || cl.bytes < BP.stepBytes) BP.stepBytes = cl.bytes;
+    f = Math.max(f, .9 * (1 - Math.exp(-(cl.bytes - BP.stepBytes) / 700e3)));
+  }
   let pct = lo + (hi - lo) * Math.min(.98, f);
   if (g.pct != null) pct = Math.max(pct, Math.min(99, +g.pct));                          // Claude's own percent, as given
   pct = Math.max(pct, BP.floor); BP.floor = pct;
   // what Claude is doing right now, read off Claude Code itself (aurai-api.js claudeActivity): a check-and-fix pass on the
-  // graphics can run for minutes without a new file, and that is work, not a stall (the owner: "i want to avoid those stuck error")
+  // graphics can run for minutes without a new file, and that is work, not a stall (Jet: "i want to avoid those stuck error")
   const doing = g.pct != null && g.label && !/^Building your .* preview$/i.test(g.label) ? g.label : cl && cl.doing === "check" && at < 2 ? "Checking the graphics and fixing what overlaps" : BP_NAMES[at];
   const stepRest = exp - t, rest = g.eta_s != null ? g.eta_s * 1000 - (Date.now() - BP.gAt) : Math.min(Math.max(0, stepRest) + typ * (100 - hi) / 100, pct >= 30 ? el * (100 - pct) / pct : Infinity), late = g.eta_s == null && at < 3 && stepRest < -exp;
   const seen = Math.max(g.lastAt || 0, cl ? cl.lastAt : 0), quiet = seen ? now - seen : el;
   const stopped = !noClaude() && cl && cl.status === "idle" && quiet > 3 * 60e3, silent = !noClaude() && !stopped && quiet > 6 * 60e3;
   const warn = noClaude() || stopped || silent;
-  const left = noClaude() ? tt("Claude isn't connected. In Claude Code, say: open Clyp")
+  const left = noClaude() ? tt("Claude isn't connected. In Claude Code, say: open my edit studio")
     : stopped ? tt("Claude stopped before it finished. In Claude Code, say: carry on with my edit")
     : silent ? tt("Claude has been quiet for {n} min. Check Claude Code: it may be waiting for your OK.", { n: Math.floor(quiet / 60e3) })
     : late ? tt("Bigger than usual, Claude is still on it") : at >= 3 || rest < 60e3 ? tt("Almost done") : tt("About {n} min left", { n: bpMins(rest) });
@@ -3081,7 +3088,7 @@ function bpWatch() {
   if (!BP.tick) BP.tick = setInterval(() => { if (P && BP.g && BP.id === cur.id && stOf("preview") === "working" && !document.querySelector(".bprog")) bpCompute(); }, 1000);
 }
 function buildProgressBox() {
-  // the owner 2026-11-09: "make this look simple ... remove alot of subtext, and put the percent to be more visible". One big percent,
+  // Jet 2026-11-09: "make this look simple ... remove alot of subtext, and put the percent to be more visible". One big percent,
   // the bar, the step it's on, the time left.
   const id = cur.id, box = h("div", { class: "waiting bprog" }), num = h("div", { class: "bpNum" }, "0%"), bar = h("div", { class: "bpBar" }, h("i")),
     step = h("div", { class: "bpStep" }), left = h("div", { class: "bpLeft" }), strip = h("div", { class: "bpStrip" });
@@ -3149,12 +3156,12 @@ function onVideoTile(sl, o) {
   if (bakedOn(sl, o)) return h("div", { class: cls, style: { backgroundImage: url ? `url("${url}")` : "" } });
   const sp = spotOf(sl, o), om = h("div", { class: cls }), W = 150, pic = !isVideoFile(o.src) && o.src && !o.html ? fileUrl(o.src) : url;
   if (sp.cam !== "none") om.append(h("img", { class: "vfr" + (sp.cam === "split" ? " low" : sp.cam === "splitTop" ? " high" : sp.cam === "panel" ? " panel" : ""), alt: "", loading: "lazy", src: frameUrl(sl.t0 + .05, sp.cam === "full" ? (isLong() ? "source" : "full") : "split"), onerror: e => e.target.remove() }));
-  if (isVideoFile(o.src) && !o.thumb) { const b = picBox(sp, W, null); b.append(h("video", { class: "vmov", src: fileUrl(o.src), muted: true, playsinline: true, preload: "metadata" })); om.append(b); } else { const b = picBox(sp, W, pic); if (o.overlay) b.classList.add("ovl"); om.append(b); }     // AURAi (the owner 2026-11-09): a see-through page shows the camera under it, never a blank frame
+  if (isVideoFile(o.src) && !o.thumb) { const b = picBox(sp, W, null); b.append(h("video", { class: "vmov", src: fileUrl(o.src), muted: true, playsinline: true, preload: "metadata" })); om.append(b); } else { const b = picBox(sp, W, pic); if (o.overlay) b.classList.add("ovl"); om.append(b); }     // AURAi (Jet 2026-11-09): a see-through page shows the camera under it, never a blank frame
   if (sp.behind) om.append(h("img", { class: "vfr", alt: "", loading: "lazy", src: frameUrl(sl.t0 + .05, "full", true), onerror: e => e.target.remove() }));
   noPicCard(om, o, isVideoFile(o.src) ? "" : pic || url);
   return om;
 }
-// the owner 2026-11-27 ("those visual not showing properly ... i want to have no issue with those"): an option never shows as an empty
+// Jet 2026-11-27 ("those visual not showing properly ... i want to have no issue with those"): an option never shows as an empty
 // grey box. With no picture (older plans, or a picture that won't load) the tile shows what the option is, in words, and that
 // Claude makes it when it builds. visuals_check fails NO PREVIEW for this, so new plans always carry a real preview.
 function noPicCard(om, o, url) {
@@ -3188,7 +3195,7 @@ function visPlayer() {
     const IN = { fade: [{ opacity: 0 }, { opacity: 1 }], rise: [{ opacity: 0, transform: "translateY(16%)" }, { opacity: 1, transform: "none" }], drop: [{ opacity: 0, transform: "translateY(-16%)" }, { opacity: 1, transform: "none" }], left: [{ opacity: 0, transform: "translateX(-18%)" }, { opacity: 1, transform: "none" }], right: [{ opacity: 0, transform: "translateX(18%)" }, { opacity: 1, transform: "none" }], pop: [{ opacity: 0, transform: "scale(.82)" }, { opacity: 1, transform: "none" }] }[sp.in];
     if (IN) box.animate(IN, { delay: (+sp.at || 0) * 1000, duration: (+sp.dur || .45) * 1000, easing: HV_EASE, fill: "backwards" });
   }
-  // AURAi (the owner 2026-11-08: "make sure our text is not covering the face", "motion and text overlap"): while one of our graphics that
+  // AURAi (Jet 2026-11-08: "make sure our text is not covering the face", "motion and text overlap"): while one of our graphics that
   // carries its own words is on, the caption steps aside; any other caption that would land on the face moves just below it, or
   // above it when there's no room. The Studio's own options keep their caption places. The build follows the same rule (asset-search SKILL.md).
   const ourWords = o => !!o && !!(o.libraryId || /AURAi/.test(o.source || "")) && (+o.words > 0 || (Array.isArray(o.fields) && o.fields.some(f => f && String(f.text || "").trim())));   // words = visible words, counted by asset-search apply
@@ -3200,7 +3207,7 @@ function visPlayer() {
     if (sp.cam === "splitTop") return [Math.max(0, (H.top - .25) / 2), Math.max(0, (H.bot - .25) / 2)];
     return [H.top, H.bot];
   }
-  // AURAi (the owner 2026-11-08 "avoid those text overlap error"): on a 16:9 reel any graphic that carries words takes the caption's
+  // AURAi (Jet 2026-11-08 "avoid those text overlap error"): on a 16:9 reel any graphic that carries words takes the caption's
   // place for its span (the template's own hide rule: "a headline already shows the words, so no caption is drawn")
   const wordedWide = o => isWideReel() && !!o && Array.isArray(o.fields) && o.fields.some(f => f && String(f.text || "").trim());
   function caption(sl, o) {
@@ -3209,7 +3216,7 @@ function visPlayer() {
     let pos = (L.pos && L.pos[lay]) || (L.autoPos && L.autoPos[lay]) || CAT.defaultPositions[lay] || CAT.defaultPositions.full;
     const F = faceBand(sl, o), HALF = .045;
     if (F && pos.y + HALF > F[0] && pos.y - HALF < F[1]) pos = { ...pos, y: F[1] + HALF + .02 <= .92 ? F[1] + HALF + .02 : Math.max(.08, F[0] - HALF - .02) };
-    // AURAi (the owner 2026-11-09 "we can put that in the middle rn overlapping with text"): a picture placed on the camera never covers the caption.
+    // AURAi (Jet 2026-11-09 "we can put that in the middle rn overlapping with text"): a picture placed on the camera never covers the caption.
     // The caption moves just above the picture when that stays off the face, else just below it.
     const sp = bakedOn(sl, o) ? null : spotOf(sl, o);
     if (sp && sp.cam !== "none" && (sp.w < 1 || sp.h < 1)) { const P0 = sp.y - sp.h / 2, P1 = sp.y + sp.h / 2;
@@ -3217,7 +3224,7 @@ function visPlayer() {
         pos = { ...pos, y: up >= .06 && (!F || up - HALF >= F[1]) ? up : down <= .94 ? down : up }; } }
     const capEl = h("div", { class: "drag cap", style: { left: pos.x * 100 + "%", top: pos.y * 100 + "%" } }, capPreview(cs, ws.length > 2 ? ws : [...ws, ...ws, ...ws].slice(0, 3), (L.capType || {})[lay]));
     capBox.append(capEl);
-    // Clyp (the owner 2026-11-09, after the Swapping badge fix: "not just for this tempalte, update our system as well"): a full-screen
+    // Clyp (Jet 2026-11-09, after the Swapping badge fix: "not just for this tempalte, update our system as well"): a full-screen
     // graphic page (a badge, card or panel drawn somewhere on a see-through page) never covers the caption either, in every
     // template. Where the page draws is read from its finished still (the option's transparent PNG thumb): the caption moves to
     // the nearest clear band, off the face, the same way it steps off a placed picture above.
@@ -3231,7 +3238,7 @@ function visPlayer() {
     if (t >= t0 && t < t1 && !on) enter(); if (t >= t1 && on) leave();
     if (t >= t1 + PAD) { clearInterval(raf); if (useCam) cam.pause(); wait = setTimeout(start, 500); }
   }
-  // Clyp (the owner 2026-11-10: "when i click ... its not showing instantly, like i gotta click twice"): a click or hover starts ON the
+  // Clyp (Jet 2026-11-10: "when i click ... its not showing instantly, like i gotta click twice"): a click or hover starts ON the
   // moment, so the option is on screen at once; only the replay loop (and play after a pause) keeps the 0.7 s lead-in
   function start(now) { clearInterval(raf); clearTimeout(wait); leave(); const a = now === true ? Math.max(0, S.sl.t0) : Math.max(0, S.sl.t0 - PAD); clock = a; playing = true; ico.classList.add("hidden"); if (useCam) { try { cam.currentTime = a; } catch {} cam.play().catch(() => {}); } last = performance.now(); raf = setInterval(tick, 33); }
   phone.onclick = () => { if (!S) return; if (playing) stop(); else start(); };
@@ -3258,7 +3265,7 @@ function rVisuals(v) {
   const note0 = cuAfterNote(); if (note0) w.append(note0);
   const list = h("div", { class: "card" }), player = visPlayer(); let hoverT = 0;
   const pickOf0 = sl => CH.visuals[sl.id] !== undefined ? CH.visuals[sl.id] : (sl.pick || 0);
-  // clyp-ownlib (the owner 2026-11-20 "fix those error, not showing properly"): an option whose file is gone (server: missing) is never shown or played
+  // clyp-ownlib (Jet 2026-11-20 "fix those error, not showing properly"): an option whose file is gone (server: missing) is never shown or played
   const pickOf = sl => { const p = pickOf0(sl), o = (sl.options || [])[p]; if (!o || !o.missing) return p; const j = (sl.options || []).findIndex(x => x && !x.missing); return j < 0 ? p : j; };
   for (const sl of vis.slots || []) {
     const pick = pickOf(sl);
@@ -3428,10 +3435,10 @@ function rPreview(v) {
   const mkBar = () => {
     const working = stOf("preview") === "working", id = cur.id;
     const sendB = h("button", { class: "btn" });
-    paintSend = () => { if (sendB.dataset.busy) return; const n = total(); sendB.textContent = n ? `Send ${n} note${n > 1 ? "s" : ""} to Claude` : "Send notes to Claude"; sendB.disabled = !n;      // the owner 2026-11-21 "fix live": notes send during a build too and go in as soon as it finishes
+    paintSend = () => { if (sendB.dataset.busy) return; const n = total(); sendB.textContent = n ? `Send ${n} note${n > 1 ? "s" : ""} to Claude` : "Send notes to Claude"; sendB.disabled = !n;      // Jet 2026-11-21 "fix live": notes send during a build too and go in as soon as it finishes
       sendB.title = working && n ? "Claude is building: your notes go in as soon as it finishes" : working ? "Claude is building: add notes, they go in as soon as it finishes" : (multi && n ? `Open notes: ${where()}. ` : "") + "Shortcut: ⌘↩"; };
     sendB.onclick = () => { const n = total(); if (!n) return toast("Add a note first: press N while watching"); sendB.dataset.busy = "1";
-      // AURAi (the owner 2026-11-09: "its not fixing my notes even when i send it to claude ... make sure theres not leak"): one round
+      // AURAi (Jet 2026-11-09: "its not fixing my notes even when i send it to claude ... make sure theres not leak"): one round
       // carries everything. Unsent timeline edits go with the notes ("edits" sends every pending edit AND the brief lists the open
       // notes, protocol.md), so nothing waits behind a second button.
       const ne = waitingEdits, what = `${n} note${n > 1 ? "s" : ""}` + (ne ? ` and ${ne} edit${ne > 1 ? "s" : ""}` : "");
@@ -3480,7 +3487,7 @@ function rPreview(v) {
     const pending = window._pvPending ? h("button", { class: "btn primary sm", title: "Claude finished a new preview. Save the note you're writing first (Enter): loading it starts the player again.", onclick: () => { window._pvPending = null; render(); } }, "New preview ready: load it") : null;
     const bar = h("div", { class: "rvBar" },
       multi ? h("div", { class: "vtabs" }, ...versions.map(x => h("button", { class: "chip" + (x.id === ver.id ? " on" : ""), onclick: () => { window._ver = x.id; render(); } }, x.label, chipN[x.id] = h("span", { class: "nbadge hidden" })))) : hist ? null : h("div", { class: "small muted" }, pv.label || "Preview"),
-      hist, pending,      // the owner 2026-11-12: What changed, Checks passed and Claude's notes are gone from this bar
+      hist, pending,      // Jet 2026-11-12: What changed, Checks passed and Claude's notes are gone from this bar
       working ? h("div", { class: "banner blue rvWork", style: { margin: 0, padding: "6px 12px" } }, h("div", { class: "spin" }), h("div", { class: "small" }, workLine(P.state.message, g))) : null,
       h("div", { class: "spacer" }),
       sendB, appr, exp, files,
@@ -3501,7 +3508,7 @@ function rPreview(v) {
     try { w.focus(); w.dispatchEvent(new w.KeyboardEvent("keydown", { key: e.key, code: e.code, shiftKey: e.shiftKey, altKey: e.altKey, metaKey: e.metaKey, ctrlKey: e.ctrlKey, bubbles: true, cancelable: true })); } catch {}
   };
   document.addEventListener("keydown", window._keys);
-  // the owner 2026-11-13: under step 6, one button per thing to make from this video; each opens its own page
+  // Jet 2026-11-13: under step 6, one button per thing to make from this video; each opens its own page
   const mores = [["carousel", "Carousel"], ["story", "Story"], ["trial", "Trial reels"]].filter(([k]) => !(window.clypOff && window.clypOff("page:" + k)));   // an edition can turn them off (clyp-edition.js)
   const moreRow = mores.length ? h("div", { class: "pvMore" }, h("span", { class: "small muted" }, "Make more from this video"),
     ...mores.map(([k, l]) => h("button", { class: "btn sm", onclick: () => goMore(k) }, l))) : null;

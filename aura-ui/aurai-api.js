@@ -1,4 +1,4 @@
-// AURAi's own account data for Settings (the owner 2026-11-09: "I want all of our connectors... to appear in settings...
+// AURAi's own account data for Settings (Jet 2026-11-09: "I want all of our connectors... to appear in settings...
 // make our settings more clean and neat... They can see whether they are approaching their weekly limits or daily limits").
 // Everything here is aura-ui's, kept in aura-ui/.data/ (hidden, never served). The Studio server is never changed: its
 // settings (folders, transcription, notifications) stay in its /api/config, which this only reads.
@@ -45,7 +45,7 @@ function findBin(name) {
 // the AI's own login lives under the real home (the editor server may run with the engine's private HOME)
 const REAL_ENV = () => ({ ...process.env, HOME: OS.userInfo().homedir });
 const run = (bin, args, ms) => new Promise(r => execFile(bin, args, { cwd: OS.tmpdir(), timeout: ms, maxBuffer: 4e6, env: REAL_ENV() }, (e, out, err) => r({ e, out: String(out || ""), err: String(err || "") })));
-// Claude's models, named as the Claude app names them (the owner 2026-12-13: "show exactly as claude does. so new version come up, it
+// Claude's models, named as the Claude app names them (Jet 2026-12-13: "show exactly as claude does. so new version come up, it
 // sync well as long as they are connected to claude"). Edits pass Claude Code's own aliases (opus, fable, sonnet, haiku), which
 // always mean the newest model of each; the names shown ("Opus 5.5") come from Claude Code itself: the first line it prints (the
 // "init" event) says which model an alias is right now, and the run is stopped there, before anything is asked. Read again
@@ -215,7 +215,7 @@ function visualsProgress(id) {
 }
 
 
-// Clyp (the owner 2026-11-09, on the bare "Claude is building your edit" spinner: "i want to add this a loading preview so we can see
+// Clyp (Jet 2026-11-09, on the bare "Claude is building your edit" spinner: "i want to add this a loading preview so we can see
 // how much it left to finish, and see its being work on"). Read straight off the disk, never from Claude, so it works for
 // every template: the files the build writes since the press (in the project and its build folder under .home/videos), the
 // step that implies, how long this creator's previews usually take (from earlier projects), and the newest pictures made.
@@ -226,7 +226,7 @@ function lastPress(dir) {
   try { for (const l of fs.readFileSync(path.join(dir, "handoff.jsonl"), "utf8").split("\n")) { try { const o = JSON.parse(l); const t = Date.parse(o.at) || 0; if (t) at = t; if (t && (o.build || o.stage === "preview")) build = t; } catch {} } } catch {}
   return { at, build };
 }
-// How long a preview build takes, honestly (the owner 2026-11-09, on "Taking longer than usual": "why is it taking longer than usal?").
+// How long a preview build takes, honestly (Jet 2026-11-09, on "Taking longer than usual": "why is it taking longer than usal?").
 // It used to be the median of every press -> video, which counted a quick edit re-render as a build and ignored size: a 21-moment
 // UI Screens build was told "usually 7 min". Now: full builds only (the Build press, never an edits re-render), as minutes per
 // moment, the same style's when there is one, times this project's moments.
@@ -260,7 +260,7 @@ function claudeActivity(id, since) {
   try { for (const e of fs.readdirSync(CCP, { withFileTypes: true })) {
     if (e.isFile() && e.name.endsWith(".jsonl")) add(path.join(CCP, e.name));
     else if (e.isDirectory()) { const sd = path.join(CCP, e.name, "subagents"); try { for (const f of fs.readdirSync(sd)) if (f.endsWith(".jsonl")) add(path.join(sd, f)); } catch {} }
-  } } catch { return null; }
+  } } catch { return workerActivity(id, since); }
   files.sort((a, b) => b.t - a.t);
   const sub = f => path.basename(path.dirname(f)) === "subagents";     // a helper handed the build counts before a whole chat
   const order = [...files.slice(0, 12).filter(x => sub(x.f)), ...files.slice(0, 12).filter(x => !sub(x.f))];
@@ -285,9 +285,25 @@ function claudeActivity(id, since) {
     // real progress through a check-and-fix loop: the problems the checks found (errors + warnings), most found -> now
     const counts = [...tail.matchAll(/(\d+) error\(s\), (\d+) warning\(s\)/g)].map(m => +m[1] + +m[2]);
     const most = counts.length ? Math.max(...counts) : 0, issues = counts.length >= 2 && most > 0 ? { most, now: counts[counts.length - 1] } : null;
-    return { lastAt: x.t, status, helper, doing, issues };
+    let bytes = 0; try { bytes = fs.statSync(x.f).size; } catch {}   // grows with every action Claude takes: the bar's work signal
+    return { lastAt: x.t, status, helper, doing, issues, bytes };
   }
-  return null;
+  return workerActivity(id, since);
+}
+// The background worker (bin/clyp-worker.mjs) runs Claude with the creator's real home, so its chats are not under this
+// app's private ~/.claude: read the worker's own run log for this project instead (.studio-data/worker-runs/<run>.jsonl,
+// Claude's stream of actions) and its status file for whether that run is still going.
+function workerActivity(id, since) {
+  const dir = path.join(STUDIO, "worker-runs"); let best = null;
+  try { for (const f of fs.readdirSync(dir)) if (f.endsWith("-" + id + ".jsonl")) { const p = path.join(dir, f), st = fs.statSync(p); if (st.mtimeMs >= since && (!best || st.mtimeMs > best.t)) best = { p, t: st.mtimeMs, size: st.size }; } } catch { return null; }
+  if (!best) return null;
+  const ws = readJSON(path.join(STUDIO, "worker-status.json"), {}) || {}, on = (ws.running || []).some(r => r && r.id === id);
+  const tail = tailOf(best.p, 300e3);
+  const cmds = [...tail.matchAll(/"name":"Bash","input":\{"command":"((?:[^"\\]|\\.){0,400})/g)].map(m => m[1]), last = cmds[cmds.length - 1] || "";
+  const doing = /hyperframes[^ ]* render|render_lock|ffmpeg[^|]*\.mp4/.test(last) ? "render" : /hyperframes[^ ]* (check|lint)|vis_check|build-check|frames\.jpg/.test(last) ? "check" : last ? "build" : "";
+  const counts = [...tail.matchAll(/(\d+) error\(s\), (\d+) warning\(s\)/g)].map(m => +m[1] + +m[2]);
+  const most = counts.length ? Math.max(...counts) : 0, issues = counts.length >= 2 && most > 0 ? { most, now: counts[counts.length - 1] } : null;
+  return { lastAt: best.t, status: on ? "busy" : "idle", helper: false, doing, issues, bytes: best.size, worker: true };
 }
 function buildProgress(id) {
   if (!/^[\w-]+$/.test(id)) return {};
@@ -343,12 +359,12 @@ module.exports = function auraiApi(req, res, p, isOwnPage) {
       const b = await body(req), a = account();
       if (b.parallel !== undefined) { if (![1, 2, 3].includes(b.parallel)) bad(400, "parallel is 1, 2 or 3"); a.prefs.parallel = b.parallel; }
       if (b.sound !== undefined) { if (typeof b.sound !== "boolean") bad(400, "sound is true or false"); a.prefs.sound = b.sound; }
-      // the Claude model edits run on (the owner 2026-12-13: "they can set model so that if they want better quality they gonna swtih to
+      // the Claude model edits run on (Jet 2026-12-13: "they can set model so that if they want better quality they gonna swtih to
       // better, if they want lower model they will"): read by bin/clyp-worker.mjs and chief-api.js at the start of each run
       if (b.model !== undefined) { if (!ALIASES.includes(b.model)) bad(400, "model is " + ALIASES.join(", ")); a.prefs.model = b.model; }
-      // the AI that edits, Antigravity's model and the effort (the owner 2026-12-13: "just do aniti gravity for now ... im using that free
+      // the AI that edits, Antigravity's model and the effort (Jet 2026-12-13: "just do aniti gravity for now ... im using that free
       // usage to edit free"; "model selection and effot mode swtich ... make sure it use the one we chose"): read by both workers
-      if (b.ai !== undefined) a.prefs.ai = "claude";   // Claude only (the owner 2026-12-13)
+      if (b.ai !== undefined) a.prefs.ai = "claude";   // Claude only (Jet 2026-12-13)
       if (b.agModel !== undefined) { if (!/^[\w.-]{1,80}$/.test(String(b.agModel))) bad(400, "Pick a model from the list"); a.prefs.agModel = String(b.agModel); }
       if (b.effort !== undefined) { if (!["", "low", "medium", "high", "xhigh", "max"].includes(b.effort)) bad(400, "effort is low, medium, high, xhigh or max"); a.prefs.effort = b.effort; }
       if (b.marked && typeof b.marked === "object") for (const k of ["chrome", "pinterest"]) if (typeof b.marked[k] === "boolean") a.prefs.marked = { ...a.prefs.marked, [k]: b.marked[k] };
