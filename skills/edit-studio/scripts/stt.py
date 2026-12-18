@@ -676,16 +676,18 @@ def detect_language(audio, progress=None):
     """"mya" when the footage is spoken Burmese, "en" when English, else the detected code; None when it can't be checked
     (no ElevenLabs key, no ffmpeg, no internet). Sends only the first 30 seconds with no language set, and trusts Myanmar
     letters in the words over the code (Burmese mixed with English words can be labelled English)."""
-    if not el_key(False):
-        return None
     clip = _snippet(audio)
     if not clip:
         return None
     try:
         if progress:
             progress("Checking the language")
-        J = _elevenlabs(clip, False, None, None, False)
-    except STTError:
+        if el_key(False):
+            J = _elevenlabs(clip, False, None, None, False)
+        else:                                                           # no key: this computer's whisper tells the language
+            W, meta = _hf(clip, None, lambda *a: None)
+            J = {"words": W, "language_code": meta.get("detectedLanguage")}
+    except Exception:
         return None
     finally:
         try: os.remove(clip)
@@ -702,8 +704,9 @@ def detect_language(audio, progress=None):
     return code or None
 def transcribe(audio, diarize=False, keyterms=None, language=CONFIG, events=True, speakers=None, use=None, progress=None):
     """language: the creator's setting by default (default_language()); None lets the transcriber detect it.
-    With the setting at "en" or "auto" the footage is checked first (detect_language): Burmese footage is transcribed as
-    Burmese, with the Burmese number and score words as hints. Pass an explicit language to skip the check.
+    The footage is checked first (detect_language, ElevenLabs or this computer's whisper): with the setting at "en" or
+    "auto", Burmese footage is transcribed as Burmese, with the Burmese number and score words as hints; with it at Burmese,
+    clearly English footage is transcribed as English. Pass an explicit language to skip the check.
     speakers = a known number of people (ElevenLabs only). use = "elevenlabs" | "local" overrides the engine.
     progress(step, pct=None, eta_s=None) is told what is happening (the model download, with pct and eta)."""
     if language == CONFIG:
@@ -713,6 +716,10 @@ def transcribe(audio, diarize=False, keyterms=None, language=CONFIG, events=True
             if found:
                 language = found
                 print(f"NOTE language check: this footage is {'Burmese' if found == 'mya' else found}; transcribing it as that.")
+        elif language in BURMESE:                                      # set to Burmese, but the creator may speak English here
+            if detect_language(audio, progress) == "en":                 # only a clear English switches (Burmese stays Burmese)
+                language = "en"
+                print("NOTE language check: this footage is English, though the setting is Burmese; transcribing it as English.")
     e = (use or engine()).lower()
     if language in BURMESE:
         language = "mya" if e.startswith("eleven") else "my"            # on-device whisper names Burmese "my"
