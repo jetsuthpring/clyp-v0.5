@@ -1,0 +1,12 @@
+{
+ "only": [
+  "kit:hook-box",
+  "kit:counter",
+  "kit:notifications",
+  "kit:steps",
+  "kit:versus",
+  "kit:checklist",
+  "kit:offer"
+ ],
+ "why": "this edition's animations: plan every picture option from these, nothing else"
+}

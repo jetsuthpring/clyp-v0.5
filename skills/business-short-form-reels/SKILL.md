@@ -246,7 +246,10 @@ Studio's project folder, `OUT` = a folder for this reel next to the Studio's foo
   `visuals.json` slot per block's graphic (`layout` `full`, `split` or `anim`), each with at least two other graphics.
   **Three options on every moment, each with its picture, from what Clyp already has** (Jet 2026-12-19: "need to show 3 option
   variations for all ... with what it has"; "these aren't working, show properly"): every slot has exactly 3 options (the one you
-  chose + 2 real alternatives) made from the pack's own library, kit graphics and asset search, never a paid generator, and each carries a real `thumb`
+  chose + 2 real alternatives) made from the pack's own library, kit graphics and asset search, never a paid generator, and each carries a real `thumb`.
+  **A pack with `library/offer-only.json`** (Clyp v0.5): its `only` list (the kit animations it ships) is the WHOLE choice: every option
+  on every moment is one of those pieces (different pieces, or one piece with different words), with no web search, no other library
+  piece and no hand-made page. Make each with `aura-library/scripts/lib_option.py` (the kit piece as a page + PNG thumb, with your words)
   (or `src`), the built frame for the graphic you chose and the asset search's page + PNG for the others, never a name alone.
   If the picture search isn't ready (`library/brain/.venv` missing), run `tools/setup-brain.sh` first (about a minute), then plan.
 - **The hook**: the brief's two lines go in `K.hook(line1, line2, out)`, and `build.py` always runs as `STUDIO_PROJECT=<proj> python3 build.py`: the hook then draws the style the creator picked on The look (`white-block`, the default and the approved look; `block-accent`, `glass-pill`, `serif-headline`, `stacked-caps`, `lower-box`, or `none` for no hook), with their hook options, a moved hook and the bracket line. By hand: `K.hook(a, b, out, style="glass-pill", opts={"tint": "dark"}, pos={"x": 0.5, "y": 0.2})`. The brief's caption, sound and layout lines win over the defaults here.
