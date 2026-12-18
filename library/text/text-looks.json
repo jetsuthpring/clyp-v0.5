@@ -1,0 +1,1120 @@
+{
+ "source": "AURAi web/src/textLooks.ts (copied 2026-11-08)",
+ "note": "css_en/css_my = the full CSS AURAi applies (lookCss). Animations (ANIMS) are implemented in AURAi web/public/hand.js, copied as hand.js.src.",
+ "groups": [
+  [
+   "design",
+   "Design"
+  ],
+  [
+   "creators",
+   "Creators"
+  ],
+  [
+   "all",
+   "All"
+  ],
+  [
+   "box",
+   "Box"
+  ],
+  [
+   "outline",
+   "Outline"
+  ],
+  [
+   "shadow",
+   "Shadow"
+  ],
+  [
+   "glow",
+   "Glow"
+  ],
+  [
+   "basic",
+   "Basic"
+  ]
+ ],
+ "fonts": {
+  "en": [
+   "Montserrat",
+   "Poppins",
+   "Inter",
+   "Archivo Black",
+   "Anton",
+   "Bebas Neue",
+   "Oswald",
+   "Bangers",
+   "Sigmar One",
+   "Francois One",
+   "Changa One",
+   "Patua One",
+   "Comfortaa",
+   "Playfair Display",
+   "Caveat",
+   "Permanent Marker",
+   "Righteous",
+   "Bree Serif",
+   "Coda",
+   "Silkscreen",
+   "Audiowide",
+   "Limelight",
+   "Pacifico",
+   "Bungee",
+   "Bungee Shade",
+   "Bungee Inline",
+   "Bungee Spice",
+   "Nabla",
+   "Honk",
+   "Monoton",
+   "Rubik",
+   "Rubik Glitch",
+   "Rubik Wet Paint",
+   "Rubik Bubbles",
+   "Rubik Doodle Shadow",
+   "Rubik Vinyl",
+   "Rubik Beastly",
+   "Rubik Mono One",
+   "Bowlby One",
+   "Luckiest Guy",
+   "Titan One",
+   "Lilita One",
+   "Fredoka",
+   "Chewy",
+   "Paytone One",
+   "Russo One",
+   "Black Ops One",
+   "Orbitron",
+   "Press Start 2P",
+   "VT323",
+   "Staatliches",
+   "Londrina Solid",
+   "Londrina Sketch",
+   "Creepster",
+   "Frijole",
+   "Shrikhand",
+   "Lobster",
+   "Kaushan Script",
+   "Knewave",
+   "Rock Salt",
+   "Abril Fatface"
+  ],
+  "my": [
+   "Noto Sans Myanmar",
+   "Padauk",
+   "Pyidaungsu",
+   "Khyay",
+   "Tharlon",
+   "Noto Serif Myanmar",
+   "Myanmar Waso",
+   "Myanmar Ponenyet",
+   "Myanmar Kuttar",
+   "Myanmar Nayone",
+   "Myanmar Thuriya",
+   "Myanmar Tagu",
+   "Myanmar Phetsot",
+   "Myanmar Pauklay",
+   "Myanmar Yinmar",
+   "Myanmar Sabae",
+   "Myanmar Njaun",
+   "Myanmar Gantgaw",
+   "Myanmar Chatu",
+   "Myanmar Chatu Light",
+   "Myanmar Square Light",
+   "Myanmar Phiksel",
+   "Myanmar Phiksel Smooth",
+   "Myanmar Angoun",
+   "Myanmar Sagar",
+   "Myanmar Sanpya",
+   "Myanmar Sans Pro",
+   "Myanmar Black",
+   "Masterpiece Uni Round",
+   "Myanmar Census",
+   "Myanmar Square",
+   "Myanmar Head One"
+  ]
+ },
+ "anims": {
+  "in": [
+   [
+    "none",
+    "None"
+   ],
+   [
+    "fade",
+    "Fade In"
+   ],
+   [
+    "zoom",
+    "Zoom In"
+   ],
+   [
+    "slideRight",
+    "Slide Right"
+   ],
+   [
+    "slideUp",
+    "Slide Up"
+   ],
+   [
+    "bounceLeft",
+    "Bounce Left"
+   ],
+   [
+    "type",
+    "Type"
+   ],
+   [
+    "blurGlow",
+    "Blurry Glow"
+   ],
+   [
+    "wave",
+    "Wave Bounce"
+   ],
+   [
+    "popIn",
+    "Devin Pop"
+   ],
+   [
+    "blurReveal",
+    "Devin Reveal"
+   ],
+   [
+    "popUp",
+    "ve.io Pop"
+   ],
+   [
+    "popSmooth",
+    "Smooth Pop"
+   ],
+   [
+    "popDown",
+    "Pop Down"
+   ],
+   [
+    "spring",
+    "Spring Twist"
+   ],
+   [
+    "shake",
+    "Magnify and Shake"
+   ]
+  ],
+  "out": [
+   [
+    "none",
+    "None"
+   ],
+   [
+    "fade",
+    "Fade Out"
+   ],
+   [
+    "slideLeft",
+    "Slide Left"
+   ],
+   [
+    "bounceOut",
+    "Bounce Out"
+   ],
+   [
+    "blowAway",
+    "Blow Away"
+   ],
+   [
+    "hyperzoom",
+    "Hyperzoom"
+   ]
+  ],
+  "loop": [
+   [
+    "none",
+    "None"
+   ],
+   [
+    "pulse",
+    "Pulse"
+   ],
+   [
+    "wobble",
+    "Wobble"
+   ],
+   [
+    "float",
+    "Float"
+   ],
+   [
+    "jitter",
+    "Tremble"
+   ],
+   [
+    "glow",
+    "Pumping Glow"
+   ]
+  ]
+ },
+ "presets": [
+  {
+   "id": "plain",
+   "name": "Plain",
+   "css": "color:#fff;text-shadow:0 .03em .12em rgba(0,0,0,.55)",
+   "en": "Montserrat",
+   "my": "Noto Sans Myanmar",
+   "group": "basic",
+   "box": false,
+   "css_en": "color:#fff;text-shadow:0 .03em .12em rgba(0,0,0,.55);font-family:'Montserrat',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;text-shadow:0 .03em .12em rgba(0,0,0,.55);font-family:'Noto Sans Myanmar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "p1",
+   "name": "Black pill",
+   "css": "color:#fff;background:#000;padding:.08em .22em;border-radius:.25em",
+   "en": "Poppins",
+   "my": "Noto Sans Myanmar",
+   "group": "box",
+   "box": true,
+   "css_en": "color:#fff;background:#000;padding:.08em .22em;border-radius:.25em;font-family:'Poppins',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;background:#000;padding:.08em .22em;border-radius:.25em;font-family:'Noto Sans Myanmar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0;padding:.16em .36em .3em;border-radius:.3em"
+  },
+  {
+   "id": "p2",
+   "name": "White pill",
+   "css": "color:#000;background:#fff;padding:.08em .22em;border-radius:.25em",
+   "en": "Poppins",
+   "my": "Noto Sans Myanmar",
+   "group": "box",
+   "box": true,
+   "css_en": "color:#000;background:#fff;padding:.08em .22em;border-radius:.25em;font-family:'Poppins',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#000;background:#fff;padding:.08em .22em;border-radius:.25em;font-family:'Noto Sans Myanmar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0;padding:.16em .36em .3em;border-radius:.3em"
+  },
+  {
+   "id": "p3",
+   "name": "Outline",
+   "css": "color:#fff;-webkit-text-stroke:.08em #000;paint-order:stroke fill",
+   "en": "Montserrat",
+   "my": "Khyay",
+   "group": "outline",
+   "box": false,
+   "css_en": "color:#fff;-webkit-text-stroke:.08em #000;paint-order:stroke fill;font-family:'Montserrat',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;-webkit-text-stroke:.08em #000;paint-order:stroke fill;font-family:'Khyay','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "p4",
+   "name": "Black outline",
+   "css": "color:#000;-webkit-text-stroke:.08em #fff;paint-order:stroke fill",
+   "en": "Montserrat",
+   "my": "Khyay",
+   "group": "outline",
+   "box": false,
+   "css_en": "color:#000;-webkit-text-stroke:.08em #fff;paint-order:stroke fill;font-family:'Montserrat',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#000;-webkit-text-stroke:.08em #fff;paint-order:stroke fill;font-family:'Khyay','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "p5",
+   "name": "Purple box",
+   "css": "color:#fff;background:#8120fd;padding:.08em .22em;border-radius:.25em",
+   "en": "Poppins",
+   "my": "Noto Sans Myanmar",
+   "group": "box",
+   "box": true,
+   "css_en": "color:#fff;background:#8120fd;padding:.08em .22em;border-radius:.25em;font-family:'Poppins',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;background:#8120fd;padding:.08em .22em;border-radius:.25em;font-family:'Noto Sans Myanmar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0;padding:.16em .36em .3em;border-radius:.3em"
+  },
+  {
+   "id": "p6",
+   "name": "Yellow box",
+   "css": "color:#000;background:#ffde00;padding:.08em .22em;border-radius:.25em",
+   "en": "Archivo Black",
+   "my": "Myanmar Ponenyet",
+   "group": "box",
+   "box": true,
+   "css_en": "color:#000;background:#ffde00;padding:.08em .22em;border-radius:.25em;font-family:'Archivo Black',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#000;background:#ffde00;padding:.08em .22em;border-radius:.25em;font-family:'Myanmar Ponenyet','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0;padding:.16em .36em .3em;border-radius:.3em"
+  },
+  {
+   "id": "p7",
+   "name": "Ice drop",
+   "css": "color:#83d5eb;-webkit-text-stroke:.08em #0e1ed7;paint-order:stroke fill;text-shadow:-.057em .057em 0 #0e1ed7",
+   "en": "Sigmar One",
+   "my": "Myanmar Waso",
+   "group": "shadow",
+   "box": false,
+   "css_en": "color:#83d5eb;-webkit-text-stroke:.08em #0e1ed7;paint-order:stroke fill;text-shadow:-.057em .057em 0 #0e1ed7;font-family:'Sigmar One',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#83d5eb;-webkit-text-stroke:.08em #0e1ed7;paint-order:stroke fill;text-shadow:-.057em .057em 0 #0e1ed7;font-family:'Myanmar Waso','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "p8",
+   "name": "Hard drop",
+   "css": "color:#fff;-webkit-text-stroke:.08em #000;paint-order:stroke fill;text-shadow:-.057em .057em 0 #000",
+   "en": "Anton",
+   "my": "Myanmar Kuttar",
+   "group": "shadow",
+   "box": false,
+   "css_en": "color:#fff;-webkit-text-stroke:.08em #000;paint-order:stroke fill;text-shadow:-.057em .057em 0 #000;font-family:'Anton',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;-webkit-text-stroke:.08em #000;paint-order:stroke fill;text-shadow:-.057em .057em 0 #000;font-family:'Myanmar Kuttar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "p9",
+   "name": "Mint pill",
+   "css": "color:#69f0ae;background:#000;padding:.08em .22em;border-radius:.25em",
+   "en": "Poppins",
+   "my": "Noto Sans Myanmar",
+   "group": "box",
+   "box": true,
+   "css_en": "color:#69f0ae;background:#000;padding:.08em .22em;border-radius:.25em;font-family:'Poppins',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#69f0ae;background:#000;padding:.08em .22em;border-radius:.25em;font-family:'Noto Sans Myanmar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0;padding:.16em .36em .3em;border-radius:.3em"
+  },
+  {
+   "id": "p10",
+   "name": "Pink neon",
+   "css": "color:#fff;-webkit-text-stroke:.04em #e8005d;text-shadow:0 0 .03em #e8005d,0 0 .12em #e8005d",
+   "en": "Bebas Neue",
+   "my": "Myanmar Thuriya",
+   "group": "glow",
+   "box": false,
+   "css_en": "color:#fff;-webkit-text-stroke:.04em #e8005d;text-shadow:0 0 .03em #e8005d,0 0 .12em #e8005d;font-family:'Bebas Neue',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;-webkit-text-stroke:.04em #e8005d;text-shadow:0 0 .03em #e8005d,0 0 .12em #e8005d;font-family:'Myanmar Thuriya','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "p11",
+   "name": "Green shadow",
+   "css": "color:#000;text-shadow:.057em .057em 0 #4edd61",
+   "en": "Archivo Black",
+   "my": "Myanmar Ponenyet",
+   "group": "shadow",
+   "box": false,
+   "css_en": "color:#000;text-shadow:.057em .057em 0 #4edd61;font-family:'Archivo Black',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#000;text-shadow:.057em .057em 0 #4edd61;font-family:'Myanmar Ponenyet','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "p12",
+   "name": "Gold red",
+   "css": "color:#f5be32;text-shadow:.057em .057em 0 #b11f1a",
+   "en": "Anton",
+   "my": "Myanmar Nayone",
+   "group": "shadow",
+   "box": false,
+   "css_en": "color:#f5be32;text-shadow:.057em .057em 0 #b11f1a;font-family:'Anton',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#f5be32;text-shadow:.057em .057em 0 #b11f1a;font-family:'Myanmar Nayone','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "p13",
+   "name": "Butter",
+   "css": "color:#f2d954;-webkit-text-stroke:.16em #16162d;paint-order:stroke fill",
+   "en": "Bangers",
+   "my": "Myanmar Waso",
+   "group": "outline",
+   "box": false,
+   "css_en": "color:#f2d954;-webkit-text-stroke:.16em #16162d;paint-order:stroke fill;font-family:'Bangers',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#f2d954;-webkit-text-stroke:.16em #16162d;paint-order:stroke fill;font-family:'Myanmar Waso','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "p14",
+   "name": "Sky",
+   "css": "color:#58a1e7;-webkit-text-stroke:.16em #fff;paint-order:stroke fill",
+   "en": "Sigmar One",
+   "my": "Myanmar Pauklay",
+   "group": "outline",
+   "box": false,
+   "css_en": "color:#58a1e7;-webkit-text-stroke:.16em #fff;paint-order:stroke fill;font-family:'Sigmar One',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#58a1e7;-webkit-text-stroke:.16em #fff;paint-order:stroke fill;font-family:'Myanmar Pauklay','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "e1",
+   "name": "Red pop",
+   "css": "color:#e8343f;-webkit-text-stroke:.1em #fff;paint-order:stroke fill;text-shadow:.03em .05em .06em rgba(0,0,0,.35)",
+   "en": "Archivo Black",
+   "my": "Myanmar Ponenyet",
+   "group": "outline",
+   "box": false,
+   "css_en": "color:#e8343f;-webkit-text-stroke:.1em #fff;paint-order:stroke fill;text-shadow:.03em .05em .06em rgba(0,0,0,.35);font-family:'Archivo Black',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#e8343f;-webkit-text-stroke:.1em #fff;paint-order:stroke fill;text-shadow:.03em .05em .06em rgba(0,0,0,.35);font-family:'Myanmar Ponenyet','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "e3",
+   "name": "Gold",
+   "css": "background:linear-gradient(#ffe27a,#f2a900);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .03em 0 #c77d00)",
+   "en": "Anton",
+   "my": "Myanmar Nayone",
+   "group": "glow",
+   "box": false,
+   "css_en": "background:linear-gradient(#ffe27a,#f2a900);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .03em 0 #c77d00);font-family:'Anton',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "background:linear-gradient(#ffe27a,#f2a900);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .03em 0 #c77d00);font-family:'Myanmar Nayone','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "e6",
+   "name": "Warm glow",
+   "css": "color:#ffc21a;text-shadow:0 0 .15em #ff9a00,0 0 .35em rgba(255,140,0,.6)",
+   "en": "Bebas Neue",
+   "my": "Myanmar Thuriya",
+   "group": "glow",
+   "box": false,
+   "css_en": "color:#ffc21a;text-shadow:0 0 .15em #ff9a00,0 0 .35em rgba(255,140,0,.6);font-family:'Bebas Neue',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#ffc21a;text-shadow:0 0 .15em #ff9a00,0 0 .35em rgba(255,140,0,.6);font-family:'Myanmar Thuriya','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "e14",
+   "name": "Chrome",
+   "css": "background:linear-gradient(#f5f5f5 0%,#9aa0a6 50%,#e8e8e8 52%,#5f6368 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .04em .04em rgba(0,0,0,.4))",
+   "en": "Archivo Black",
+   "my": "Myanmar Phetsot",
+   "group": "glow",
+   "box": false,
+   "css_en": "background:linear-gradient(#f5f5f5 0%,#9aa0a6 50%,#e8e8e8 52%,#5f6368 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .04em .04em rgba(0,0,0,.4));font-family:'Archivo Black',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "background:linear-gradient(#f5f5f5 0%,#9aa0a6 50%,#e8e8e8 52%,#5f6368 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .04em .04em rgba(0,0,0,.4));font-family:'Myanmar Phetsot','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "e16",
+   "name": "Dark glow",
+   "css": "color:#fff;text-shadow:0 0 .12em #000,0 0 .3em #000,0 0 .5em rgba(0,0,0,.7)",
+   "en": "Montserrat",
+   "my": "Noto Sans Myanmar",
+   "group": "glow",
+   "box": false,
+   "css_en": "color:#fff;text-shadow:0 0 .12em #000,0 0 .3em #000,0 0 .5em rgba(0,0,0,.7);font-family:'Montserrat',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;text-shadow:0 0 .12em #000,0 0 .3em #000,0 0 .5em rgba(0,0,0,.7);font-family:'Noto Sans Myanmar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "e18",
+   "name": "Pink haze",
+   "css": "color:#ff4f9a;-webkit-text-stroke:.03em #fff;text-shadow:0 0 .1em #fff,0 0 .3em #ff7eb6",
+   "en": "Bangers",
+   "my": "Myanmar Pauklay",
+   "group": "glow",
+   "box": false,
+   "css_en": "color:#ff4f9a;-webkit-text-stroke:.03em #fff;text-shadow:0 0 .1em #fff,0 0 .3em #ff7eb6;font-family:'Bangers',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#ff4f9a;-webkit-text-stroke:.03em #fff;text-shadow:0 0 .1em #fff,0 0 .3em #ff7eb6;font-family:'Myanmar Pauklay','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "e19",
+   "name": "Red box",
+   "css": "color:#fff;background:#d7262e;padding:.05em .18em;text-shadow:0 .03em 0 rgba(0,0,0,.4)",
+   "en": "Oswald",
+   "my": "Myanmar Kuttar",
+   "group": "box",
+   "box": true,
+   "css_en": "color:#fff;background:#d7262e;padding:.05em .18em;text-shadow:0 .03em 0 rgba(0,0,0,.4);font-family:'Oswald',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;background:#d7262e;padding:.05em .18em;text-shadow:0 .03em 0 rgba(0,0,0,.4);font-family:'Myanmar Kuttar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0;padding:.16em .36em .3em;border-radius:.3em"
+  },
+  {
+   "id": "serif",
+   "name": "Editorial",
+   "css": "color:#fff;font-style:italic;text-shadow:0 .02em .1em rgba(0,0,0,.5)",
+   "en": "Playfair Display",
+   "my": "Noto Serif Myanmar",
+   "group": "basic",
+   "box": false,
+   "css_en": "color:#fff;font-style:italic;text-shadow:0 .02em .1em rgba(0,0,0,.5);font-family:'Playfair Display',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;font-style:italic;text-shadow:0 .02em .1em rgba(0,0,0,.5);font-family:'Noto Serif Myanmar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "hand",
+   "name": "Marker",
+   "css": "color:#fff;text-shadow:0 .03em .08em rgba(0,0,0,.6)",
+   "en": "Permanent Marker",
+   "my": "Myanmar Sabae",
+   "group": "basic",
+   "box": false,
+   "css_en": "color:#fff;text-shadow:0 .03em .08em rgba(0,0,0,.6);font-family:'Permanent Marker',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;text-shadow:0 .03em .08em rgba(0,0,0,.6);font-family:'Myanmar Sabae','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "b1",
+   "name": "Soft dark box",
+   "css": "color:#fff;background:rgba(0,0,0,.62);padding:.08em .26em;border-radius:.3em",
+   "en": "Inter",
+   "my": "Pyidaungsu",
+   "group": "box",
+   "box": true,
+   "css_en": "color:#fff;background:rgba(0,0,0,.62);padding:.08em .26em;border-radius:.3em;font-family:'Inter',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;background:rgba(0,0,0,.62);padding:.08em .26em;border-radius:.3em;font-family:'Pyidaungsu','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0;padding:.16em .36em .3em;border-radius:.3em"
+  },
+  {
+   "id": "b2",
+   "name": "Red pill",
+   "css": "color:#fff;background:#ff3b24;padding:.08em .3em;border-radius:1em",
+   "en": "Poppins",
+   "my": "Myanmar Ponenyet",
+   "group": "box",
+   "box": true,
+   "css_en": "color:#fff;background:#ff3b24;padding:.08em .3em;border-radius:1em;font-family:'Poppins',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;background:#ff3b24;padding:.08em .3em;border-radius:1em;font-family:'Myanmar Ponenyet','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0;padding:.16em .36em .3em;border-radius:.3em"
+  },
+  {
+   "id": "b3",
+   "name": "Blue box",
+   "css": "color:#fff;background:#1d5cff;padding:.08em .22em;border-radius:.18em",
+   "en": "Montserrat",
+   "my": "Myanmar Kuttar",
+   "group": "box",
+   "box": true,
+   "css_en": "color:#fff;background:#1d5cff;padding:.08em .22em;border-radius:.18em;font-family:'Montserrat',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;background:#1d5cff;padding:.08em .22em;border-radius:.18em;font-family:'Myanmar Kuttar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0;padding:.16em .36em .3em;border-radius:.3em"
+  },
+  {
+   "id": "b4",
+   "name": "Lime box",
+   "css": "color:#0d0d0d;background:#b8ff3c;padding:.08em .22em;border-radius:.18em",
+   "en": "Archivo Black",
+   "my": "Myanmar Phetsot",
+   "group": "box",
+   "box": true,
+   "css_en": "color:#0d0d0d;background:#b8ff3c;padding:.08em .22em;border-radius:.18em;font-family:'Archivo Black',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#0d0d0d;background:#b8ff3c;padding:.08em .22em;border-radius:.18em;font-family:'Myanmar Phetsot','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0;padding:.16em .36em .3em;border-radius:.3em"
+  },
+  {
+   "id": "b5",
+   "name": "Pink pill",
+   "css": "color:#fff;background:#ff4fa3;padding:.08em .3em;border-radius:1em",
+   "en": "Changa One",
+   "my": "Myanmar Waso",
+   "group": "box",
+   "box": true,
+   "css_en": "color:#fff;background:#ff4fa3;padding:.08em .3em;border-radius:1em;font-family:'Changa One',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;background:#ff4fa3;padding:.08em .3em;border-radius:1em;font-family:'Myanmar Waso','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0;padding:.16em .36em .3em;border-radius:.3em"
+  },
+  {
+   "id": "b6",
+   "name": "Cream note",
+   "css": "color:#2b2118;background:#fff3d6;padding:.1em .3em;border-radius:.12em;text-shadow:none",
+   "en": "Caveat",
+   "my": "Myanmar Sabae",
+   "group": "box",
+   "box": true,
+   "css_en": "color:#2b2118;background:#fff3d6;padding:.1em .3em;border-radius:.12em;text-shadow:none;font-family:'Caveat',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#2b2118;background:#fff3d6;padding:.1em .3em;border-radius:.12em;text-shadow:none;font-family:'Myanmar Sabae','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0;padding:.16em .36em .3em;border-radius:.3em"
+  },
+  {
+   "id": "o1",
+   "name": "Yellow outline",
+   "css": "color:#ffe14d;-webkit-text-stroke:.12em #000;paint-order:stroke fill",
+   "en": "Bangers",
+   "my": "Myanmar Ponenyet",
+   "group": "outline",
+   "box": false,
+   "css_en": "color:#ffe14d;-webkit-text-stroke:.12em #000;paint-order:stroke fill;font-family:'Bangers',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#ffe14d;-webkit-text-stroke:.12em #000;paint-order:stroke fill;font-family:'Myanmar Ponenyet','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "o2",
+   "name": "Red outline",
+   "css": "color:#fff;-webkit-text-stroke:.14em #e3241b;paint-order:stroke fill",
+   "en": "Archivo Black",
+   "my": "Myanmar Kuttar",
+   "group": "outline",
+   "box": false,
+   "css_en": "color:#fff;-webkit-text-stroke:.14em #e3241b;paint-order:stroke fill;font-family:'Archivo Black',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;-webkit-text-stroke:.14em #e3241b;paint-order:stroke fill;font-family:'Myanmar Kuttar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "o3",
+   "name": "Double outline",
+   "css": "color:#fff;-webkit-text-stroke:.1em #000;paint-order:stroke fill;text-shadow:0 0 0 #fff,.05em .05em 0 #fff,-.05em -.05em 0 #fff,.05em -.05em 0 #fff,-.05em .05em 0 #fff",
+   "en": "Anton",
+   "my": "Myanmar Nayone",
+   "group": "outline",
+   "box": false,
+   "css_en": "color:#fff;-webkit-text-stroke:.1em #000;paint-order:stroke fill;text-shadow:0 0 0 #fff,.05em .05em 0 #fff,-.05em -.05em 0 #fff,.05em -.05em 0 #fff,-.05em .05em 0 #fff;font-family:'Anton',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;-webkit-text-stroke:.1em #000;paint-order:stroke fill;text-shadow:0 0 0 #fff,.05em .05em 0 #fff,-.05em -.05em 0 #fff,.05em -.05em 0 #fff,-.05em .05em 0 #fff;font-family:'Myanmar Nayone','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "o4",
+   "name": "Thin outline",
+   "css": "color:#fff;-webkit-text-stroke:.04em #000;paint-order:stroke fill",
+   "en": "Inter",
+   "my": "Padauk",
+   "group": "outline",
+   "box": false,
+   "css_en": "color:#fff;-webkit-text-stroke:.04em #000;paint-order:stroke fill;font-family:'Inter',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;-webkit-text-stroke:.04em #000;paint-order:stroke fill;font-family:'Padauk','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "s1",
+   "name": "Soft shadow",
+   "css": "color:#fff;text-shadow:0 .05em .22em rgba(0,0,0,.75)",
+   "en": "Poppins",
+   "my": "Pyidaungsu",
+   "group": "shadow",
+   "box": false,
+   "css_en": "color:#fff;text-shadow:0 .05em .22em rgba(0,0,0,.75);font-family:'Poppins',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;text-shadow:0 .05em .22em rgba(0,0,0,.75);font-family:'Pyidaungsu','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "s2",
+   "name": "Long shadow",
+   "css": "color:#ffd400;text-shadow:.04em .04em 0 #000,.08em .08em 0 #000,.12em .12em 0 #000",
+   "en": "Anton",
+   "my": "Myanmar Tagu",
+   "group": "shadow",
+   "box": false,
+   "css_en": "color:#ffd400;text-shadow:.04em .04em 0 #000,.08em .08em 0 #000,.12em .12em 0 #000;font-family:'Anton',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#ffd400;text-shadow:.04em .04em 0 #000,.08em .08em 0 #000,.12em .12em 0 #000;font-family:'Myanmar Tagu','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "s3",
+   "name": "Blue drop",
+   "css": "color:#fff;text-shadow:.07em .07em 0 #2251ff",
+   "en": "Archivo Black",
+   "my": "Myanmar Yinmar",
+   "group": "shadow",
+   "box": false,
+   "css_en": "color:#fff;text-shadow:.07em .07em 0 #2251ff;font-family:'Archivo Black',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;text-shadow:.07em .07em 0 #2251ff;font-family:'Myanmar Yinmar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "g1",
+   "name": "Blue neon",
+   "css": "color:#e9f6ff;text-shadow:0 0 .06em #3ab0ff,0 0 .2em #3ab0ff,0 0 .45em rgba(58,176,255,.7)",
+   "en": "Bebas Neue",
+   "my": "Myanmar Thuriya",
+   "group": "glow",
+   "box": false,
+   "css_en": "color:#e9f6ff;text-shadow:0 0 .06em #3ab0ff,0 0 .2em #3ab0ff,0 0 .45em rgba(58,176,255,.7);font-family:'Bebas Neue',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#e9f6ff;text-shadow:0 0 .06em #3ab0ff,0 0 .2em #3ab0ff,0 0 .45em rgba(58,176,255,.7);font-family:'Myanmar Thuriya','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "g2",
+   "name": "Green neon",
+   "css": "color:#eafff0;text-shadow:0 0 .06em #2cff7a,0 0 .2em #2cff7a,0 0 .45em rgba(44,255,122,.65)",
+   "en": "Oswald",
+   "my": "Myanmar Pauklay",
+   "group": "glow",
+   "box": false,
+   "css_en": "color:#eafff0;text-shadow:0 0 .06em #2cff7a,0 0 .2em #2cff7a,0 0 .45em rgba(44,255,122,.65);font-family:'Oswald',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#eafff0;text-shadow:0 0 .06em #2cff7a,0 0 .2em #2cff7a,0 0 .45em rgba(44,255,122,.65);font-family:'Myanmar Pauklay','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "g3",
+   "name": "Fire",
+   "css": "background:linear-gradient(#fff36b,#ff7a00 60%,#e3141b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .03em .05em rgba(0,0,0,.5))",
+   "en": "Sigmar One",
+   "my": "Myanmar Waso",
+   "group": "glow",
+   "box": false,
+   "css_en": "background:linear-gradient(#fff36b,#ff7a00 60%,#e3141b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .03em .05em rgba(0,0,0,.5));font-family:'Sigmar One',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "background:linear-gradient(#fff36b,#ff7a00 60%,#e3141b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .03em .05em rgba(0,0,0,.5));font-family:'Myanmar Waso','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "g4",
+   "name": "Candy",
+   "css": "background:linear-gradient(90deg,#ff5fa2,#a35bff,#4fb4ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .04em 0 rgba(0,0,0,.35))",
+   "en": "Changa One",
+   "my": "Myanmar Phetsot",
+   "group": "glow",
+   "box": false,
+   "css_en": "background:linear-gradient(90deg,#ff5fa2,#a35bff,#4fb4ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .04em 0 rgba(0,0,0,.35));font-family:'Changa One',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "background:linear-gradient(90deg,#ff5fa2,#a35bff,#4fb4ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .04em 0 rgba(0,0,0,.35));font-family:'Myanmar Phetsot','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "serif2",
+   "name": "Gold serif",
+   "css": "color:#f3d27a;text-shadow:0 .03em .12em rgba(0,0,0,.6)",
+   "en": "Playfair Display",
+   "my": "Noto Serif Myanmar",
+   "group": "basic",
+   "box": false,
+   "css_en": "color:#f3d27a;text-shadow:0 .03em .12em rgba(0,0,0,.6);font-family:'Playfair Display',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#f3d27a;text-shadow:0 .03em .12em rgba(0,0,0,.6);font-family:'Noto Serif Myanmar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "type",
+   "name": "Typewriter",
+   "css": "color:#fff;background:rgba(20,20,20,.85);padding:.06em .24em;border-radius:.08em",
+   "en": "Patua One",
+   "my": "Tharlon",
+   "group": "box",
+   "box": true,
+   "css_en": "color:#fff;background:rgba(20,20,20,.85);padding:.06em .24em;border-radius:.08em;font-family:'Patua One',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;background:rgba(20,20,20,.85);padding:.06em .24em;border-radius:.08em;font-family:'Tharlon','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0;padding:.16em .36em .3em;border-radius:.3em"
+  },
+  {
+   "id": "d1",
+   "name": "3D block",
+   "css": "color:#fff;-webkit-text-stroke:.03em #1a1a1a;paint-order:stroke fill;text-shadow:.02em .02em 0 #ff3b24,.04em .04em 0 #ff3b24,.06em .06em 0 #ff3b24,.08em .08em 0 #e02f1a,.1em .1em 0 #b8220f,.13em .14em .12em rgba(0,0,0,.5)",
+   "en": "Bungee",
+   "my": "Khyay",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#fff;-webkit-text-stroke:.03em #1a1a1a;paint-order:stroke fill;text-shadow:.02em .02em 0 #ff3b24,.04em .04em 0 #ff3b24,.06em .06em 0 #ff3b24,.08em .08em 0 #e02f1a,.1em .1em 0 #b8220f,.13em .14em .12em rgba(0,0,0,.5);font-family:'Bungee',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;-webkit-text-stroke:.03em #1a1a1a;paint-order:stroke fill;text-shadow:.02em .02em 0 #ff3b24,.04em .04em 0 #ff3b24,.06em .06em 0 #ff3b24,.08em .08em 0 #e02f1a,.1em .1em 0 #b8220f,.13em .14em .12em rgba(0,0,0,.5);font-family:'Khyay','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d2",
+   "name": "Sticker",
+   "css": "color:#151515;-webkit-text-stroke:.17em #fff;paint-order:stroke fill;filter:drop-shadow(0 .05em .05em rgba(0,0,0,.45))",
+   "en": "Sigmar One",
+   "my": "Myanmar Njaun",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#151515;-webkit-text-stroke:.17em #fff;paint-order:stroke fill;filter:drop-shadow(0 .05em .05em rgba(0,0,0,.45));font-family:'Sigmar One',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#151515;-webkit-text-stroke:.17em #fff;paint-order:stroke fill;filter:drop-shadow(0 .05em .05em rgba(0,0,0,.45));font-family:'Myanmar Njaun','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d3",
+   "name": "Hollow",
+   "css": "color:transparent;-webkit-text-stroke:.035em #fff;text-shadow:none",
+   "en": "Anton",
+   "my": "Myanmar Kuttar",
+   "group": "design",
+   "box": false,
+   "css_en": "color:transparent;-webkit-text-stroke:.035em #fff;text-shadow:none;font-family:'Anton',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:transparent;-webkit-text-stroke:.035em #fff;text-shadow:none;font-family:'Myanmar Kuttar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d4",
+   "name": "Double line",
+   "css": "color:#ffde00;-webkit-text-stroke:.07em #111;paint-order:stroke fill;text-shadow:.07em 0 0 #fff,-.07em 0 0 #fff,0 .07em 0 #fff,0 -.07em 0 #fff,.05em .05em 0 #fff,-.05em -.05em 0 #fff,.05em -.05em 0 #fff,-.05em .05em 0 #fff",
+   "en": "Archivo Black",
+   "my": "Myanmar Ponenyet",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#ffde00;-webkit-text-stroke:.07em #111;paint-order:stroke fill;text-shadow:.07em 0 0 #fff,-.07em 0 0 #fff,0 .07em 0 #fff,0 -.07em 0 #fff,.05em .05em 0 #fff,-.05em -.05em 0 #fff,.05em -.05em 0 #fff,-.05em .05em 0 #fff;font-family:'Archivo Black',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#ffde00;-webkit-text-stroke:.07em #111;paint-order:stroke fill;text-shadow:.07em 0 0 #fff,-.07em 0 0 #fff,0 .07em 0 #fff,0 -.07em 0 #fff,.05em .05em 0 #fff,-.05em -.05em 0 #fff,.05em -.05em 0 #fff,-.05em .05em 0 #fff;font-family:'Myanmar Ponenyet','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d5",
+   "name": "Sunset",
+   "css": "background:linear-gradient(#ffd23f,#ff5e62 55%,#8a2be2);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .04em .03em rgba(0,0,0,.45))",
+   "en": "Righteous",
+   "my": "Myanmar Nayone",
+   "group": "design",
+   "box": false,
+   "css_en": "background:linear-gradient(#ffd23f,#ff5e62 55%,#8a2be2);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .04em .03em rgba(0,0,0,.45));font-family:'Righteous',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "background:linear-gradient(#ffd23f,#ff5e62 55%,#8a2be2);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 .04em .03em rgba(0,0,0,.45));font-family:'Myanmar Nayone','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d6",
+   "name": "Neon tube",
+   "css": "color:#fff;text-shadow:0 0 .03em #fff,0 0 .1em #ff2bd6,0 0 .25em #ff2bd6,0 0 .5em rgba(255,43,214,.7)",
+   "en": "Comfortaa",
+   "my": "Myanmar Chatu Light",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#fff;text-shadow:0 0 .03em #fff,0 0 .1em #ff2bd6,0 0 .25em #ff2bd6,0 0 .5em rgba(255,43,214,.7);font-family:'Comfortaa',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;text-shadow:0 0 .03em #fff,0 0 .1em #ff2bd6,0 0 .25em #ff2bd6,0 0 .5em rgba(255,43,214,.7);font-family:'Myanmar Chatu Light','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d7",
+   "name": "Retro 70s",
+   "css": "color:#ffe7c2;text-shadow:.05em .05em 0 #ff7a1a,.1em .1em 0 #d6336c,.15em .15em 0 #5b2a86",
+   "en": "Pacifico",
+   "my": "Myanmar Tagu",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#ffe7c2;text-shadow:.05em .05em 0 #ff7a1a,.1em .1em 0 #d6336c,.15em .15em 0 #5b2a86;font-family:'Pacifico',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#ffe7c2;text-shadow:.05em .05em 0 #ff7a1a,.1em .1em 0 #d6336c,.15em .15em 0 #5b2a86;font-family:'Myanmar Tagu','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d8",
+   "name": "Pixel game",
+   "css": "color:#7cff4f;text-shadow:.07em .07em 0 #0b3d0b",
+   "en": "Silkscreen",
+   "my": "Myanmar Phiksel",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#7cff4f;text-shadow:.07em .07em 0 #0b3d0b;font-family:'Silkscreen',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#7cff4f;text-shadow:.07em .07em 0 #0b3d0b;font-family:'Myanmar Phiksel','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d9",
+   "name": "Glitch",
+   "css": "color:#fff;text-shadow:-.045em 0 0 #ff1f4b,.045em 0 0 #1ff2ff",
+   "en": "Coda",
+   "my": "Myanmar Chatu",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#fff;text-shadow:-.045em 0 0 #ff1f4b,.045em 0 0 #1ff2ff;font-family:'Coda',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;text-shadow:-.045em 0 0 #ff1f4b,.045em 0 0 #1ff2ff;font-family:'Myanmar Chatu','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d10",
+   "name": "Luxury gold",
+   "css": "background:linear-gradient(#fff4c2,#e9b949 45%,#a8741a 55%,#f6d77b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(.03em .05em 0 #3b2606)",
+   "en": "Limelight",
+   "my": "Myanmar Yinmar",
+   "group": "design",
+   "box": false,
+   "css_en": "background:linear-gradient(#fff4c2,#e9b949 45%,#a8741a 55%,#f6d77b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(.03em .05em 0 #3b2606);font-family:'Limelight',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "background:linear-gradient(#fff4c2,#e9b949 45%,#a8741a 55%,#f6d77b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(.03em .05em 0 #3b2606);font-family:'Myanmar Yinmar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d11",
+   "name": "Comic pop",
+   "css": "color:#ffe600;-webkit-text-stroke:.09em #111;paint-order:stroke fill;text-shadow:.09em .09em 0 #e8343f",
+   "en": "Bangers",
+   "my": "Myanmar Waso",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#ffe600;-webkit-text-stroke:.09em #111;paint-order:stroke fill;text-shadow:.09em .09em 0 #e8343f;font-family:'Bangers',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#ffe600;-webkit-text-stroke:.09em #111;paint-order:stroke fill;text-shadow:.09em .09em 0 #e8343f;font-family:'Myanmar Waso','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d12",
+   "name": "Ice",
+   "css": "background:linear-gradient(#fff,#9fe6ff 55%,#3fa9ff);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:.02em #0b4f8a;filter:drop-shadow(0 .03em .06em rgba(0,40,90,.6))",
+   "en": "Francois One",
+   "my": "Myanmar Thuriya",
+   "group": "design",
+   "box": false,
+   "css_en": "background:linear-gradient(#fff,#9fe6ff 55%,#3fa9ff);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:.02em #0b4f8a;filter:drop-shadow(0 .03em .06em rgba(0,40,90,.6));font-family:'Francois One',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "background:linear-gradient(#fff,#9fe6ff 55%,#3fa9ff);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:.02em #0b4f8a;filter:drop-shadow(0 .03em .06em rgba(0,40,90,.6));font-family:'Myanmar Thuriya','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d13",
+   "name": "Slab badge",
+   "css": "color:#fff8e7;background:#0f5132;padding:.08em .3em;border-radius:.14em;text-shadow:0 .03em 0 rgba(0,0,0,.35)",
+   "en": "Bree Serif",
+   "my": "Myanmar Gantgaw",
+   "group": "design",
+   "box": true,
+   "css_en": "color:#fff8e7;background:#0f5132;padding:.08em .3em;border-radius:.14em;text-shadow:0 .03em 0 rgba(0,0,0,.35);font-family:'Bree Serif',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff8e7;background:#0f5132;padding:.08em .3em;border-radius:.14em;text-shadow:0 .03em 0 rgba(0,0,0,.35);font-family:'Myanmar Gantgaw','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0;padding:.16em .36em .3em;border-radius:.3em"
+  },
+  {
+   "id": "d14",
+   "name": "Tech",
+   "css": "color:#bff8ff;text-shadow:0 0 .08em #00d9ff,0 0 .2em rgba(0,217,255,.55)",
+   "en": "Audiowide",
+   "my": "Myanmar Square Light",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#bff8ff;text-shadow:0 0 .08em #00d9ff,0 0 .2em rgba(0,217,255,.55);font-family:'Audiowide',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#bff8ff;text-shadow:0 0 .08em #00d9ff,0 0 .2em rgba(0,217,255,.55);font-family:'Myanmar Square Light','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d15",
+   "name": "Soft pastel",
+   "css": "color:#fff;-webkit-text-stroke:.12em #ff8fc7;paint-order:stroke fill;text-shadow:0 .07em 0 #c25b96",
+   "en": "Comfortaa",
+   "my": "Myanmar Pauklay",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#fff;-webkit-text-stroke:.12em #ff8fc7;paint-order:stroke fill;text-shadow:0 .07em 0 #c25b96;font-family:'Comfortaa',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;-webkit-text-stroke:.12em #ff8fc7;paint-order:stroke fill;text-shadow:0 .07em 0 #c25b96;font-family:'Myanmar Pauklay','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d16",
+   "name": "Pixel soft",
+   "css": "color:#fff;-webkit-text-stroke:.08em #4a2bff;paint-order:stroke fill;text-shadow:.06em .06em 0 #4a2bff",
+   "en": "Silkscreen",
+   "my": "Myanmar Phiksel Smooth",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#fff;-webkit-text-stroke:.08em #4a2bff;paint-order:stroke fill;text-shadow:.06em .06em 0 #4a2bff;font-family:'Silkscreen',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;-webkit-text-stroke:.08em #4a2bff;paint-order:stroke fill;text-shadow:.06em .06em 0 #4a2bff;font-family:'Myanmar Phiksel Smooth','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d17",
+   "name": "Drip",
+   "css": "color:#9dff3a;-webkit-text-stroke:.03em #1d4d00;paint-order:stroke fill;text-shadow:0 .07em 0 #2a6b00,0 .1em .1em rgba(0,0,0,.4)",
+   "en": "Rubik Wet Paint",
+   "my": "Myanmar Phetsot",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#9dff3a;-webkit-text-stroke:.03em #1d4d00;paint-order:stroke fill;text-shadow:0 .07em 0 #2a6b00,0 .1em .1em rgba(0,0,0,.4);font-family:'Rubik Wet Paint',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#9dff3a;-webkit-text-stroke:.03em #1d4d00;paint-order:stroke fill;text-shadow:0 .07em 0 #2a6b00,0 .1em .1em rgba(0,0,0,.4);font-family:'Myanmar Phetsot','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d18",
+   "name": "Bubble",
+   "css": "color:#ff8fd1;-webkit-text-stroke:.1em #fff;paint-order:stroke fill;text-shadow:0 .08em .1em rgba(0,0,0,.35)",
+   "en": "Rubik Bubbles",
+   "my": "Masterpiece Uni Round",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#ff8fd1;-webkit-text-stroke:.1em #fff;paint-order:stroke fill;text-shadow:0 .08em .1em rgba(0,0,0,.35);font-family:'Rubik Bubbles',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#ff8fd1;-webkit-text-stroke:.1em #fff;paint-order:stroke fill;text-shadow:0 .08em .1em rgba(0,0,0,.35);font-family:'Masterpiece Uni Round','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d19",
+   "name": "Neon sign",
+   "css": "color:#e8fbff;text-shadow:0 0 .04em #fff,0 0 .12em #19e3ff,0 0 .3em #19e3ff,0 0 .6em rgba(25,227,255,.6)",
+   "en": "Monoton",
+   "my": "Myanmar Sabae",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#e8fbff;text-shadow:0 0 .04em #fff,0 0 .12em #19e3ff,0 0 .3em #19e3ff,0 0 .6em rgba(25,227,255,.6);font-family:'Monoton',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#e8fbff;text-shadow:0 0 .04em #fff,0 0 .12em #19e3ff,0 0 .3em #19e3ff,0 0 .6em rgba(25,227,255,.6);font-family:'Myanmar Sabae','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d20",
+   "name": "Graffiti",
+   "css": "color:#fff;-webkit-text-stroke:.06em #111;paint-order:stroke fill;text-shadow:.07em .07em 0 #ff3bd4,.1em .1em .06em rgba(0,0,0,.4)",
+   "en": "Knewave",
+   "my": "Tharlon",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#fff;-webkit-text-stroke:.06em #111;paint-order:stroke fill;text-shadow:.07em .07em 0 #ff3bd4,.1em .1em .06em rgba(0,0,0,.4);font-family:'Knewave',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;-webkit-text-stroke:.06em #111;paint-order:stroke fill;text-shadow:.07em .07em 0 #ff3bd4,.1em .1em .06em rgba(0,0,0,.4);font-family:'Tharlon','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d21",
+   "name": "Spice",
+   "css": "color:#ff7a00;text-shadow:.04em .05em 0 #7a1d00",
+   "en": "Bungee Spice",
+   "my": "Pyidaungsu",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#ff7a00;text-shadow:.04em .05em 0 #7a1d00;font-family:'Bungee Spice',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#ff7a00;text-shadow:.04em .05em 0 #7a1d00;font-family:'Pyidaungsu','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d22",
+   "name": "Horror",
+   "css": "color:#e00000;text-shadow:0 .05em .08em #000,0 0 .22em rgba(160,0,0,.65)",
+   "en": "Creepster",
+   "my": "Noto Serif Myanmar",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#e00000;text-shadow:0 .05em .08em #000,0 0 .22em rgba(160,0,0,.65);font-family:'Creepster',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#e00000;text-shadow:0 .05em .08em #000,0 0 .22em rgba(160,0,0,.65);font-family:'Noto Serif Myanmar','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d23",
+   "name": "Isometric",
+   "css": "color:#ffd94a;text-shadow:.03em .03em 0 #e57a00,.06em .06em 0 #b34700,.09em .09em 0 #6b2a00",
+   "en": "Nabla",
+   "my": "Myanmar Sans Pro",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#ffd94a;text-shadow:.03em .03em 0 #e57a00,.06em .06em 0 #b34700,.09em .09em 0 #6b2a00;font-family:'Nabla',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#ffd94a;text-shadow:.03em .03em 0 #e57a00,.06em .06em 0 #b34700,.09em .09em 0 #6b2a00;font-family:'Myanmar Sans Pro','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d24",
+   "name": "Heavy hook",
+   "css": "color:#fff;-webkit-text-stroke:.09em #000;paint-order:stroke fill;text-shadow:0 .09em 0 #ffd400",
+   "en": "Bowlby One",
+   "my": "Myanmar Black",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#fff;-webkit-text-stroke:.09em #000;paint-order:stroke fill;text-shadow:0 .09em 0 #ffd400;font-family:'Bowlby One',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;-webkit-text-stroke:.09em #000;paint-order:stroke fill;text-shadow:0 .09em 0 #ffd400;font-family:'Myanmar Black','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d25",
+   "name": "Headline",
+   "css": "color:#ffe600;text-shadow:.05em .05em 0 #000",
+   "en": "Bebas Neue",
+   "my": "Myanmar Head One",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#ffe600;text-shadow:.05em .05em 0 #000;font-family:'Bebas Neue',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#ffe600;text-shadow:.05em .05em 0 #000;font-family:'Myanmar Head One','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d26",
+   "name": "Calm",
+   "css": "color:#fff;text-shadow:0 .03em .14em rgba(0,0,0,.65)",
+   "en": "Poppins",
+   "my": "Myanmar Census",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#fff;text-shadow:0 .03em .14em rgba(0,0,0,.65);font-family:'Poppins',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;text-shadow:0 .03em .14em rgba(0,0,0,.65);font-family:'Myanmar Census','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "d27",
+   "name": "Sport",
+   "css": "color:#fff;-webkit-text-stroke:.03em #111;paint-order:stroke fill;text-shadow:.06em .06em 0 #e0301a",
+   "en": "Russo One",
+   "my": "Myanmar Square",
+   "group": "design",
+   "box": false,
+   "css_en": "color:#fff;-webkit-text-stroke:.03em #111;paint-order:stroke fill;text-shadow:.06em .06em 0 #e0301a;font-family:'Russo One',sans-serif;font-weight:800;line-height:1.15;letter-spacing:0",
+   "css_my": "color:#fff;-webkit-text-stroke:.03em #111;paint-order:stroke fill;text-shadow:.06em .06em 0 #e0301a;font-family:'Myanmar Square','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "dj1",
+   "name": "Devin",
+   "css": "color:#fff;text-transform:uppercase",
+   "en": "Rubik",
+   "my": "Myanmar Black",
+   "w": 900,
+   "ls": "-.029em",
+   "group": "creators",
+   "box": false,
+   "css_en": "color:#fff;text-transform:uppercase;font-family:'Rubik',sans-serif;font-weight:900;line-height:1.15;letter-spacing:-.029em",
+   "css_my": "color:#fff;text-transform:uppercase;font-family:'Myanmar Black','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "dj2",
+   "name": "Devin purple",
+   "css": "color:#e400ff;text-transform:uppercase;text-shadow:0 0 .12em rgba(150,0,255,.75),0 0 .45em rgba(150,0,255,.55)",
+   "en": "Rubik",
+   "my": "Myanmar Black",
+   "w": 900,
+   "ls": "-.029em",
+   "group": "creators",
+   "box": false,
+   "css_en": "color:#e400ff;text-transform:uppercase;text-shadow:0 0 .12em rgba(150,0,255,.75),0 0 .45em rgba(150,0,255,.55);font-family:'Rubik',sans-serif;font-weight:900;line-height:1.15;letter-spacing:-.029em",
+   "css_my": "color:#e400ff;text-transform:uppercase;text-shadow:0 0 .12em rgba(150,0,255,.75),0 0 .45em rgba(150,0,255,.55);font-family:'Myanmar Black','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "dj3",
+   "name": "Devin yellow",
+   "css": "color:#e4ff00;text-transform:uppercase;text-shadow:0 0 .12em rgba(255,144,0,.5),0 0 .42em rgba(255,144,0,.4)",
+   "en": "Rubik",
+   "my": "Myanmar Black",
+   "w": 900,
+   "ls": "-.029em",
+   "group": "creators",
+   "box": false,
+   "css_en": "color:#e4ff00;text-transform:uppercase;text-shadow:0 0 .12em rgba(255,144,0,.5),0 0 .42em rgba(255,144,0,.4);font-family:'Rubik',sans-serif;font-weight:900;line-height:1.15;letter-spacing:-.029em",
+   "css_my": "color:#e4ff00;text-transform:uppercase;text-shadow:0 0 .12em rgba(255,144,0,.5),0 0 .42em rgba(255,144,0,.4);font-family:'Myanmar Black','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "dj4",
+   "name": "Devin blue",
+   "css": "color:#00c0ff;text-transform:uppercase;text-shadow:0 0 .12em rgba(0,60,255,.75),0 0 .45em rgba(0,60,255,.55)",
+   "en": "Rubik",
+   "my": "Myanmar Black",
+   "w": 900,
+   "ls": "-.029em",
+   "group": "creators",
+   "box": false,
+   "css_en": "color:#00c0ff;text-transform:uppercase;text-shadow:0 0 .12em rgba(0,60,255,.75),0 0 .45em rgba(0,60,255,.55);font-family:'Rubik',sans-serif;font-weight:900;line-height:1.15;letter-spacing:-.029em",
+   "css_my": "color:#00c0ff;text-transform:uppercase;text-shadow:0 0 .12em rgba(0,60,255,.75),0 0 .45em rgba(0,60,255,.55);font-family:'Myanmar Black','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "dj5",
+   "name": "Devin red",
+   "css": "color:#ff0000;text-transform:uppercase;text-shadow:0 0 .12em rgba(255,0,0,.5),0 0 .42em rgba(255,0,0,.4)",
+   "en": "Rubik",
+   "my": "Myanmar Black",
+   "w": 900,
+   "ls": "-.029em",
+   "group": "creators",
+   "box": false,
+   "css_en": "color:#ff0000;text-transform:uppercase;text-shadow:0 0 .12em rgba(255,0,0,.5),0 0 .42em rgba(255,0,0,.4);font-family:'Rubik',sans-serif;font-weight:900;line-height:1.15;letter-spacing:-.029em",
+   "css_my": "color:#ff0000;text-transform:uppercase;text-shadow:0 0 .12em rgba(255,0,0,.5),0 0 .42em rgba(255,0,0,.4);font-family:'Myanmar Black','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "vio1",
+   "name": "ve.io",
+   "css": "color:#fff;text-transform:uppercase",
+   "en": "Rubik",
+   "my": "Myanmar Black",
+   "w": 900,
+   "ls": ".01em",
+   "group": "creators",
+   "box": false,
+   "css_en": "color:#fff;text-transform:uppercase;font-family:'Rubik',sans-serif;font-weight:900;line-height:1.15;letter-spacing:.01em",
+   "css_my": "color:#fff;text-transform:uppercase;font-family:'Myanmar Black','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  },
+  {
+   "id": "vio2",
+   "name": "ve.io glow",
+   "css": "color:#ffde00;text-transform:uppercase;text-shadow:0 0 .1em rgba(204,44,0,.8),0 0 .4em rgba(204,44,0,.55)",
+   "en": "Rubik",
+   "my": "Myanmar Black",
+   "w": 900,
+   "ls": ".01em",
+   "group": "creators",
+   "box": false,
+   "css_en": "color:#ffde00;text-transform:uppercase;text-shadow:0 0 .1em rgba(204,44,0,.8),0 0 .4em rgba(204,44,0,.55);font-family:'Rubik',sans-serif;font-weight:900;line-height:1.15;letter-spacing:.01em",
+   "css_my": "color:#ffde00;text-transform:uppercase;text-shadow:0 0 .1em rgba(204,44,0,.8),0 0 .4em rgba(204,44,0,.55);font-family:'Myanmar Black','Noto Sans Myanmar',sans-serif;font-weight:700;line-height:1.6;letter-spacing:0"
+  }
+ ]
+}

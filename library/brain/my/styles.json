@@ -1,0 +1,12 @@
+{
+ "business-short-form-reels": {
+  "how": "wrapper",
+  "route": "wrapper",
+  "pass": true,
+  "inject": {},
+  "wrapper": "my/styles/business-short-form-reels.py (run on the project after build.py, before my.studio build: window.__timelines init + body sized to the composition so my.qa can seek and screenshot the page; drops the unused Hand/Caveat font so the glyph check stops reporting the fixer's own regex range as missing glyphs; hook line 1 16 px higher and kept to one line so it clears the pill)",
+  "pair": "@@CLYP_HOME@@/library/brain/my/pairs/business-short-form-reels/pair.jpg",
+  "note": "Same engine/kit copies as the English build, same rotation FACE hook+pill -> SPLIT signature bars -> FULL glass stack -> FACE red/green pills, same motion (focus pulls, bar growth + sweep, ??? reveal, slow zoom out). Switches on the real cuts of the Burmese window (3.835 = the one big jump, 7.672, 10.800; small jumps 2.54 / 4.92 / 11.59 / 11.80 stay inside blocks as the style allows). Captions: the owner's chunks, one chunk at a time in FACE windows (the fixer shrinks the long chunks to fit), 1-3 chunk phrases in split/full, '။' hidden as the English hides '.'; 'ဘာလို့လဲဆိုတော့' moved 0.035 s to the face switch so the engine doesn't drop it; the caption that would hang into the FULL block is removed there. Emphasis (accent + serif twin): Batch, အကြံပေးချင်တာကတော့, ဘာလို့လဲဆိုတော့, AGD, ကျောင်းတက်မယ့်သူတွေများတယ်. Chin: C0209 crop is closer (chin ~1382 at 100%), so the one-word caption top is 1385 (English 1262) and the pills move down to ~1540/1640 (lower than the 1500 safe line: test footage only). Bar tags 24 -> 28 px (Burmese reads smaller than Latin caps). inject default lh 1.62 kept. [re-rendered 2026-11-09 with the fixer's centred-fit runtime. Re-render check found the hook's line 1 touching the white pill (the pill covered the tip of the ျ tail) and, with the 03:20 runtime, line 1 wrapping under the pill; fixed in the wrapper (Burmese pages only): .hk1 16 px higher + white-space:nowrap, so the fixer shrinks it to one line.]",
+  "command": "Write the plan in build.py as usual with Burmese hook/pill/graphic text and words.json chunks without '။' (captions.json grouped by '။', 2-4 chunks); run `python3 build.py`, then `python3 $B/my/styles/business-short-form-reels.py <proj>`, then `$MY build <proj> --style business-short-form-reels`, then the render command of 09_render.sh directly (09_render.sh itself re-runs build.py and would drop the fixer)."
+ }
+}

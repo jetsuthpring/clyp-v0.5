@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Clyp</title>
+<!-- Clyp phone app: shown by remote.js when this Mac's Clyp account is paused (GET /api/me on the owner's server says active:false). -->
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: #111318; font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Noto Sans Myanmar", "Myanmar Sangam MN", "Helvetica Neue", Arial, sans-serif; }
+  main { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; padding: max(28px, env(safe-area-inset-top)) 20px max(24px, env(safe-area-inset-bottom)); max-width: 460px; margin: 0 auto; }
+  .brand { font-weight: 800; letter-spacing: .28em; font-size: 15px; } .brand i { color: #2f8fb8; font-style: normal; }
+  .art { margin: 44px 0 26px; width: 92px; height: 92px; border-radius: 26px; background: #f4f5f7; display: grid; place-items: center; }
+  h1 { font-size: 26px; line-height: 1.25; margin: 0 0 10px; font-weight: 800; }
+  p { margin: 0 0 14px; color: #3d434e; }
+  .sp { flex: 1; }
+  button { width: 100%; min-height: 56px; border: 0; border-radius: 16px; font: inherit; font-weight: 700; font-size: 18px; background: #82c8e5; color: #0b2230; }
+  .small { font-size: 14px; color: #4b5260; text-align: center; margin-top: 12px; }
+  @media (prefers-color-scheme: dark) { html, body { background: #0f1114; color: #eef1f5; } p { color: #b4bcc7; } .small { color: #9aa3ae; } .art { background: #1e2228 !important; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">CLY<i>P</i></div>
+  <div class="art" aria-hidden="true"><svg width="48" height="40" viewBox="0 0 48 40"><rect x="4" y="3" width="40" height="26" rx="4" fill="none" stroke="#4b5260" stroke-width="3"/><path d="M16 36h16M24 29v7" stroke="#4b5260" stroke-width="3" stroke-linecap="round"/><path d="M21 12v10M27 12v10" stroke="#4b5260" stroke-width="3" stroke-linecap="round"/></svg></div>
+  <h1 data-t="Your Clyp plan isn't active">Your Clyp plan isn't active</h1>
+  <p data-t="Check your plan on your Mac. Your videos are safe there.">Check your plan on your Mac. Your videos are safe there.</p>
+  <div class="sp"></div>
+  <button id="again" type="button" data-t="Try again">Try again</button>
+</main>
+<script>
+(function () {
+  var MY = window.CLYP_MY || {};
+  var lang = "en"; try { lang = localStorage.getItem("aurai-lang") === "my" ? "my" : "en"; } catch (e) {}
+  if (lang === "my") { document.documentElement.lang = "my"; [].forEach.call(document.querySelectorAll("[data-t]"), function (el) { var s = MY[el.getAttribute("data-t")]; if (s) el.textContent = s; }); }
+  var back = function () { location.replace(location.pathname === "/remote/offline.html" ? "/" : location.href); };
+  document.getElementById("again").onclick = back;
+  setInterval(function () {
+    fetch("/remote/ping", { cache: "no-store", credentials: "same-origin" }).then(function (r) { if (r.status === 200) back(); }).catch(function () {});
+  }, 15000);
+})();
+</script>
+</body>
+</html>

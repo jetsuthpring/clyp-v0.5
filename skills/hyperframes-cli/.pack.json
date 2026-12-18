@@ -1,0 +1,16 @@
+{
+"files": {
+"SKILL.md": "d306f85ae1e2ae18ee28e5d9a5662710890981b6",
+"references/beats.md": "13d062848712299e5969ee94d3657c2760ce9c7d",
+"references/cloud.md": "5acbf74d77e9b96466cb4124f17436070c2a701a",
+"references/cloudrun.md": "40ad41ba0eace0ea704ffbf6a7782501a36882d2",
+"references/compare-and-batch.md": "1d0f38ab851e94c50fc87e398b5cdf9be6c64217",
+"references/doctor-browser.md": "ec660329e46491890be5eeaddf1eb6da203ce71b",
+"references/init-and-scaffold.md": "19501d13f66ed4d0755547368650743c36bc501d",
+"references/lambda.md": "9860e410cddbae6830360e35b90e035b65adfac2",
+"references/lint-validate-inspect.md": "98781d73eb22f8dc638e20beacf81cccfe202912",
+"references/preview-render.md": "86418413017a9b7deae60ca1c6832a2a6b3a20d2",
+"references/upgrade-info-misc.md": "25c91f9558baf45d8653b9e503bc112cf5dc4dd7"
+},
+"pack": "2026.11.01.1303"
+}

@@ -1,0 +1,29 @@
+/* Clyp: search + Format filter over the template cards on Style (2026-11-16). Goes with clyp-tpl-filter.js.
+   Clyp's own light look: white fields with the app's line colour, the sky-blue focus ring, the app's .btn for Find. */
+#view .scard[hidden],#view .styleGrid[hidden],#view h3[hidden],#view .tfNone[hidden],#view .tfClear[hidden]{display:none!important}
+
+#view .tfBar{display:flex;align-items:flex-end;gap:10px;margin:14px 0 6px;flex-wrap:wrap}
+#view .tfField{display:flex;flex-direction:column;gap:6px;min-width:0}
+#view .tfSearch{flex:1 1 260px;max-width:440px}
+#view .tfFormat{flex:0 1 210px}
+#view .tfLab{font:700 13px/1.2 var(--round);color:var(--text)}
+#view .tfBox,#view .tfSel{position:relative;display:flex;align-items:center;height:40px;background:var(--panel);border:1px solid var(--line2);border-radius:8px;transition:border-color .12s,box-shadow .12s}
+#view .tfBox:focus-within,#view .tfSel:focus-within{border-color:var(--selEdge);box-shadow:0 0 0 3px var(--selBg)}
+#view .tfBox svg{flex:none;margin:0 0 0 11px;color:var(--dim)}
+#view .tfBar input.tfQ{flex:1;min-width:0;height:100%;border:0!important;background:transparent!important;box-shadow:none!important;outline:0;padding:0 12px 0 8px;font:500 14px/1 var(--round);color:var(--text)}
+#view .tfBar input.tfQ::placeholder{color:var(--dim);opacity:.8}
+#view .tfBar input.tfQ::-webkit-search-cancel-button{cursor:pointer}
+#view .tfSel::after{content:"";position:absolute;right:13px;top:50%;width:7px;height:7px;margin-top:-6px;border:solid var(--dim);border-width:0 1.7px 1.7px 0;transform:rotate(45deg);pointer-events:none}
+#view .tfBar select.tfF{appearance:none;-webkit-appearance:none;width:100%;height:100%;border:0!important;background:transparent!important;box-shadow:none!important;outline:0;padding:0 34px 0 12px;font:600 14px/1 var(--round);color:var(--text);cursor:pointer}
+#view .tfBar .tfGo{height:40px;padding:0 18px;flex:none;margin:0}
+#view .tfBar .tfClear,#view .tfNone .tfClear2{background:none;border:0;padding:0 2px;height:40px;font:600 13px/1 var(--round);color:var(--accentInk);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#view .tfNone .tfClear2{height:auto}
+#view .tfNone{margin:10px 0 4px;padding:18px 16px;border:1px dashed var(--line2);border-radius:10px;font:600 14px/1.4 var(--round);color:var(--muted);text-align:center}
+
+/* phone: Search on its own line, Format and Find under it */
+@media (max-width:600px){
+  #view .tfBar{gap:8px}
+  #view .tfSearch{flex:1 1 100%;max-width:none}
+  #view .tfFormat{flex:1 1 0}
+  #view .tfBar .tfClear{flex:1 1 100%;height:auto;text-align:left}
+}

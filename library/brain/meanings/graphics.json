@@ -1,0 +1,2002 @@
+{
+ "kit:hook-box": [
+  "the opening hook",
+  "the first line",
+  "a bold question",
+  "the video's promise"
+ ],
+ "kit:title": [
+  "the name of the thing",
+  "a chapter title",
+  "the big promise",
+  "introducing a topic"
+ ],
+ "kit:keyword-box": [
+  "one word the line hangs on",
+  "the key term",
+  "emphasis",
+  "a strong claim"
+ ],
+ "kit:big-word": [
+  "one word at a time",
+  "a dramatic statement",
+  "a cinematic line",
+  "emphasis"
+ ],
+ "kit:steps": [
+  "a list of steps",
+  "a framework",
+  "the process",
+  "how to do it"
+ ],
+ "kit:rapid-list": [
+  "a fast list of things",
+  "tools i use",
+  "mistakes people make",
+  "names said quickly"
+ ],
+ "kit:pills": [
+  "two to four labels",
+  "a short list in a row",
+  "key traits",
+  "three words said together"
+ ],
+ "kit:counter": [
+  "a big number claim",
+  "follower count",
+  "money made",
+  "results proof",
+  "days or percent"
+ ],
+ "kit:growth": [
+  "growth over time",
+  "a number that went up",
+  "results proof",
+  "revenue growth"
+ ],
+ "kit:progress": [
+  "almost there",
+  "a goal getting closer",
+  "something loading",
+  "progress toward a target"
+ ],
+ "kit:calendar": [
+  "a streak of days",
+  "a 30 day challenge",
+  "consistency",
+  "showing up daily"
+ ],
+ "kit:notifications": [
+  "leads coming in",
+  "sales notifications",
+  "dms flooding in",
+  "proof that stacks up"
+ ],
+ "kit:comments": [
+  "what people said",
+  "the comments section",
+  "a review",
+  "audience feedback"
+ ],
+ "kit:chat": [
+  "a dm conversation",
+  "a client message",
+  "a question and answer",
+  "what they texted me"
+ ],
+ "kit:terminal": [
+  "running a command",
+  "an automation running",
+  "a coding tool",
+  "behind the scenes tech"
+ ],
+ "kit:reel-cards": [
+  "views on my posts",
+  "my best videos",
+  "results proof",
+  "viral content"
+ ],
+ "kit:pictures": [
+  "showing the thing named",
+  "a real example",
+  "a person or place",
+  "visual proof"
+ ],
+ "kit:versus": [
+  "old way vs new way",
+  "comparing two options",
+  "them vs us",
+  "before vs after"
+ ],
+ "kit:strike": [
+  "a wrong idea",
+  "myth vs truth",
+  "not this but that",
+  "correcting a belief"
+ ],
+ "kit:ranking": [
+  "ranking things",
+  "best to worst",
+  "tier list",
+  "top picks"
+ ],
+ "kit:document": [
+  "reading from a page",
+  "a script or contract",
+  "my notes",
+  "the key line in a plan"
+ ],
+ "kit:offer": [
+  "the call to action",
+  "what you get",
+  "the price",
+  "comment the keyword"
+ ],
+ "kit:toast": [
+  "one new lead",
+  "a single dm",
+  "a sale came in",
+  "a message arrived"
+ ],
+ "kit:checklist": [
+  "a list of steps",
+  "a routine",
+  "what you need",
+  "a to-do list",
+  "a plan"
+ ],
+ "kit:node-tree": [
+  "one cause many effects",
+  "how it all connects",
+  "everything leads to one result",
+  "breaking down a system"
+ ],
+ "kit:flow": [
+  "a leads to b",
+  "the process",
+  "how one thing causes another",
+  "a simple pipeline"
+ ],
+ "kit:stat-pair": [
+  "two numbers together",
+  "effort vs result",
+  "the contrast in numbers",
+  "posts vs clients"
+ ],
+ "kit:card-row": [
+  "parts of one idea",
+  "hook story offer",
+  "a series of episodes",
+  "three pillars"
+ ],
+ "kit:before-after": [
+  "before vs after",
+  "where they started vs now",
+  "a transformation in numbers",
+  "client results"
+ ],
+ "kit:stack-line": [
+  "a set-up and punchline",
+  "one word the line hangs on",
+  "a strong claim",
+  "emphasis"
+ ],
+ "kit:clip-crop": [
+  "turning a podcast into clips",
+  "repurposing long videos",
+  "one video many clips",
+  "content repurposing"
+ ],
+ "kit:profile-grid": [
+  "an account growing",
+  "followers going up",
+  "posting consistently",
+  "building a page"
+ ],
+ "kit:tier-drop": [
+  "ranking one by one",
+  "tier list",
+  "where each one lands",
+  "rating things"
+ ],
+ "kit:top-list": [
+  "my top five",
+  "number three on the list",
+  "a countdown list",
+  "top picks"
+ ],
+ "kit:card-cycle": [
+  "many ideas fast",
+  "flicking through formats",
+  "lots of options",
+  "endless examples"
+ ],
+ "kit:role-labels": [
+  "a dialogue between two people",
+  "me vs me",
+  "a conversation skit",
+  "two perspectives"
+ ],
+ "kit:column-grid": [
+  "if this then that",
+  "a rule in steps",
+  "a decision chain",
+  "cause and consequence"
+ ],
+ "kit:t-chart": [
+  "do vs don't",
+  "always vs never",
+  "pros and cons",
+  "two sides of a list"
+ ],
+ "kit:timestamp": [
+  "day in the life",
+  "a vlog moment",
+  "what time it is",
+  "my daily routine"
+ ],
+ "kit:waveform": [
+  "best moments from a call",
+  "cutting a podcast",
+  "finding the highlights",
+  "ranking clips"
+ ],
+ "kit:video-card": [
+  "a long video's chapters",
+  "what's coming in this video",
+  "the full breakdown",
+  "watch the full version"
+ ],
+ "kit:cycle": [
+  "a loop you repeat",
+  "the cycle",
+  "rinse and repeat",
+  "an ongoing process"
+ ],
+ "kit:card-rail": [
+  "numbered tips",
+  "tip number two",
+  "chapters of a list",
+  "the next tip"
+ ],
+ "kit:spotlight": [
+  "standing out in a crowd",
+  "the one that's different",
+  "being chosen",
+  "your brand gets noticed"
+ ],
+ "kit:ear-words": [
+  "calm long-form talk",
+  "a reflective sentence",
+  "a thoughtful point",
+  "storytelling"
+ ],
+ "kit:serif-title": [
+  "the opening title",
+  "an elegant intro",
+  "the topic of the video",
+  "a calm promise"
+ ],
+ "kit:headline-pair": [
+  "a list hook",
+  "five things worth knowing",
+  "a labelled topic",
+  "the subject of the list"
+ ],
+ "kit:signature-title": [
+  "a series opener",
+  "a brand line",
+  "the show's name",
+  "an episode intro"
+ ],
+ "kit:serif-caption": [
+  "spoken word captions",
+  "every word matters",
+  "a calm line",
+  "following the voice"
+ ],
+ "kit:zoom-frame": [
+  "look closer",
+  "a punch-in moment",
+  "zooming in on this",
+  "notice this detail"
+ ],
+ "kit:label-box": [
+  "naming part of the frame",
+  "this zone here",
+  "explaining the edit",
+  "pointing out the captions"
+ ],
+ "kit:sound-pill": [
+  "the song playing",
+  "listen to this sound",
+  "the music choice",
+  "calling out audio"
+ ],
+ "kit:timeline": [
+  "cutting the silences",
+  "removing mistakes",
+  "how the edit works",
+  "tightening the video"
+ ],
+ "kit:upload": [
+  "uploading the raw footage",
+  "sending the file",
+  "dropping in my video",
+  "the first step of the process"
+ ],
+ "kit:time-saved": [
+  "time saved",
+  "hours to minutes",
+  "it used to take forever",
+  "efficiency gain"
+ ],
+ "kit:fillers": [
+  "removing ums and uhs",
+  "cleaning up speech",
+  "cutting filler words",
+  "sounding more confident"
+ ],
+ "kit:paper-note": [
+  "a side note",
+  "a quick aside",
+  "why i did this",
+  "a small tip"
+ ],
+ "kit:pinned": [
+  "comment below",
+  "the full version is linked",
+  "check the pinned comment",
+  "end of video cta"
+ ],
+ "kit:status-pill": [
+  "it handles the rest",
+  "rendering in the background",
+  "a short status",
+  "running automatically"
+ ],
+ "kit:framework": [
+  "my method",
+  "a framework in parts",
+  "the system",
+  "how the pieces connect"
+ ],
+ "kit:step-ladder": [
+  "levels to climb",
+  "stages of growth",
+  "from beginner to pro",
+  "building up step by step"
+ ],
+ "kit:credential": [
+  "who i am",
+  "why listen to me",
+  "my proof",
+  "introducing myself"
+ ],
+ "kit:testimonial": [
+  "what a client said",
+  "client results",
+  "social proof",
+  "a review"
+ ],
+ "kit:lesson-slide": [
+  "teaching one point",
+  "lesson number one",
+  "key takeaways",
+  "a mini class"
+ ],
+ "kit:rep-counter": [
+  "counting reps",
+  "how many sets",
+  "keep going",
+  "a workout count"
+ ],
+ "kit:round-timer": [
+  "work and rest",
+  "interval training",
+  "round three",
+  "time running out"
+ ],
+ "kit:form-note": [
+  "knees out",
+  "a coaching cue",
+  "fix your form",
+  "where to feel it"
+ ],
+ "kit:callout": [
+  "one product feature",
+  "what this part does",
+  "the detail on this product",
+  "a product review"
+ ],
+ "kit:price-tag": [
+  "the price",
+  "it's on sale",
+  "how much it costs",
+  "the old price vs new price"
+ ],
+ "kit:bubbles": [
+  "what's inside",
+  "the ingredients",
+  "what it's made of",
+  "a skincare product"
+ ],
+ "kit:unbox": [
+  "unboxing",
+  "revealing the product",
+  "the big reveal",
+  "what i got"
+ ],
+ "kit:try-on": [
+  "an outfit breakdown",
+  "a haul",
+  "what each piece costs",
+  "the total price of the look"
+ ],
+ "kit:countdown": [
+  "limited time offer",
+  "sale ends soon",
+  "use this discount code",
+  "urgency"
+ ],
+ "kit:swatches": [
+  "the shades",
+  "colour options",
+  "which shade i'm wearing",
+  "finishes to choose from"
+ ],
+ "kit:routine": [
+  "my routine in order",
+  "makeup steps",
+  "morning routine",
+  "what comes next"
+ ],
+ "kit:location-pin": [
+  "where i am",
+  "the location",
+  "travelling to a place",
+  "this city"
+ ],
+ "kit:receipt": [
+  "what it cost",
+  "trip budget",
+  "the total spent",
+  "a cost breakdown"
+ ],
+ "kit:day-tabs": [
+  "day by day plan",
+  "an itinerary",
+  "day one day two",
+  "a weekly plan"
+ ],
+ "kit:candles": [
+  "the stock market",
+  "trading",
+  "crypto price",
+  "the chart went up"
+ ],
+ "kit:floor-plan": [
+  "a house tour",
+  "room by room",
+  "my new apartment",
+  "the layout of a space"
+ ],
+ "kit:aside-panel": [
+  "my points listed",
+  "a long-form explanation",
+  "key points as i talk",
+  "a summary beside me"
+ ],
+ "kit:push-word": [
+  "one big idea",
+  "the main point",
+  "the core concept",
+  "the takeaway"
+ ],
+ "kit:orbit": [
+  "my work",
+  "my clients",
+  "all the places i've been",
+  "the tools i use"
+ ],
+ "kit:text-ring": [
+  "a brand line",
+  "the series name",
+  "a repeated call to action",
+  "a mantra"
+ ],
+ "kit:photo-stack": [
+  "photos of the thing",
+  "a few examples",
+  "memories",
+  "what i'm talking about"
+ ],
+ "kit:polaroids": [
+  "memories",
+  "looking back",
+  "before vs after",
+  "a nostalgic story"
+ ],
+ "kit:camera-roll": [
+  "i took hundreds of photos",
+  "picking the best shots",
+  "choosing from many",
+  "my camera roll"
+ ],
+ "kit:kinetic-stack": [
+  "a punchy line",
+  "a strong claim",
+  "a bold statement",
+  "emphasis"
+ ],
+ "kit:brutal-word": [
+  "a hard-hitting line",
+  "word by word emphasis",
+  "a blunt truth",
+  "one word the line hangs on"
+ ],
+ "kit:brutal-stack": [
+  "a short bold list",
+  "two to four hard truths",
+  "a strong claim",
+  "a punchy statement"
+ ],
+ "kit:brutal-label": [
+  "point number one",
+  "a numbered tip",
+  "the next rule",
+  "a list item"
+ ],
+ "kit:brutal-ticker": [
+  "a warning",
+  "the series name",
+  "breaking news",
+  "an attention grabber"
+ ],
+ "kit:glass-card": [
+  "the topic title",
+  "a chapter intro",
+  "the name of the idea",
+  "a clean headline"
+ ],
+ "kit:glass-stat": [
+  "a single big number",
+  "one stat",
+  "results proof",
+  "a key metric"
+ ],
+ "kit:glass-list": [
+  "a short checklist",
+  "what you need",
+  "two to four items",
+  "a quick list"
+ ],
+ "kit:glass-quote": [
+  "what a client said",
+  "a friend's words",
+  "a quote",
+  "a testimonial"
+ ],
+ "kit:iso-bars": [
+  "growth over time",
+  "year over year",
+  "a rising trend",
+  "results climbing"
+ ],
+ "kit:iso-stack": [
+  "a system in layers",
+  "building blocks",
+  "the foundation first",
+  "how it stacks up"
+ ],
+ "kit:iso-grid": [
+  "habits tracked",
+  "days completed",
+  "consistency",
+  "tasks done"
+ ],
+ "kit:iso-card": [
+  "a single result",
+  "a price",
+  "a score",
+  "one key stat"
+ ],
+ "kit:mask-word": [
+  "one dramatic word",
+  "a cutaway beat",
+  "a strong claim",
+  "emphasis"
+ ],
+ "kit:mask-open": [
+  "a transition into the story",
+  "one word sets the scene",
+  "the reveal",
+  "entering a new moment"
+ ],
+ "kit:mask-cut": [
+  "one word the line hangs on",
+  "a stylish keyword",
+  "emphasis",
+  "the theme word"
+ ],
+ "kit:paper-words": [
+  "a playful line",
+  "a creative statement",
+  "word by word emphasis",
+  "a scrapbook feel"
+ ],
+ "kit:mac-window": [
+  "a screen recording",
+  "the app i use",
+  "a demo of the tool",
+  "the tools in my stack"
+ ],
+ "kit:ig-notifs": [
+  "proof landing",
+  "followers and orders coming in",
+  "notifications blowing up",
+  "it went viral"
+ ],
+ "kit:follower-stat": [
+  "new followers gained",
+  "follower growth",
+  "results proof",
+  "a big number claim"
+ ],
+ "kit:dm-stack": [
+  "people messaging me",
+  "link please",
+  "dms flooding in",
+  "audience demand"
+ ],
+ "kit:auto-reply": [
+  "an automation at work",
+  "auto dm setup",
+  "the system sends the link",
+  "set it and forget it"
+ ],
+ "kit:file-chips": [
+  "raw files coming in",
+  "footage uploaded",
+  "sending the clips",
+  "the raw material"
+ ],
+ "kit:time-chip": [
+  "late at night",
+  "early morning",
+  "what time it was",
+  "a 2am moment"
+ ],
+ "kit:offer-ticket": [
+  "the offer is live",
+  "available now",
+  "my product",
+  "the launch"
+ ],
+ "kit:reaction-pill": [
+  "a quick reaction",
+  "got the answer",
+  "still waiting",
+  "a small aside"
+ ],
+ "kit:spring-graph": [
+  "a result that went up",
+  "beating the old record",
+  "a growth spike",
+  "results proof"
+ ],
+ "kit:slider-count": [
+  "building up to a number",
+  "hours put in",
+  "reps done",
+  "touches or days counted"
+ ],
+ "kit:fill-steps": [
+  "things that add up",
+  "ingredients of success",
+  "steps to one result",
+  "the full recipe"
+ ],
+ "kit:strike-swap": [
+  "myth vs truth",
+  "correcting a belief",
+  "not this but this",
+  "what people get wrong"
+ ],
+ "kit:copy-keyword": [
+  "comment this keyword",
+  "comment to get the link",
+  "dm me the word",
+  "the call to action"
+ ],
+ "kit:dot-thread": [
+  "a three-part method",
+  "the journey in three steps",
+  "point one two three",
+  "the path forward"
+ ],
+ "kit:play-line": [
+  "a football play",
+  "the key pass",
+  "a tactical idea",
+  "how the run works"
+ ],
+ "kit:flood-title": [
+  "a new chapter",
+  "moving to the next part",
+  "a section change",
+  "part two"
+ ],
+ "kit:beat-hook": [
+  "the opening hook",
+  "a hook on the beat",
+  "the first line",
+  "a punchy intro"
+ ],
+ "kit:highlight-sweep": [
+  "a quote to remember",
+  "the line that matters",
+  "read this",
+  "the key phrase"
+ ],
+ "kit:stat-push": [
+  "three numbers in a row",
+  "a rapid stat list",
+  "results back to back",
+  "the numbers story"
+ ],
+ "kit:timeline-rail": [
+  "a journey over time",
+  "week one to week twelve",
+  "my career path",
+  "history"
+ ],
+ "kit:clip-wall": [
+  "my best posts",
+  "the winners out of many",
+  "what went viral",
+  "top performing videos"
+ ],
+ "kit:hero-chart": [
+  "one result with its story",
+  "a big number and trend",
+  "revenue growth",
+  "results proof"
+ ],
+ "kit:milestone-card": [
+  "a milestone reached",
+  "thank you",
+  "one million views",
+  "100 students"
+ ],
+ "kit:chat-send": [
+  "sending a message",
+  "a question and reply",
+  "texting a client",
+  "asking ai"
+ ],
+ "kit:typed-search": [
+  "what you'd search",
+  "googling the question",
+  "finding the answer",
+  "the search result"
+ ],
+ "kit:phone-pullback": [
+  "proof on my phone",
+  "the number that matters",
+  "look at this screen",
+  "a screenshot result"
+ ],
+ "kit:badge-earned": [
+  "a student win",
+  "a streak earned",
+  "an achievement",
+  "unlocked a milestone"
+ ],
+ "kit:button-handoff": [
+  "book a call",
+  "click the button",
+  "schedule a time",
+  "the call to action"
+ ],
+ "kit:grid-match": [
+  "part of a system",
+  "one of many videos",
+  "a content library",
+  "consistent posting"
+ ],
+ "kit:iris-open": [
+  "cut to the next scene",
+  "a new chapter",
+  "a transition",
+  "next shot"
+ ],
+ "kit:end-loop": [
+  "the outro",
+  "follow for more",
+  "the end of the video",
+  "my brand sign-off"
+ ],
+ "kit:launch-counter": [
+  "global reach",
+  "views worldwide",
+  "a big launch number",
+  "people everywhere"
+ ],
+ "kit:price-swap": [
+  "a discount",
+  "the new price",
+  "how much you save",
+  "a price drop"
+ ],
+ "kit:command-palette": [
+  "what the product does",
+  "one command does it all",
+  "ai does the work",
+  "a quick demo"
+ ],
+ "kit:notif-stack": [
+  "proof arriving",
+  "a follower a payment a booking",
+  "the business working",
+  "notifications coming in"
+ ],
+ "kit:editorial-page": [
+  "a calm explainer",
+  "a thoughtful essay",
+  "the key phrases",
+  "a premium explanation"
+ ],
+ "kit:editor-word": [
+  "the word the video hangs on",
+  "writing the key word",
+  "the theme",
+  "emphasis"
+ ],
+ "kit:saas-focus": [
+  "the dashboard proof",
+  "the number that matters",
+  "analytics results",
+  "product demo"
+ ],
+ "kit:stack-swap": [
+  "two features",
+  "feature one then feature two",
+  "what the product does",
+  "comparing features"
+ ],
+ "kit:word-morph": [
+  "a word becomes a thing",
+  "the year changes",
+  "the funnel",
+  "a concept made visual"
+ ],
+ "kit:fold-open": [
+  "one word the line hangs on",
+  "a reveal",
+  "the key term",
+  "emphasis"
+ ],
+ "kit:shape-steps": [
+  "a short method",
+  "a loop in steps",
+  "three or four stages",
+  "the process"
+ ],
+ "kit:strip-word": [
+  "a short rule",
+  "a one word promise",
+  "the principle",
+  "a strong claim"
+ ],
+ "kit:box-fold": [
+  "packaging an offer",
+  "the bundle",
+  "everything in one package",
+  "my plan"
+ ],
+ "kit:tri-fold": [
+  "three steps",
+  "a three-part plan",
+  "step by step",
+  "the process"
+ ],
+ "kit:line-underline": [
+  "the sentence to remember",
+  "the key takeaway",
+  "the main lesson",
+  "a quote to remember"
+ ],
+ "kit:line-slash": [
+  "turning a word around",
+  "myth vs truth",
+  "the real meaning",
+  "reframing an idea"
+ ],
+ "kit:line-grow": [
+  "the climb to a result",
+  "growth over time",
+  "the journey to success",
+  "results proof"
+ ],
+ "kit:line-frame": [
+  "a rule",
+  "a chapter title",
+  "the principle",
+  "an important point"
+ ],
+ "kit:line-arrow": [
+  "the call to action",
+  "click below",
+  "this is for you",
+  "the next step"
+ ],
+ "kit:rise-title": [
+  "a chapter title",
+  "a big promise",
+  "a calm intro",
+  "the topic"
+ ],
+ "kit:keynote-bars": [
+  "before vs after",
+  "a measurable change",
+  "the old number vs new",
+  "results proof"
+ ],
+ "kit:icon-trio": [
+  "how it works",
+  "three steps",
+  "a simple process",
+  "step one two three"
+ ],
+ "kit:cursor-click": [
+  "book a call",
+  "sign up",
+  "click here",
+  "the booking moment"
+ ],
+ "kit:card-track": [
+  "a plan in parts",
+  "warm up then main work",
+  "the session plan",
+  "the stages"
+ ],
+ "kit:paint-word": [
+  "one word to stamp",
+  "a bold claim",
+  "the theme word",
+  "emphasis"
+ ],
+ "kit:paint-beats": [
+  "a three-word mantra",
+  "wake up train repeat",
+  "a rhythm line",
+  "a motto"
+ ],
+ "kit:ray-burst": [
+  "a result with faces",
+  "players who made it",
+  "student results",
+  "how many people succeeded"
+ ],
+ "kit:paint-reveal": [
+  "a moment from my day",
+  "a session",
+  "a place i went",
+  "showing real footage"
+ ],
+ "kit:paint-circle": [
+  "the one number to remember",
+  "a key stat",
+  "a big number claim",
+  "the number that matters"
+ ],
+ "kit:tile-grid": [
+  "parts of one idea",
+  "kinds of something",
+  "four categories",
+  "the pillars"
+ ],
+ "kit:cta-pill": [
+  "the verdict",
+  "it's worth it",
+  "check it out",
+  "my recommendation"
+ ],
+ "kit:progress-window": [
+  "an app doing its job",
+  "downloading",
+  "exporting",
+  "the tool at work"
+ ],
+ "kit:waveform-bars": [
+  "it got smaller",
+  "file size reduced",
+  "cost cut down",
+  "converting to audio"
+ ],
+ "kit:grid-gem": [
+  "one stands out",
+  "a needle in a haystack",
+  "the rare one",
+  "the hidden gem"
+ ],
+ "kit:ring": [
+  "an app scanning",
+  "checking the system",
+  "loading",
+  "the tool i use"
+ ],
+ "gfx:arrow-straight": [
+  "look at this one thing",
+  "pointing at a value",
+  "this button right here",
+  "the number that matters"
+ ],
+ "gfx:arrow-curved": [
+  "this goes here",
+  "linking two things",
+  "pointing from a label",
+  "where to look"
+ ],
+ "gfx:arrow-hand-drawn": [
+  "this little button",
+  "a casual aside",
+  "look right here",
+  "an informal pointer"
+ ],
+ "gfx:circle-hand-drawn": [
+  "the one number that matters",
+  "this error right here",
+  "the total",
+  "notice this"
+ ],
+ "gfx:ring-highlight": [
+  "tap this icon",
+  "this toggle",
+  "the profile picture",
+  "find this button"
+ ],
+ "gfx:box-highlight": [
+  "this row here",
+  "the field to fill in",
+  "this menu item",
+  "where to type"
+ ],
+ "gfx:underline-marker": [
+  "the key phrase",
+  "this heading",
+  "the word that matters",
+  "emphasis on a label"
+ ],
+ "gfx:underline-hand-drawn": [
+  "casual emphasis",
+  "this number",
+  "the headline point",
+  "underline the key word"
+ ],
+ "gfx:scribble-strike": [
+  "don't do this",
+  "a common mistake",
+  "the old way is wrong",
+  "cross that out"
+ ],
+ "gfx:spotlight-dim": [
+  "focus on this part",
+  "this panel here",
+  "ignore the rest",
+  "walking through a screen"
+ ],
+ "gfx:cursor-click-ripple": [
+  "click this",
+  "then you click here",
+  "one click",
+  "the button to press"
+ ],
+ "gfx:callout-box": [
+  "what this means",
+  "why this step matters",
+  "a quick definition",
+  "explaining a term"
+ ],
+ "gfx:tooltip": [
+  "a short label",
+  "a keyboard shortcut",
+  "a quick caveat",
+  "what this button is"
+ ],
+ "gfx:lower-third": [
+  "introducing a person",
+  "who this is",
+  "the guest's name",
+  "introducing a product"
+ ],
+ "gfx:key-chips": [
+  "a keyboard shortcut",
+  "press these keys",
+  "a quick hotkey",
+  "the shortcut i use"
+ ],
+ "gfx:chapter-card": [
+  "the next chapter",
+  "step two starts",
+  "moving on to the next part",
+  "a new section"
+ ],
+ "gfx:step-counter": [
+  "step three of five",
+  "where we are in the process",
+  "the next step",
+  "a multi-step tutorial"
+ ],
+ "gfx:progress-bar": [
+  "waiting for it to load",
+  "the process running",
+  "almost done",
+  "progress through a list"
+ ],
+ "gfx:countdown": [
+  "three two one",
+  "try it yourself",
+  "before the reveal",
+  "a challenge starts"
+ ],
+ "gfx:checkmark": [
+  "it worked",
+  "that's correct",
+  "the right answer",
+  "done"
+ ],
+ "gfx:cross": [
+  "that's wrong",
+  "a common mistake",
+  "the wrong option",
+  "don't do this"
+ ],
+ "gfx:before-after-split": [
+  "before vs after",
+  "old vs new",
+  "manual vs automated",
+  "comparing two states"
+ ],
+ "gfx:end-screen": [
+  "watch this next",
+  "thanks for watching",
+  "the outro",
+  "subscribe for more"
+ ],
+ "gfx:light-leak": [
+  "a soft transition",
+  "a warm intro",
+  "the outro",
+  "a nostalgic moment"
+ ],
+ "gfx:film-grain": [
+  "a vintage feel",
+  "a cinematic intro",
+  "a title card",
+  "a stylized story"
+ ],
+ "gfx:subscribe-prompt": [
+  "like and subscribe",
+  "follow for more",
+  "if this helped",
+  "join the channel"
+ ],
+ "hf:aurora": [
+  "a dreamy moment",
+  "wonder and awe",
+  "nature's beauty",
+  "a calm reflective beat"
+ ],
+ "hf:blob": [
+  "a soft organic idea",
+  "change and transformation",
+  "a calm mood",
+  "something evolving"
+ ],
+ "hf:camcorder-hud": [
+  "recording now",
+  "a vlog moment",
+  "home video nostalgia",
+  "behind the scenes"
+ ],
+ "hf:chrome-orb": [
+  "a premium product",
+  "the future",
+  "a sleek tech idea",
+  "a polished brand"
+ ],
+ "hf:cinemagraph": [
+  "a quiet moment",
+  "time standing still",
+  "a slow morning",
+  "a peaceful memory"
+ ],
+ "hf:code-3d-extrude": [
+  "showing real code",
+  "the code behind it",
+  "a developer moment",
+  "how it's built"
+ ],
+ "hf:code-particle-assemble": [
+  "code coming together",
+  "building the software",
+  "it all clicks into place",
+  "tech magic"
+ ],
+ "hf:code-scroll": [
+  "the line that matters",
+  "walking through a file",
+  "where the bug is",
+  "this part of the code"
+ ],
+ "hf:camera-dolly-zoom": [
+  "a sudden realisation",
+  "the world closing in",
+  "a shocking moment",
+  "vertigo"
+ ],
+ "hf:falling-lines": [
+  "time passing",
+  "rain-like mood",
+  "a moody pause",
+  "a falling feeling"
+ ],
+ "hf:fractal-noise": [
+  "a foggy mind",
+  "uncertainty",
+  "a calm background",
+  "drifting thoughts"
+ ],
+ "hf:freeze-frame-dressing": [
+  "freeze, that's me",
+  "a scrapbook moment",
+  "introducing a character",
+  "a paused moment"
+ ],
+ "hf:gabor-noise": [
+  "an abstract texture",
+  "identity and uniqueness",
+  "a moody background",
+  "something unclear"
+ ],
+ "hf:godrays": [
+  "a hopeful moment",
+  "a breakthrough",
+  "light at the end",
+  "inspiration"
+ ],
+ "hf:gooey-split": [
+  "one becomes many",
+  "splitting and merging",
+  "a menu of options",
+  "a playful transformation"
+ ],
+ "hf:halftone-field": [
+  "a big headline",
+  "an energetic title",
+  "a stage-like intro",
+  "a bold statement"
+ ],
+ "hf:lens-flare": [
+  "a cinematic moment",
+  "a bright idea",
+  "a dramatic reveal",
+  "a sunny feel"
+ ],
+ "hf:light-edge": [
+  "energy and power",
+  "a tech idea",
+  "something electric",
+  "a futuristic moment"
+ ],
+ "hf:marble": [
+  "a luxury feel",
+  "elegance",
+  "a premium brand",
+  "a timeless idea"
+ ],
+ "hf:obsidian": [
+  "a mysterious idea",
+  "something premium",
+  "a dark aesthetic",
+  "hidden depth"
+ ],
+ "hf:plasma": [
+  "intense energy",
+  "chaos",
+  "a powerful feeling",
+  "an electric mood"
+ ],
+ "hf:prism": [
+  "one idea splits into many",
+  "diversity of options",
+  "seeing it differently",
+  "clarity"
+ ],
+ "hf:ripples": [
+  "a ripple effect",
+  "small action big impact",
+  "spreading influence",
+  "a calm pause"
+ ],
+ "hf:yt-lcd-background": [
+  "a retro title",
+  "a display headline",
+  "a tech intro",
+  "an old school vibe"
+ ],
+ "hf:strands": [
+  "connections weaving together",
+  "a flowing idea",
+  "an elegant mood",
+  "threads of a story"
+ ],
+ "hf:sun-burst": [
+  "a big announcement",
+  "a retro reveal",
+  "spotlight on this",
+  "a hypnotic moment"
+ ],
+ "hf:yt-vertical-fill": [
+  "showing a vertical clip",
+  "a phone video",
+  "a screenshot",
+  "a portrait photo"
+ ],
+ "hf:worley-noise": [
+  "cells and systems",
+  "an organic network",
+  "a scientific feel",
+  "an abstract background"
+ ],
+ "hf:ai-answer-rank": [
+  "showing up in chatgpt",
+  "ai search ranking",
+  "your brand recommended",
+  "ai visibility"
+ ],
+ "hf:bar-chart-race": [
+  "who's winning over time",
+  "a ranking that changes",
+  "competitors overtaking",
+  "market share history"
+ ],
+ "hf:code-diff": [
+  "what i changed",
+  "the fix",
+  "old code vs new code",
+  "the edit"
+ ],
+ "hf:code-morph": [
+  "refactoring code",
+  "before vs after code",
+  "one version becomes another",
+  "the improvement"
+ ],
+ "hf:code-typing": [
+  "writing code",
+  "typing a prompt",
+  "building it live",
+  "a coding moment"
+ ],
+ "hf:color-wheel": [
+  "all the colours",
+  "variety",
+  "a creative mood",
+  "a smooth transition"
+ ],
+ "hf:yt-comment-card": [
+  "what someone commented",
+  "a viewer's question",
+  "audience feedback",
+  "replying to a comment"
+ ],
+ "hf:mk-progress-stat": [
+  "a big number claim",
+  "a percentage",
+  "progress toward a goal",
+  "results proof"
+ ],
+ "hf:data-chart": [
+  "the data shows",
+  "a trend over time",
+  "comparing numbers",
+  "research proof"
+ ],
+ "hf:exploded-stack": [
+  "a system in layers",
+  "how it's built",
+  "the architecture",
+  "breaking down the parts"
+ ],
+ "hf:flowchart": [
+  "a decision tree",
+  "if this then that",
+  "how to decide",
+  "the process"
+ ],
+ "hf:flowchart-vertical": [
+  "a decision tree",
+  "which option to pick",
+  "the process",
+  "step by step logic"
+ ],
+ "hf:flowing-gradient": [
+  "a warm mood",
+  "a smooth transition",
+  "a calm intro",
+  "a creative vibe"
+ ],
+ "hf:frost": [
+  "cold",
+  "frozen in place",
+  "winter",
+  "a chilling moment"
+ ],
+ "hf:glass-hero": [
+  "a big headline",
+  "a premium brand reveal",
+  "the product name",
+  "a bold title"
+ ],
+ "hf:goo": [
+  "something weird",
+  "a sticky situation",
+  "a playful mood",
+  "a strange idea"
+ ],
+ "hf:hw-pipeline": [
+  "a simple process",
+  "how it flows",
+  "my workflow",
+  "step by step"
+ ],
+ "hf:heatmap": [
+  "heating up",
+  "a hot topic",
+  "energy and intensity",
+  "a trend getting hotter"
+ ],
+ "hf:hologram": [
+  "the future",
+  "ai and tech",
+  "a sci-fi idea",
+  "a virtual world"
+ ],
+ "hf:holographic": [
+  "something rare",
+  "a shiny new thing",
+  "a premium feel",
+  "a futuristic look"
+ ],
+ "hf:instagram-follow": [
+  "follow me on instagram",
+  "follow for more",
+  "my account",
+  "join the page"
+ ],
+ "hf:ios26-liquid-glass": [
+  "on my phone",
+  "a new iphone feature",
+  "an app notification",
+  "phone apps i use"
+ ],
+ "hf:vfx-liquid-background": [
+  "a fluid idea",
+  "going with the flow",
+  "a calm backdrop",
+  "a dreamy title"
+ ],
+ "hf:vfx-liquid-glass": [
+  "a premium title",
+  "a sleek modern look",
+  "a glassy reveal",
+  "a polished brand"
+ ],
+ "hf:liquid-glass-notification": [
+  "a notification arrives",
+  "a new message",
+  "proof landing",
+  "an alert"
+ ],
+ "hf:liquid-glass-widgets": [
+  "key stats",
+  "a dashboard view",
+  "results at a glance",
+  "product features"
+ ],
+ "hf:liquid-metal": [
+  "something powerful",
+  "a premium tech idea",
+  "transformation",
+  "a molten moment"
+ ],
+ "hf:yt-logo-intro": [
+  "the channel intro",
+  "the show title",
+  "a brand intro",
+  "welcome to the video"
+ ],
+ "hf:logo-outro": [
+  "the outro",
+  "visit the website",
+  "the brand sign-off",
+  "the end of the video"
+ ],
+ "hf:lt-accent-underline": [
+  "introducing a person",
+  "who's speaking",
+  "the guest's name",
+  "their role"
+ ],
+ "hf:lower-third-bild": [
+  "breaking news",
+  "a headline",
+  "a dramatic statement",
+  "a news-style claim"
+ ],
+ "hf:lt-bold-block": [
+  "introducing the guest",
+  "who's speaking",
+  "a podcast intro",
+  "a high-energy name"
+ ],
+ "hf:lt-clean-bar": [
+  "introducing the guest",
+  "who's speaking",
+  "an interview intro",
+  "their title"
+ ],
+ "hf:lt-color-block": [
+  "introducing a person",
+  "the speaker's name",
+  "a high-energy intro",
+  "who this is"
+ ],
+ "hf:lt-dark-card": [
+  "introducing a person",
+  "the speaker's name",
+  "their role",
+  "who this is"
+ ],
+ "hf:lt-kicker-name": [
+  "introducing an expert",
+  "the speaker's title",
+  "who this is",
+  "their name and role"
+ ],
+ "hf:lt-mask-reveal": [
+  "introducing a person",
+  "the guest's name",
+  "who's speaking",
+  "their role"
+ ],
+ "hf:lt-side-rule": [
+  "introducing a person",
+  "the speaker's name",
+  "who this is",
+  "their role"
+ ],
+ "hf:lt-soft-pill": [
+  "introducing the guest",
+  "who's live",
+  "a podcast speaker",
+  "their name"
+ ],
+ "hf:lt-stack-bars": [
+  "introducing a person",
+  "name and role",
+  "who's speaking",
+  "the guest"
+ ],
+ "hf:macos-notification": [
+  "a notification popped up",
+  "a new email",
+  "a message came in",
+  "an alert on my mac"
+ ],
+ "hf:macos-tahoe-liquid-glass": [
+  "on my laptop",
+  "my desktop setup",
+  "a mac app",
+  "working on the computer"
+ ],
+ "hf:vfx-magnetic": [
+  "attraction",
+  "pulling people in",
+  "a magnetic idea",
+  "a stylish reveal"
+ ],
+ "hf:mesh-gradient": [
+  "a warm mood",
+  "a soft background",
+  "a calm intro",
+  "a creative vibe"
+ ],
+ "hf:mk-background": [
+  "a clean title",
+  "a minimal presentation",
+  "a calm explainer",
+  "a soft backdrop"
+ ],
+ "hf:mk-line-graph": [
+  "growth over time",
+  "comparing two trends",
+  "the numbers going up",
+  "data over months"
+ ],
+ "hf:nebula": [
+  "the universe",
+  "a big dream",
+  "infinite possibilities",
+  "a cosmic idea"
+ ],
+ "hf:lt-neon-border": [
+  "introducing a person",
+  "a gamer or streamer",
+  "the speaker's name",
+  "a high-tech intro"
+ ],
+ "hf:news-ticker": [
+  "breaking news",
+  "latest updates",
+  "a headline",
+  "what's happening now"
+ ],
+ "hf:plastic": [
+  "a clean product",
+  "simplicity",
+  "a minimal idea",
+  "a smooth design"
+ ],
+ "hf:vfx-portal": [
+  "entering a new world",
+  "a portal to the next level",
+  "a dramatic transition",
+  "a big reveal"
+ ],
+ "hf:product-turntable": [
+  "the product",
+  "a 360 look",
+  "what i'm selling",
+  "a drink or package"
+ ],
+ "hf:reddit-post": [
+  "a reddit post",
+  "someone asked online",
+  "a viral thread",
+  "what people are saying"
+ ],
+ "hf:mk-placeholder-grid": [
+  "a few examples",
+  "several photos",
+  "a collection",
+  "side by side images"
+ ],
+ "hf:vfx-shatter": [
+  "breaking the mold",
+  "a shattered belief",
+  "something falls apart",
+  "a dramatic break"
+ ],
+ "hf:sine-wave": [
+  "a rhythm",
+  "ups and downs",
+  "a frequency",
+  "a calm signal"
+ ],
+ "hf:hw-frame": [
+  "a memory",
+  "a casual photo",
+  "a personal moment",
+  "a scrapbook image"
+ ],
+ "hf:spain-map": [
+  "spain",
+  "regions of spain",
+  "data by region",
+  "a spanish market"
+ ],
+ "hf:mk-specs-list": [
+  "the specs",
+  "key features",
+  "traits to look for",
+  "what's included"
+ ],
+ "hf:spiral": [
+  "a downward spiral",
+  "going in circles",
+  "a hypnotic moment",
+  "getting lost"
+ ],
+ "hf:spiral-galaxy": [
+  "the universe",
+  "the big picture",
+  "something vast",
+  "a cosmic perspective"
+ ],
+ "hf:spotify-card": [
+  "the song i'm listening to",
+  "now playing",
+  "my playlist",
+  "this track"
+ ],
+ "hf:stripes": [
+  "a bold transition",
+  "high energy",
+  "a graphic statement",
+  "a dramatic pause"
+ ],
+ "hf:swirl": [
+  "mixing two ideas",
+  "a creative flow",
+  "a warm mood",
+  "a smooth transition"
+ ],
+ "hf:thin-film": [
+  "something delicate",
+  "a fragile idea",
+  "a dreamy mood",
+  "a bubble"
+ ],
+ "hf:tiktok-follow": [
+  "follow me on tiktok",
+  "follow for more",
+  "my account",
+  "join the community"
+ ],
+ "hf:us-map-bubble": [
+  "cities across the us",
+  "where customers are",
+  "data by city",
+  "nationwide reach"
+ ],
+ "hf:us-map-flow": [
+  "moving between cities",
+  "shipping across the us",
+  "travel routes",
+  "connections across america"
+ ],
+ "hf:us-map-hex": [
+  "every state",
+  "data by state",
+  "us election style map",
+  "a state by state breakdown"
+ ],
+ "hf:us-map": [
+  "the united states",
+  "data by state",
+  "across america",
+  "regional differences"
+ ],
+ "hf:vfx-text-cursor": [
+  "a dramatic reveal",
+  "a big title",
+  "the name of the thing",
+  "a cinematic headline"
+ ],
+ "hf:voronoi": [
+  "a network",
+  "cells in a system",
+  "an abstract background",
+  "a vibrant mood"
+ ],
+ "hf:water": [
+  "calm",
+  "going with the flow",
+  "nature",
+  "a reflective moment"
+ ],
+ "hf:waveform": [
+  "music",
+  "audio",
+  "a podcast",
+  "turn up the sound"
+ ],
+ "hf:week-in-merges": [
+  "team productivity",
+  "who shipped the most",
+  "a week of work",
+  "developer activity"
+ ],
+ "hf:world-map": [
+  "around the world",
+  "global reach",
+  "data by country",
+  "international"
+ ],
+ "hf:x-post": [
+  "a tweet",
+  "someone posted",
+  "a viral post",
+  "what people are saying"
+ ],
+ "hf:yt-lower-third": [
+  "subscribe to my channel",
+  "my youtube channel",
+  "follow for more",
+  "the channel name"
+ ],
+ "hf:yt-prism-title": [
+  "a bold title",
+  "the topic",
+  "a stylish headline",
+  "the chapter name"
+ ],
+ "hf:code-highlight": [
+  "this line of code",
+  "the line that matters",
+  "where the bug is",
+  "the key change"
+ ],
+ "hf:extruded-logo": [
+  "the brand name",
+  "a logo reveal",
+  "a premium intro",
+  "the product name"
+ ],
+ "hf:glass-shard-title": [
+  "a dramatic title",
+  "pieces coming together",
+  "a cinematic headline",
+  "the big reveal"
+ ],
+ "hf:hw-title": [
+  "a casual title",
+  "a handwritten note",
+  "the key phrase",
+  "a friendly heading"
+ ],
+ "hf:hw-text-cloud": [
+  "what i was thinking",
+  "someone said",
+  "a speech bubble",
+  "a quote in conversation"
+ ],
+ "hf:split-flap-board": [
+  "the destination",
+  "a travel moment",
+  "a big announcement",
+  "the next stop"
+ ],
+ "hf:weight-wave": [
+  "a headline with energy",
+  "a stylish title",
+  "a word gaining weight",
+  "emphasis"
+ ],
+ "hf:wireframe-portal-title": [
+  "one phrase becomes another",
+  "a twist reveal",
+  "a dramatic title",
+  "not this but that"
+ ],
+ "hf:mk-callout-highlight": [
+  "the key words in a sentence",
+  "a line to read",
+  "a quote",
+  "emphasis"
+ ],
+ "hf:beat-freeze-cut": [
+  "a montage",
+  "on the beat",
+  "a hype moment",
+  "the freeze moment"
+ ],
+ "hf:chromatic-radial-split": [
+  "a dramatic transition",
+  "a mind-blown moment",
+  "a sudden shift",
+  "a glitchy cut"
+ ],
+ "hf:cinematic-zoom": [
+  "a dramatic zoom transition",
+  "diving in",
+  "a sudden shift",
+  "the next scene"
+ ],
+ "hf:code-shader-dissolve": [
+  "the code compiles",
+  "it comes to life",
+  "building the software",
+  "tech magic"
+ ],
+ "hf:code-slice-hero": [
+  "a headline reveal",
+  "a twist",
+  "flipping the script",
+  "a stylish title"
+ ],
+ "hf:cross-warp-morph": [
+  "a smooth transition",
+  "one thing becomes another",
+  "transformation",
+  "a scene change"
+ ],
+ "hf:domain-warp-dissolve": [
+  "a dreamy transition",
+  "a memory",
+  "drifting into the past",
+  "a surreal shift"
+ ],
+ "hf:editorial-flash-overlay": [
+  "a camera flash",
+  "a photo moment",
+  "a reveal",
+  "a fashion beat"
+ ],
+ "hf:flash-through-white": [
+  "a flashback",
+  "a sudden realisation",
+  "a bright transition",
+  "a fresh start"
+ ],
+ "hf:glitch": [
+  "something went wrong",
+  "a glitch",
+  "a tech transition",
+  "a chaotic moment"
+ ],
+ "hf:gravitational-lens": [
+  "a mind-bending idea",
+  "a warped perspective",
+  "a cosmic transition",
+  "a reality shift"
+ ],
+ "hf:light-leak": [
+  "a warm transition",
+  "a nostalgic moment",
+  "a memory",
+  "a cinematic cut"
+ ],
+ "hf:organic-light-leak-overlay": [
+  "a memory",
+  "a nostalgic beat",
+  "a warm transition",
+  "looking back"
+ ],
+ "hf:ridged-burn": [
+  "burning it down",
+  "a dramatic transition",
+  "a fiery moment",
+  "the old way gone"
+ ],
+ "hf:ripple-waves": [
+  "a ripple effect",
+  "a dreamy transition",
+  "going back in time",
+  "a wavy shift"
+ ],
+ "hf:sdf-iris": [
+  "a clean transition",
+  "a reveal",
+  "the next scene",
+  "zooming into a new moment"
+ ],
+ "hf:swirl-vortex": [
+  "getting sucked in",
+  "a chaotic spiral",
+  "a dizzying transition",
+  "a whirlwind"
+ ],
+ "hf:mk-clone-wall-transition": [
+  "a word on repeat",
+  "a bold transition",
+  "the theme word",
+  "a high-energy cut"
+ ],
+ "hf:thermal-distortion": [
+  "heat",
+  "a hot day",
+  "a hazy transition",
+  "a mirage"
+ ],
+ "hf:whip-pan": [
+  "meanwhile",
+  "a fast transition",
+  "quickly moving on",
+  "the next location"
+ ]
+}

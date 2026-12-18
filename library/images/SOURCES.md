@@ -1,0 +1,190 @@
+
+<!-- audit-long (long-a.tsx / long-b.tsx), 2026-11-01: name | source page | licence | author | title -->
+- own-take-a.jpg, own-take-b.jpg — still frames of the owner's own talking take (preview/demo-yap.mp4, 5 s / 13 s) — the owner's own footage — the owner (audit-lists)
+- own-gym.jpg, own-desk-night.jpg, own-team.jpg, own-writing.jpg, own-gate.jpg, own-rooftop-laptop.jpg, own-typing.jpg — still frames of the owner's own B-roll (preview/broll-day.mp4 cells 14, 11, 4, 5, 1, 10, 3 at 4 s), used only as reel-cover screenshots of his own posts — the owner's own footage — the owner (audit-lists)
+- thx-turned.jpg — Interior with Young Woman from Behind[1] or Young Woman from Behind.[2] — https://commons.wikimedia.org/wiki/File:Vilhelm_Hammershoi_-_Interieur_mit_Rueckenansicht_einer_Frau_-_1903-1904_-_Randers_Kunstmuseum.jpg — Public domain — Vilhelm Hammershøi
+- thx-letters.jpg — Rack Picture for Dr. Nones (William A. Mitchell) — https://www.artic.edu/artworks/154496 — Public domain (CC0) — William A. Mitchell
+- thx-empty-room.jpg — Interior with a Bust — https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i_-_Interior_with_a_Bust.jpg — Public domain — Vilhelm Hammershøi
+- thx-dictating.jpg — Milton Dictating to His Daughter (Henry Fuseli) — https://www.artic.edu/artworks/44739 — Public domain (CC0) — Henry Fuseli
+- thx-sculptor.jpg — The sculptor Andrew A. Gewant, center, and his assistant in his studio — https://commons.wikimedia.org/wiki/File:The_sculptor_Andrew_A._Gewant,_center,_and_his_assistant_in_his_studio_-_DPLA_-_2e7f7459ae99d842ec313672405cf9c1.jpg — Public domain — unknown
+- thx-stairs.jpg — Spiral staircase (5672591581) — https://commons.wikimedia.org/wiki/File:Spiral_staircase_(5672591581).jpg — CC BY-SA 2.0 — Krisztina.Konczos
+- thx-fishing.jpg — Fishin’ — https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_Fishing_(1879).jpg — Public domain — Winslow Homer
+- thx-gallery.jpg — Mary Cassatt at the Louvre: The Paintings Gallery (Hilaire Germain Edgar Degas) — https://www.artic.edu/artworks/111902 — Public domain (CC0) — Hilaire Germain Edgar Degas
+- thx-lamp.jpg — Diogenes with the lamp looking for an honest man — https://commons.wikimedia.org/wiki/File:Diogenes_looking_for_a_man_-_attributed_to_JHW_Tischbein.jpg — Public domain — Attributed to Johann Heinrich Wilhelm Tischbein
+- thx-watch.jpg — Antique pocket watch (28001665870) — https://commons.wikimedia.org/wiki/File:Antique_pocket_watch_(28001665870).jpg — CC BY 2.0 — Thomas Quine
+- ag-climber.jpg | Summit Matterhorn | https://commons.wikimedia.org/wiki/File:Summit_Matterhorn.jpg | CC0 | Blueoceansky1234 | via commons (audit-explainer 2026-11-01)
+- ag-stairs.jpg | Wooden spiral stairs (Nebotičnik, Ljubljana) | https://commons.wikimedia.org/wiki/File:Wooden_spiral_stairs_(Neboti%C4%8Dnik,_Ljubljana).jpg | CC BY-SA 4.0 | Petar Milošević | via commons (audit-explainer 2026-11-01)
+- ag-crossing.jpg | Shibuya Crossing (53083520646) | https://commons.wikimedia.org/wiki/File:Shibuya_Crossing_(53083520646).jpg | CC BY 2.0 | Dick Thomas Johnson from Tokyo, Japan | via commons (audit-explainer 2026-11-01)
+- ag-neon-street.jpg | Colorful neon street signs in Kabukichō, Shinjuku, Tokyo | https://commons.wikimedia.org/wiki/File:Colorful_neon_street_signs_in_Kabukich%C5%8D,_Shinjuku,_Tokyo.jpg | CC BY-SA 4.0 | Basile Morin | via commons (audit-explainer 2026-11-01)
+- ag-hourglass.jpg | Hourglass with sand | https://commons.wikimedia.org/wiki/File:Hourglass_with_sand.jpg | CC BY 2.0 | John Morgan | via commons (audit-explainer 2026-11-01)
+- ag-handshake.jpg | Hermandad - friendship | https://commons.wikimedia.org/wiki/File:Hermandad_-_friendship.jpg | CC BY-SA 2.0 | Rufino | via commons (audit-explainer 2026-11-01)
+- hc-party-lights.jpg | Bangkok, Thailand, Party, Lights and sounds, Electronic music | https://commons.wikimedia.org/wiki/File:Bangkok,_Thailand,_Party,_Lights_and_sounds,_Electronic_music.jpg | CC BY 4.0 | Vyacheslav Argenberg | via commons (audit-explainer 2026-11-01)
+- hc-dancer.jpg | A woman dancing at a party with neon lights | https://commons.wikimedia.org/wiki/File:A_woman_dancing_at_a_party_with_neon_lights.jpg | CC BY-SA 4.0 | Matthew T Rader, https://matthewtrader.com | via commons (audit-explainer 2026-11-01)
+- doc-crew.jpg — William Friedkin, Owen Roizman and William Peter Blatty making The Exorcist in the streets of Georgetown — https://commons.wikimedia.org/wiki/File:William_Friedkin,_Owen_Roizman_and_William_Peter_Blatty_making_The_Exorcist_in_the_streets_of_Georgetown.jpg — Public domain — Warner Bros.
+- doc-camera.jpg — Ansel Adams and camera — https://commons.wikimedia.org/wiki/File:Ansel_Adams_and_camera.jpg — Public domain — J. Malcolm Greany
+- doc-crowd.jpg — Crowd Tuska 2019 (3) — https://commons.wikimedia.org/wiki/File:Crowd_Tuska_2019_(3).jpg — CC BY-SA 4.0 — WanderingTrad
+- doc-phone.jpg — Hana Highway, Kahului, United States (Unsplash) — https://commons.wikimedia.org/wiki/File:Hana_Highway,_Kahului,_United_States_(Unsplash).jpg — CC0 — Jad Limcaco jadlimcaco
+- doc-cameraman.jpg — Billy Bitzer D W Griffith 1920 — https://commons.wikimedia.org/wiki/File:Billy_Bitzer_D_W_Griffith_1920.jpg — Public domain — Wisconsin Center for Film and Theater Research
+- ns-bedroom.jpg — Interior — https://commons.wikimedia.org/wiki/File:%27Interior%27,_painting_by_Vilhelm_Hammersh%C3%B8i,_1890.jpg — Public domain — Vilhelm Hammershøi
+- ns-catch.jpg — The Herring Net (Winslow Homer) — https://www.artic.edu/artworks/25865 — Public domain (CC0) — Winslow Homer
+- (earlier gear-mic.jpg, kept as the source of prop-mic.png) — https://commons.wikimedia.org/wiki/File:GA100_Mic.png — CC BY 4.0 — 多多123 (audit-lists)
+- (gear-greenscreen.jpg: the line above replaces the Chroma_key.png line two up; that file was swapped out) (audit-lists)
+- prop-mic.png — cut-out (white background keyed out) of gear-mic.jpg above, same source and licence (audit-lists)
+- prop-webcam.png — cut-out (white background keyed out) of gear-webcam.jpg above, same source and licence (audit-lists)
+- (prop-webcam.png removed again: its background would not key out; the line above no longer applies) (audit-lists)
+
+
+<!-- 2026-11-01, the owner: "use pinterest or other aesthetic pic website… i want the image… look good and aethetic" + "alwasy put aesthetic, cinematic". Each searched on Unsplash as "<subject> aesthetic cinematic". name | source | licence -->
+- lx-handshake.jpg: https://images.unsplash.com/photo-1638262052640-82e94d64664a | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- lx-phone-shooter.jpg: https://images.unsplash.com/photo-1727334291061-fd29582ef9dc | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- lx-phone-feed.jpg: https://images.unsplash.com/photo-1630993094890-f7d47e9dcf56 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- lx-edit-room.jpg: https://images.unsplash.com/photo-1490810194309-344b3661ba39 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- lx-hook.jpg: https://images.unsplash.com/photo-1613742518213-34bd4093aedb | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- lx-filming.jpg: https://images.unsplash.com/photo-1554495498-b2d057960af4 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- lx-climb.jpg: https://images.unsplash.com/photo-1657788913406-45f7bd537b49 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- lx-camera.jpg: https://images.unsplash.com/photo-1488240339625-c4014e114224 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- phone-coffee.jpg: https://images.unsplash.com/photo-1619089650120-58531fda7cc5 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- lx-stopwatch.jpg: https://images.unsplash.com/photo-1704265586142-db3e17d0dea0 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- lx-calendar.jpg: https://images.unsplash.com/photo-1550592704-e397856b4d00 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- ag-hooks.jpg: https://images.unsplash.com/photo-1589282904220-20abcaafd670 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- lx-notebook.jpg: https://images.unsplash.com/photo-1763510386227-fad3bbf2d4d8 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- lx-desk-night.jpg: https://images.unsplash.com/photo-1510519138101-570d1dca3d66 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- burnout-laptop.jpg: https://images.unsplash.com/photo-1600759734163-e45c089145c5 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- ag-film-cameras.jpg: https://images.unsplash.com/photo-1761701390634-98857be56f97 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- lx-phone-reader.jpg: https://images.unsplash.com/photo-1675510183225-76c920848c29 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- lx-phone-hand.jpg: https://images.unsplash.com/photo-1734751068756-c21daa9761c2 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- hc-softbox.jpg: https://images.unsplash.com/photo-1791056574617-6f2c0c570352 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- cash-fan.jpg: https://images.unsplash.com/photo-1791220155199-ea27005fcacd | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- ag-edit-suite.jpg: https://images.unsplash.com/photo-1487537708572-3c850b5e856e | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- ag-door.jpg: https://images.unsplash.com/photo-1643695211836-1b721438f9e6 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- pp-tripod.jpg: https://images.unsplash.com/photo-1526556838038-5d9deb7998bd | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- pp-softbox.jpg: https://images.unsplash.com/photo-1789581421577-94339e249077 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- pp-phone.jpg: https://images.unsplash.com/photo-1566835800321-66f1aac712e8 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- pp-mini-tripod.jpg: https://images.unsplash.com/photo-1658837721890-fc4b47a6f0e2 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- pp-mic.jpg: https://images.unsplash.com/photo-1531651008558-ed1740375b39 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- pp-earbuds.jpg: https://images.unsplash.com/photo-1580087608240-dec5d6d8f659 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- pp-desk-lamp.jpg: https://images.unsplash.com/photo-1621177555452-bedbe4c28879 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- pp-cinecam.jpg: https://images.unsplash.com/photo-1619099619226-f96e319e3732 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- lx-hourglass.jpg: https://images.unsplash.com/photo-1518281361980-b26bfd556770 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- hc-podcast.jpg: https://images.unsplash.com/photo-1590602846989-e99596d2a6ee | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- hc-crew.jpg: https://images.unsplash.com/photo-1577190651915-bf62d54d5b36 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- hc-camera-op.jpg: https://images.unsplash.com/photo-1576280314550-773c50583407 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- gear-webcam.jpg: https://images.unsplash.com/photo-1636569826709-8e07f6104992 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- gear-tripod.jpg: https://images.unsplash.com/photo-1720697024207-c076ee9e1b42 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- gear-teleprompter.jpg: https://images.unsplash.com/photo-1554220201-4422cb484baa | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- gear-softbox.jpg: https://images.unsplash.com/photo-1761646062390-4189372086f1 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- gear-ringlight.jpg: https://images.unsplash.com/photo-1673196649671-eb09066ad6c1 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- gear-mic.jpg: https://images.unsplash.com/photo-1660675587581-658b751954cd | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- gear-greenscreen.jpg: https://images.unsplash.com/photo-1655199153917-b38b9af8618a | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- gear-gimbal.jpg: https://images.unsplash.com/photo-1555528182-fb968eb34abb | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- ag-window-rain.jpg: https://images.unsplash.com/photo-1470432581262-e7880e8fe79a | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- ag-typewriter.jpg: https://images.unsplash.com/photo-1530819568329-97653eafbbfa | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- ag-street-rain.jpg: https://images.unsplash.com/photo-1630026405326-f6177eaf31a4 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- ag-phone-dark.jpg: https://images.unsplash.com/photo-1776702701448-36220108225d | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- ag-neon-sign.jpg: https://images.unsplash.com/photo-1533577116850-9cc66cad8a9b | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- ag-eye.jpg: https://images.unsplash.com/photo-1731175111059-bfc17cbda3e2 | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+- ag-boxing.jpg: https://images.unsplash.com/photo-1552072092-7f9b8d63efcb | Unsplash License (free to use, no attribution required) | searched "aesthetic cinematic"
+
+<!-- 2026-11-06, the owner: "make sure all our preview photos is following our pinterest and photo keywords we use". Pinterest via /api/visuals/search, query "<subject> aesthetic <keyword> 35mm film photo". name | pin image | query | family -->
+- ag-boxing.jpg | https://i.pinimg.com/736x/ed/93/87/ed938761b9a60306e6ad574789db5169.jpg | "boxer walking into boxing ring aesthetic cinematic 35mm film photo" | cinematic
+- ag-climber.jpg | https://i.pinimg.com/736x/a9/3c/ab/a93cab9294e456db17a4ace89598829a.jpg | "mountain climber on snowy summit aesthetic cinematic 35mm film photo" | cinematic
+- ag-crossing.jpg | https://i.pinimg.com/736x/17/36/85/17368539b21197923004831ebbdcd194.jpg | "crowded city crosswalk aesthetic cinematic 35mm film photo" | cinematic
+- ag-door.jpg | https://i.pinimg.com/736x/e1/04/6a/e1046a72a0d978b47569588e6524c538.jpg | "door ajar with light in dark room aesthetic atmospheric 35mm film photo" | cinematic
+- ag-edit-suite.jpg | https://i.pinimg.com/736x/d4/1d/42/d41d422c6c9eb5e16482765d870a1a9a.jpg | "video editor working at computer aesthetic cinematic 35mm film photo" | cinematic
+- ag-eye.jpg | https://i.pinimg.com/736x/ea/8a/1d/ea8a1d2245ff1c0658c1dd7726339f3c.jpg | "close up eye aesthetic moody 35mm film photo" | moody
+- ag-film-cameras.jpg | https://i.pinimg.com/736x/00/b5/cd/00b5cd9a3e6cf14b84509fd3d8eff901.jpg | "film camera red light aesthetic cinematic 35mm film photo" | cinematic
+- ag-handshake.jpg | https://i.pinimg.com/736x/82/62/6d/82626d026867d64480f633ef71546384.jpg | "handshake aesthetic cinematic 35mm film photo" | cinematic
+- ag-hooks.jpg | https://i.pinimg.com/736x/26/bb/db/26bbdbbf94151a6246c8a76bdef3dde3.jpg | "fishing lure hook aesthetic cinematic 35mm film photo" | cinematic
+- ag-hourglass.jpg | https://i.pinimg.com/736x/35/95/83/3595838093d07e01d63259ca6f2c89eb.jpg | "hourglass aesthetic cinematic 35mm film photo" | cinematic
+- ag-neon-sign.jpg | https://i.pinimg.com/736x/a7/33/52/a733527a34a04d09ec898652d8695d5a.jpg | "neon signs street at night aesthetic nocturnal 35mm film photo" | moody
+- ag-neon-street.jpg | https://i.pinimg.com/736x/31/e8/cd/31e8cdf5420875cfa3316a2f17047bc6.jpg | "neon signs tokyo street night aesthetic nocturnal 35mm film photo" | moody
+- ag-phone-dark.jpg | https://i.pinimg.com/736x/b2/62/ac/b262acccdf4a1bacf8345319d60f318b.jpg | "phone in the dark aesthetic shadowy 35mm film photo" | moody
+- ag-stairs.jpg | https://i.pinimg.com/736x/64/58/f2/6458f2d112fde10d51fa250f68e27a91.jpg | "spiral staircase from above aesthetic cinematic 35mm film photo" | cinematic
+- ag-street-rain.jpg | https://i.pinimg.com/736x/14/e3/4f/14e34f9d851daa3ff65489fba8ce108e.jpg | "rainy street at night aesthetic rain-soaked 35mm film photo" | moody
+- ag-typewriter.jpg | https://i.pinimg.com/736x/d1/76/e3/d176e36154ac39e1eb5f7de94f86b714.jpg | "typewriter on desk aesthetic cinematic 35mm film photo" | cinematic
+- ag-window-rain.jpg | https://i.pinimg.com/736x/c8/75/e3/c875e31cc5d0cf94d6702b0031b14840.jpg | "rain on window aesthetic rain-soaked 35mm film photo" | moody
+- burnout-laptop.jpg | https://i.pinimg.com/736x/55/5d/25/555d2566244af68f27741610f1392dc2.jpg | "laptop in dark room aesthetic cinematic 35mm film photo" | cinematic
+- cash-fan.jpg | https://i.pinimg.com/736x/3e/90/5f/3e905ff4a553e9c392f656c9de3310f2.jpg | "money cash aesthetic cinematic 35mm film photo" | cinematic
+- doc-camera.jpg | https://i.pinimg.com/736x/2f/93/86/2f9386f0f34f7b4362beca33b1eed46f.jpg | "photographer with old camera aesthetic analog photography 35mm film photo" | vintage
+- doc-cameraman.jpg | https://i.pinimg.com/736x/a3/55/86/a35586d0a4be7f63d21d84d6374d241f.jpg | "cameraman with old movie camera aesthetic sepia-toned 35mm film photo" | vintage
+- doc-crew.jpg | https://i.pinimg.com/736x/65/e8/ae/65e8aee2afdda9a74fe67e3783357f58.jpg | "film crew shooting on street aesthetic analog photography 35mm film photo" | vintage
+- doc-crowd.jpg | https://i.pinimg.com/736x/87/f4/f5/87f4f5bb791d918ae076a983f03fde8d.jpg | "concert crowd hands up aesthetic analog photography 35mm film photo" | vintage
+- doc-phone.jpg | https://i.pinimg.com/736x/98/0a/5e/980a5ef94af881c6db77ede70bb8d015.jpg | "hand holding phone aesthetic analog photography 35mm film photo" | vintage
+- gear-gimbal.jpg | https://i.pinimg.com/736x/6c/5d/4f/6c5d4faa0b9c2637317d1f4a2cc69958.jpg | "filmmaker holding camera gimbal aesthetic golden-hour lighting 35mm film photo" | light
+- gear-greenscreen.jpg | https://i.pinimg.com/736x/6a/0c/f1/6a0cf170f2503cda44bceaef8d6f2759.jpg | "green screen studio aesthetic cinematic 35mm film photo" | cinematic
+- gear-mic.jpg | https://i.pinimg.com/736x/c6/90/29/c69029cc6a19ddc1032f48451964a8ff.jpg | "podcast microphone on desk aesthetic cinematic 35mm film photo" | cinematic
+- gear-ringlight.jpg | https://i.pinimg.com/736x/9e/6e/f6/9e6ef6e517a0f5446365fe66fd4272f8.jpg | "ring light on stand aesthetic cinematic 35mm film photo" | cinematic
+- gear-softbox.jpg | https://i.pinimg.com/736x/8f/0d/e8/8f0de8927b42ef0c1468c27da857d0e5.jpg | "photo studio softbox aesthetic cinematic 35mm film photo" | cinematic
+- gear-teleprompter.jpg | https://i.pinimg.com/736x/78/7f/d5/787fd50fc1100b2cf4dc2614a42ee258.jpg | "camera monitor on film set aesthetic cinematic 35mm film photo" | cinematic
+- gear-tripod.jpg | https://i.pinimg.com/736x/e9/59/ef/e959ef1bef1dd322bb0e7be3844c7540.jpg | "camera on tripod aesthetic cinematic 35mm film photo" | cinematic
+- gear-webcam.jpg | https://i.pinimg.com/736x/32/3c/64/323c64799789e1f11a5d005b5c5ff6d8.jpg | "webcam setup desk aesthetic atmospheric 35mm film photo" | cinematic
+- hc-camera-op.jpg | https://i.pinimg.com/736x/f3/6a/28/f36a28604336653e27d505f0cfcb4d97.jpg | "camera operator silhouette aesthetic cinematic 35mm film photo" | cinematic
+- hc-crew.jpg | https://i.pinimg.com/736x/09/aa/18/09aa181f24d99912ff62ba8b6e563806.jpg | "film crew on set aesthetic cinematic 35mm film photo" | cinematic
+- hc-dancer.jpg | https://i.pinimg.com/736x/73/11/9f/73119f98971c6b702e3c4dd4cdfdcd24.jpg | "woman dancing neon lights aesthetic nocturnal 35mm film photo" | moody
+- hc-party-lights.jpg | https://i.pinimg.com/736x/ca/9a/de/ca9adefa207a77cfc0857cc4e30bd443.jpg | "concert crowd lights aesthetic nocturnal 35mm film photo" | moody
+- hc-podcast.jpg | https://i.pinimg.com/736x/76/5a/04/765a042be0463c44ac9d7e794eb089f4.jpg | "podcast microphone aesthetic cinematic 35mm film photo" | cinematic
+- hc-softbox.jpg | https://i.pinimg.com/736x/c5/98/e8/c598e807dc354bbdef58e6686a774dfe.jpg | "studio lights softbox aesthetic cinematic 35mm film photo" | cinematic
+- lx-calendar.jpg | https://i.pinimg.com/736x/5a/a6/54/5aa654b27177f440e85f2c6456152bc4.jpg | "planner notebook aesthetic cinematic 35mm film photo" | cinematic
+- lx-camera.jpg | https://i.pinimg.com/736x/58/71/3e/58713e8ec7fc07f1f3bf77f5519076e7.jpg | "vintage camera aesthetic cinematic 35mm film photo" | cinematic
+- lx-climb.jpg | https://i.pinimg.com/736x/bf/3b/b9/bf3bb9cedf06b33dcf5722ddeebe0678.jpg | "person on top of rock aesthetic cinematic 35mm film photo" | cinematic
+- lx-desk-night.jpg | https://i.pinimg.com/736x/fc/02/34/fc023418aff212e32f3d20646204fc19.jpg | "desk setup at night aesthetic cinematic 35mm film photo" | cinematic
+- lx-edit-room.jpg | https://i.pinimg.com/736x/26/f1/42/26f142e30f01958f4d353482c03412cd.jpg | "video editor at night aesthetic cinematic 35mm film photo" | cinematic
+- lx-filming.jpg | https://i.pinimg.com/736x/64/2b/c4/642bc454078ba0e6427d888a16554bf9.jpg | "filming with phone at night aesthetic cinematic 35mm film photo" | cinematic
+- lx-handshake.jpg | https://i.pinimg.com/736x/b4/06/8a/b4068a025d81dba60ccf2bd0040d07c1.jpg | "handshake across a table aesthetic editorial 35mm film photo" | cinematic
+- lx-hook.jpg | https://i.pinimg.com/736x/79/eb/5c/79eb5c3a37a031a7e6e62ec0b084c856.jpg | "fishing hook aesthetic cinematic 35mm film photo" | cinematic
+- lx-hourglass.jpg | https://i.pinimg.com/736x/89/5f/67/895f679c546d0f7cb9a857f886a3e3a9.jpg | "hourglass aesthetic cinematic 35mm film photo" | cinematic
+- lx-notebook.jpg | https://i.pinimg.com/736x/1c/2c/21/1c2c2190bf51a22d0331eedddd38f29c.jpg | "open notebook handwriting aesthetic cinematic 35mm film photo" | cinematic
+- lx-phone-feed.jpg | https://i.pinimg.com/736x/3a/0f/00/3a0f008b61154402057a98f549a880f6.jpg | "man scrolling phone at night aesthetic cinematic 35mm film photo" | cinematic
+- lx-phone-hand.jpg | https://i.pinimg.com/736x/9a/01/b3/9a01b33eefbe0f1bb27d96b5a5b5cd10.jpg | "hand holding phone aesthetic cinematic 35mm film photo" | cinematic
+- lx-phone-reader.jpg | https://i.pinimg.com/736x/3f/65/37/3f65378600e33df00768792aa0cad1c2.jpg | "phone in bed at night aesthetic cinematic 35mm film photo" | cinematic
+- lx-phone-shooter.jpg | https://i.pinimg.com/736x/7d/ca/2d/7dca2de017f6e802c0a285377be24e6c.jpg | "taking photo with phone aesthetic cinematic 35mm film photo" | cinematic
+- lx-stopwatch.jpg | https://i.pinimg.com/736x/53/d3/de/53d3de7b7bff92519429185beb13b91d.jpg | "stopwatch aesthetic cinematic 35mm film photo" | cinematic
+- ns-bedroom.jpg | https://i.pinimg.com/736x/e7/9a/e5/e79ae5b0aa01c733e7fdb0c66070dcf0.jpg | "empty bedroom window painting aesthetic vintage 35mm film photo" | vintage
+- ns-catch.jpg | https://i.pinimg.com/736x/9a/13/3a/9a133a120b1d01410cb240c33978da10.jpg | "fishermen in boat at sea painting aesthetic vintage 35mm film photo" | vintage
+- phone-coffee.jpg | https://i.pinimg.com/736x/7a/1f/83/7a1f83ce8b083e125d8f0f2fc25861da.jpg | "phone and coffee cup aesthetic cinematic 35mm film photo" | cinematic
+- pp-cinecam.jpg | https://i.pinimg.com/736x/6b/65/47/6b65476ddedb2687241671e583e1a872.jpg | "cinema camera on tripod aesthetic cinematic 35mm film photo" | cinematic
+- pp-desk-lamp.jpg | https://i.pinimg.com/736x/b7/94/1b/b7941b7394edf0636ea81942a180cdcd.jpg | "desk lamp aesthetic cinematic 35mm film photo" | cinematic
+- pp-earbuds.jpg | https://i.pinimg.com/736x/73/c3/47/73c34724bb8f54188257d9b4c3de0a6d.jpg | "wireless earbuds aesthetic cinematic 35mm film photo" | cinematic
+- pp-mic.jpg | https://i.pinimg.com/736x/d1/39/a3/d139a35635dc29afbad48948311ee98b.jpg | "studio microphone aesthetic cinematic 35mm film photo" | cinematic
+- pp-mini-tripod.jpg | https://i.pinimg.com/736x/69/ce/9a/69ce9a63b692c2227c53e684dde16790.jpg | "phone on tripod sunset aesthetic golden-hour lighting 35mm film photo" | light
+- pp-phone.jpg | https://i.pinimg.com/736x/c4/1c/4b/c41c4be7b10e655f949b410ec6cf6baa.jpg | "hand holding phone aesthetic cinematic 35mm film photo" | cinematic
+- pp-softbox.jpg | https://i.pinimg.com/736x/c3/e5/50/c3e5507e82b520d31fb0f6df00f67f49.jpg | "softbox light in photo studio aesthetic cinematic 35mm film photo" | cinematic
+- pp-tripod.jpg | https://i.pinimg.com/736x/55/0e/95/550e9556c8d671a125821a070e30154c.jpg | "camera tripod sunset aesthetic golden-hour lighting 35mm film photo" | light
+- thx-dictating.jpg | https://i.pinimg.com/736x/21/a1/04/21a10469a7df55fc99304a6132956275.jpg | "old man dictating letter painting aesthetic vintage 35mm film photo" | vintage
+- thx-empty-room.jpg | https://i.pinimg.com/736x/f1/c6/ac/f1c6ac332fc1f6813a259ddd20113945.jpg | "empty room with open door painting aesthetic vintage 35mm film photo" | vintage
+- thx-fishing.jpg | https://i.pinimg.com/736x/8e/f8/cf/8ef8cf2b3186873711b6f2329fcb39ba.jpg | "children fishing painting aesthetic vintage 35mm film photo" | vintage
+- thx-gallery.jpg | https://i.pinimg.com/736x/5e/8c/0b/5e8c0bd2a41f07b340ad9cea9395a8ea.jpg | "woman in museum gallery painting aesthetic vintage 35mm film photo" | vintage
+- thx-lamp.jpg | https://i.pinimg.com/736x/d4/82/f7/d482f7488cb226bf409bdd0e2f629964.jpg | "old man with lantern painting aesthetic vintage 35mm film photo" | vintage
+- thx-letters.jpg | https://i.pinimg.com/736x/46/47/bf/4647bfdaee9ed2208b5b080f5b8951ce.jpg | "old letters and envelopes aesthetic vintage 35mm film photo" | vintage
+- thx-sculptor.jpg | https://i.pinimg.com/736x/74/c5/fe/74c5feddb0c843325223f3465565f53d.jpg | "sculptor in studio aesthetic vintage 35mm film photo" | vintage
+- thx-stairs.jpg | https://i.pinimg.com/736x/a9/f4/2c/a9f42c076c71b91bfbb6d8e50b8e26d1.jpg | "old staircase aesthetic vintage 35mm film photo" | vintage
+- thx-turned.jpg | https://i.pinimg.com/736x/4a/2d/dd/4a2ddd4617cdbd95c3c017c5bda19def.jpg | "woman from behind painting aesthetic vintage 35mm film photo" | vintage
+- thx-watch.jpg | https://i.pinimg.com/736x/4d/21/99/4d2199929c3f9c6fa876eed671fc7e66.jpg | "pocket watch aesthetic vintage 35mm film photo" | vintage
+
+<!-- pop-out-stack (pack-new-a.tsx), 2026-11-07: the three products the script names, as literal pictures (the engine P6: a named product gets its real photo) -->
+- pos-ipad.jpg — Apple iPad Pro 11 — https://commons.wikimedia.org/wiki/File:Apple_iPad_Pro_11.jpg — CC BY-SA 4.0 — Wikimedia Commons contributor (see file page)
+- pos-macbook.jpg — Macbook Air 2020 (M1) - 1 — https://commons.wikimedia.org/wiki/File:Macbook_Air_2020_(M1)_-_1.jpg — CC BY-SA 4.0 — Wikimedia Commons contributor (see file page)
+- pos-iphone.jpg — Apple iPhone 13 Pro and 13 Pro Max — https://commons.wikimedia.org/wiki/File:Apple_iPhone_13_Pro_and_13_Pro_Max.jpg — CC BY-SA 4.0 — Wikimedia Commons contributor (see file page)
+
+<!-- Cut-out Mix meaning re-pick, 2026-11-09 (find_pictures + picture judge; Pinterest pins and Wikimedia Commons). Pinterest records no licence: unknown until checked. Per-pick pages: library/faces/work/cutout-mix-reel/W/src/sources.txt -->
+- mx-clock2.jpg | melting clock surreal | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-sand.jpg | hourglass sand | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-vanitas.jpg | skull still life vanitas | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-film1.jpg | videographer cinema camera | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-film2.jpg | filmmaker street camera | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-film3.jpg | creator gimbal camera | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-film4.jpg | low angle filming | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-match.jpg | burnt match smoke | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-thinker.jpg | thinker statue | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-tsq-night.jpg | times square billboards night | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-rocket.jpg | rocket launch | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-stage.jpg | stage huge crowd | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-press1.jpg | paparazzi press photographers | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-press2.jpg | vintage press cameras | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-tsq-50s.jpg | vintage billboards times square | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-mic.jpg | podcast microphone | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-make1.jpg | creator studio filming | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-make2.jpg | creator desk vlog | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-make3.jpg | creator vlogging to camera | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- mx-tripod.jpg | camera on tripod recording | library/faces/work/cutout-mix-reel/W/src/sources.txt | Pinterest pin or Wikimedia Commons (licence not recorded) | unknown
+- people-mrbeast-night.jpg | https://www.pinterest.com/pin/4599934568112957504/ (i.pinimg.com/originals/d7/2b/c7/d72bc77435da66eeb703ab4667c879c8.jpg) | pin titled MrBeast | Pinterest pin (rights not recorded) | added 2026-11-09 for people examples

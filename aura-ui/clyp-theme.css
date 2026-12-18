@@ -1,0 +1,393 @@
+/* Clyp theme: clean and simple, light (the owner 2026-11-09: "i dont like this black vibe. i want clean and simple feel").
+   Loaded LAST, after studio.css / aurai.css / aurai-frame.css / aurai-pages.css. Colour and feel only: no element,
+   button or behaviour changes. Every colour is a token below. The old dark look comes back with
+   <html data-theme="dark"> (the dark token block at the end), or by removing this file's line from index.html. */
+
+/* ---- 0. tokens: light, "Cloud" (the owner picked B: pure white, cool greys) with his Sky Blue #82C8E5 as the one accent --------------------------------------------------------------------------------- */
+:root{
+  --bg:#ffffff; --side:#f7f8fa; --surface:#ffffff; --panel:#ffffff; --raised:#f4f5f7; --hover:#eef0f3;
+  --line:#e7e9ed; --line2:#d7dbe1; --lip:transparent;
+  --text:#111318; --muted:#3d434e; --dim:#4b5260;   /* dark enough to read at a glance: 7:1+ on white (the owner: "make every text clear") */
+  --aura:#82c8e5; --auraPress:#6dbbdc; --onAura:#0b2230; --lipRed:transparent;   /* Sky Blue #82C8E5 (the owner's pick): fills, with dark ink on top */
+  --selBg:#eaf6fb; --selEdge:#a9d8ec; --selInk:#17607f; --accentInk:#17607f;   /* sky blue as TEXT is too faint (1.85:1), so text uses this deeper sky */
+  --green:#188049; --greenLip:transparent; --ok:#16703f; --okBg:rgba(31,157,87,.1);
+  --warn:#8a5a00; --bad:#b42f24; --blue:#17607f;
+  --shadow:0 1px 2px rgba(21,24,33,.05); --shadowHover:0 4px 14px rgba(21,24,33,.07);
+  --shadowPop:0 12px 32px rgba(21,24,33,.12),0 2px 6px rgba(21,24,33,.06); --scrim:rgba(21,24,33,.3);
+  --round:"Geist","Noto Sans Myanmar","Myanmar Sangam MN",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+body{--accent:var(--aura);--accent2:var(--auraPress);--accentBg:var(--selBg);--accentLine:var(--selEdge);--onAccent:var(--onAura);background:var(--bg);color:var(--text)}
+::selection{background:var(--selEdge);color:var(--text)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ---- 1. type: one calm sans, normal weights ----------------------------------------------------------------------- */
+h1{font:600 26px/1.25 var(--round);letter-spacing:-.02em}
+h1 em,h2 em{color:var(--accent);font-weight:600}
+h2{font:600 17px/1.3 var(--round);letter-spacing:-.01em}
+h3,.vgroup{font:600 11.5px/1.2 var(--round);color:var(--dim);letter-spacing:.06em}
+.rail .wordmark,.aurai-word{color:var(--text)}
+
+/* ---- 2. buttons, pills, chips: 1px soft border, no lip, no press-down ----------------------------------------------- */
+.btn,.btn.sm{box-shadow:none;border-width:1px;font-weight:600;transform:none!important}
+.btn{background:var(--panel);border-color:var(--line2);color:var(--text)}
+.btn:hover:not(:disabled){background:var(--raised);border-color:var(--line2)}
+.btn:active:not(:disabled){background:var(--hover)}
+.btn.primary,.btn.sm.primary{background:var(--accent);border-color:var(--accent);color:var(--onAccent);box-shadow:none}
+.btn.primary:hover:not(:disabled){background:var(--accent2);border-color:var(--accent2)}
+.btn.quiet{background:transparent;border-color:transparent;color:var(--muted)}
+.btn.danger{color:var(--bad)}
+.btn.armed{background:#fff4d6;border-color:#f0d58a;color:#5c4300;box-shadow:none}
+.tweak{color:var(--accent);font-weight:600}
+.seg button,.chip,.zchip,.sxPills button,.galPill,.libChip{border-width:1px;box-shadow:none!important;font-weight:500;transform:none!important}
+.seg button,.chip,.zchip{background:var(--panel);border-color:var(--line2);color:var(--muted)}
+.seg button.on,.chip.on,.sxPills button[aria-pressed="true"],.libChip.on{background:var(--selBg);border-color:var(--selEdge);color:var(--selInk);font-weight:600}
+header .pill{border-width:1px;background:var(--panel);font-weight:500}
+.pickBtn{border-width:1px;box-shadow:none;font-weight:600}
+.pickMenu{border-width:1px;box-shadow:var(--shadowPop)}
+.fr-info{border-width:1px;box-shadow:none;font-weight:600}
+.fr-info:hover,.fr-info[aria-expanded="true"]{color:var(--accent);border-color:var(--selEdge);transform:none}
+
+/* ---- 3. stage bar: quiet numbers; done = a small green tick-circle; current = accent ------------------------------- */
+.stages{background:var(--bg);border-bottom:1px solid var(--line)}
+.stages a{border-width:1px;font-weight:500}
+.stages a b{border-width:1px;box-shadow:none;font-weight:600;background:var(--panel);transform:none!important}
+.stages a.s-done b{background:var(--green);border-color:var(--green);color:#fff;box-shadow:none}
+.stages a.cur{color:var(--text);background:var(--panel)!important;border-color:var(--line2);font-weight:600}
+.stages a.cur b{background:var(--accent);border-color:var(--accent);color:var(--onAccent);box-shadow:none;animation:none}
+
+/* ---- 4. cards: white, 1px border, a whisper of shadow; chosen = accent edge ----------------------- */
+.card,.moreOpts,.notes,.sxCard,.banner,.person,.mixCard{border-width:1px!important;background:var(--panel)}
+.scard,.vcard,.galTab,.hword,.hcard,.opt,.ftile,.dtile,.edApp,.frStat,.frSortBtn,.rail .meter,.libCard{border-width:1px!important;background:var(--panel);box-shadow:var(--shadow)!important;transform:none!important}
+.scard:not(.off):hover,.vcard:hover,.galTab:hover,.hword:hover,.hcard:hover,.opt:hover,.ftile:hover,.dtile:hover,.edApp:hover,.frSortBtn:hover{border-color:var(--line2)!important;box-shadow:var(--shadowHover)!important}
+.scard.on,.galTab.on,.hword.on,.hcard.on,.opt.on,.ftile.on,.dtile.on,.libCard.on{border-color:var(--accent)!important;background:var(--panel);box-shadow:0 0 0 1px var(--accent)!important}
+.scard.on .sn,.galTab.on b,.hword.on .htxt{color:var(--text)}
+.opt.on::after,.hcard.on::after,.scard.on::after{box-shadow:none;animation:none}
+.scard .sn,.vcard .vt,.galTab b,.hcard .htxt,.hword .htxt{font-weight:600}
+.badge{box-shadow:none;font-weight:600}
+.banner.bad{border-color:color-mix(in srgb,var(--bad) 40%,transparent)!important}
+.empty,.emptyHome,.galEmpty{border-width:1.5px;font-weight:500}
+
+/* ---- 5. inputs, drop zone, switches ------------------------------------------------------------------------------ */
+select,input[type=text],input:not([type]),input[type=email],input[type=number],textarea,.fbtn,.vnote,.galQ,.libSearch{border-width:1px!important;background:var(--panel);color:var(--text);font-weight:400}
+input:focus,select:focus,textarea:focus,.vnote:focus,.galQ:focus,.libSearch:focus{border-color:var(--accent)!important;box-shadow:0 0 0 3px var(--selBg)!important}
+.drop{border-width:1.5px!important;background:var(--panel)}
+.drop:hover,.drop.over{background:var(--selBg)}
+.drop b{font-weight:600}
+.switch i{box-shadow:none} .switch i::after{box-shadow:0 1px 2px rgba(0,0,0,.2)}
+
+/* ---- 6. sidebar ------------------------------------------------------------------------------------------------------ */
+.rail{background:var(--side);border-right:1px solid var(--line)}
+.rail .new{box-shadow:none;font-weight:600;transform:none!important}
+.rail .new:hover{background:var(--auraPress)}
+.rail .nav{border-width:1px;font-weight:500;color:var(--muted)}
+.rail .nav:hover{background:var(--hover);color:var(--text)}
+.rail .nav[aria-current="page"]{background:var(--panel);border-color:var(--line);color:var(--text);font-weight:600;box-shadow:var(--shadow)}
+.rail .rbadge{box-shadow:none;font-weight:600}
+.rail .sec{font-weight:600} .rail .sec a{color:var(--accent)}
+.rail .proj a{color:var(--muted);font-weight:500}
+.rail .proj a:hover{background:var(--hover);color:var(--text)}
+.rail .proj a.on{background:var(--panel);color:var(--text)}
+.rail .meter b{font-weight:600}
+.rail .me,.rail .meter{border-width:1px}
+.rail .me:hover{background:var(--hover)}
+.rail .me b{font-weight:600}
+.rail .langFlip{border-width:1px;box-shadow:none}
+
+/* ---- 7. top bar, bottom bar, pop-ups ---------------------------------------------------------------------------- */
+header#top{background:var(--bg);border-bottom:1px solid var(--line)}
+.frBar{background:var(--panel);border-top:1px solid var(--line)}
+.frBar #nextBtn,.frBar #skipBtn{box-shadow:none;transform:none!important;border-width:1px}
+.frProg .frTrack{height:8px;background:var(--line)} .frProg .frTrack i{min-width:8px}
+.frProg .frTrack i::after,.dots i::after,.rail .meter .mt i::after,.sxTrack i::after,.pbar i::after{display:none}
+.frProg b{font-weight:500}
+.askBg,.libWrap{background:var(--scrim)}
+.ask,.sxPop,.libBox,.libChoose{border-width:1px!important;box-shadow:var(--shadowPop)!important}
+.toast{border:1px solid var(--line);box-shadow:var(--shadowPop);font-weight:500}
+.hsec{font-weight:600} .hsec span{box-shadow:none;font-weight:600}
+.slot{border-top-width:1px}
+
+/* ---- 8. home ------------------------------------------------------------------------------------------------------- */
+.frStat{font-weight:500;animation:none}
+.frStat b{color:var(--text);font-weight:600}
+h1 .fr-hi{background:transparent;border:0;box-shadow:none;width:auto;height:auto}
+h1 .fr-hi .ni{width:26px;height:26px;animation:none}
+.frSortBtn{font-weight:600}
+.vgal{background:var(--panel);border:1px solid var(--line2);color:var(--text);font-weight:500}
+.homeGrid .drop::before{width:52px;height:52px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='26' height='26' rx='8' fill='%23eaf6fb'/%3E%3Cpath d='M16 21.5V11M11 15.5l5-5 5 5' stroke='%231f6f92' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+:root[data-theme="dark"] .homeGrid .drop::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='26' height='26' rx='8' fill='%232e0d13'/%3E%3Cpath d='M16 21.5V11M11 15.5l5-5 5 5' stroke='%23ff7a8c' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+
+/* ---- 9. motion: no bob, hop or sparks; only a quiet fade when a page opens ------------------------------------------- */
+.ni{animation:none!important}
+.fr-spark{display:none!important}
+.fr-bump{animation:none}
+#view.fr-enter .wrap>*,#view.fr-enter .scard,#view.fr-enter .vcard,#view.fr-enter .hword,#view.fr-enter .hcard{animation:clyp-fade .25s ease both}
+@keyframes clyp-fade{from{opacity:0}to{opacity:1}}
+.fr-tip::before,.fr-tipTxt{border-width:1px;box-shadow:none;animation:none}
+.fr-tipTxt{font-weight:400}
+
+/* ---- 10. settings, sort, gallery ------------------------------------------------------------------------------------ */
+.sxGrp a{border-width:1px;font-weight:500}
+.sxGrp a[aria-current="page"]{background:var(--panel);border-color:var(--line);color:var(--text);font-weight:600}
+.wsAv{color:var(--selInk)}
+.srtS2 b{color:var(--text)}
+.galPill.on{background:var(--okBg);color:var(--green)}
+
+/* ---- 12. empty picture frames (Visuals options, footage tiles): soft grey instead of black while nothing fills them.
+   Real video and picture previews keep their own colours. ------------------------------------------------------------ */
+:root{--frameEmpty:#eceef2}
+:root[data-theme="dark"]{--frameEmpty:#111}
+.opt .om,.vpic,.ftile .fi,.hphone,.dfr,.hvPic{background-color:var(--frameEmpty)}
+.play{background:var(--text);color:var(--bg)}
+
+/* ---- 11. dark mode, for later: <html data-theme="dark"> puts back the old black / deep red tokens (aurai-frame.css),
+   with this file's calmer shapes. Nothing sets it yet. -------------------------------------------------------------- */
+:root[data-theme="dark"]{
+  --bg:#0c0b0a; --side:#0c0b0a; --surface:#0c0b0a; --panel:#171412; --raised:#211d1a; --hover:#29241f;
+  --line:#2a2521; --line2:#3a332d;
+  --text:#fbf7f2; --muted:#b0a69b; --dim:#8a8076;
+  --aura:#c8102e; --auraPress:#ad0d27; --onAura:#fff; --accentInk:#ff7a8c;
+  --selBg:#2e0d13; --selEdge:#8c1b2e; --selInk:#ff7a8c;
+  --green:#4cc27a; --ok:#4cc27a; --okBg:rgba(76,194,122,.13); --warn:#e8b33a; --bad:#ff6a5e; --blue:#6aa8ff;
+  --shadow:none; --shadowHover:none; --shadowPop:0 24px 60px rgba(0,0,0,.6); --scrim:rgba(0,0,0,.65);
+  color-scheme:dark;
+}
+
+/* ---- 13. Sky Blue (the owner 2026-11-09): sky blue fills with dark ink on top; the accent as TEXT uses --accentInk ----------
+   The Studio colours some words with var(--accent); on white, sky blue text would be unreadable, so those words take the
+   deeper sky ink instead. Brand previews keep the creator's own brand colour. -------------------------------------------- */
+.phone,.capv,.hk,.glyph,.dtx,.dcard,.stCard,.dchap,.dsl,.cloneOv,.carImg,.cuDemoCard,.lfPrev,.pairs{--accentInk:var(--brandAccent)}
+.stages a.s-ready b,
+h1 em,
+h2 em,
+.turn.you,
+.line .ts:hover,
+.moreOpts>summary:hover,
+.note .nt,
+.backSpot a,
+.lfTabs .ltab small,
+.takeSep,
+.hword.on .pick,
+.tweak,
+.cuKeep.on,
+.sxTag.acc,
+.cnIco[data-c=music],
+.wsMoney,
+.wsBill b{color:var(--accentInk)}
+h1 em,h2 em,.tweak,.rail .sec a,.fr-info:hover,.fr-info[aria-expanded="true"],a.vgal:hover,.libChIco{color:var(--accentInk)}
+/* white text sat on the old red / blue fills: it becomes the dark ink */
+.rail .new,.rail .rbadge,.badge,.rail .av,.hsec span,.btn.primary,.frBar #nextBtn,.dCatN{color:var(--onAccent)!important}
+.rail .new svg{color:var(--onAccent)}
+/* chosen cards and focus: a 2px sky ring reads better than a 1px pale edge */
+.scard.on,.galTab.on,.hword.on,.hcard.on,.opt.on,.ftile.on,.dtile.on,.libCard.on{border-color:var(--auraPress)!important;box-shadow:0 0 0 1.5px var(--auraPress)!important}
+input:focus,select:focus,textarea:focus,.vnote:focus,.galQ:focus,.libSearch:focus{border-color:var(--auraPress)!important;box-shadow:0 0 0 3px var(--selBg)!important}
+:focus-visible{outline-color:var(--accentInk)}
+/* small status dots ("your turn"): sky blue is too pale at 9px, so they take the deeper sky */
+.rail .proj i.you,.sdot.you,.dots i.s-ready{background:var(--accentInk)}
+.srtTog.on i::after{border-color:var(--onAccent)}
+/* the wordmark's last letter (Cly<i>p</i>, the rename's hook): thin 15px type, so it takes the deeper sky to stay legible */
+.rail .wordmark i,.aurai-word i{color:var(--accentInk)}
+
+/* ---- 14. sky blue brand, no red (the owner: "lets design our brand entire theme sky blue. not red anymore") ----------------
+   The cartoon icons (aurai-icons.js) and the Sort reel (aurai-pages.js) draw their reds as SVG fill/stroke attributes;
+   CSS beats those, so their red parts turn sky blue here without touching the scripts. Other icon colours stay. ------- */
+:root{--skyLip:#4fa6cc}
+:root[data-theme="dark"]{--skyLip:var(--auraPress)}
+svg [fill="#ff3b24" i],svg [fill="#ff5a3c" i],svg [fill="#ff4b4b" i],svg [fill="#c8102e" i],svg [fill="#ff4d65" i]{fill:var(--aura)}
+svg [fill="#a9230f" i],svg [fill="#c4311c" i],svg [fill="#6e0716" i]{fill:var(--skyLip)}
+svg [stroke="#ff3b24" i],svg [stroke="#ff4d65" i]{stroke:var(--aura)}
+svg [fill="#ffd1c7" i]{fill:var(--selBg)}
+.srtReel [fill="#1a1412" i]{fill:var(--onAura)}
+/* the carousel pick in More from this video is a UI selection, not a brand preview */
+.carTile.on .carImg{border-color:var(--auraPress);box-shadow:0 0 0 3px var(--selBg)}
+.carTile:hover:not(:disabled) .carImg{border-color:var(--line2)}
+
+/* ---- 15. Sort footage live view + Videos tab extras (aurai-pages.css, 2026-11-09): light versions ---------------------- */
+.srtStage{background:radial-gradient(60% 70% at 70% 55%,color-mix(in srgb,var(--aura) 18%,transparent),transparent 70%),var(--bg)}
+.srtTile,.srtMini{background-color:var(--frameEmpty);border-color:var(--panel)}
+.srtTile{box-shadow:0 2px 8px rgba(21,24,33,.14)}
+.srtStage.finale .srtOver{background:color-mix(in srgb,var(--bg) 70%,transparent)}
+.srtOver b,.srtOver span{color:var(--text);font-weight:600}
+.srtOver em{color:var(--accentInk)}
+.srtStrip{background:var(--raised);border-top-color:var(--line2);border-bottom-color:var(--line2)}
+.srtStrip i{background:linear-gradient(135deg,var(--aura),var(--skyLip))}
+.srtStrip i:nth-child(2n){background:linear-gradient(135deg,var(--selBg),var(--aura))}
+.srtLoad b{background:var(--aura);box-shadow:0 0 0 6px var(--selBg)}
+.srtNowM{background:var(--frameEmpty);border-color:var(--panel);box-shadow:0 0 0 6px color-mix(in srgb,var(--aura) 40%,transparent),0 14px 30px rgba(21,24,33,.18)}
+.srtNowT{background:var(--panel);border-width:1px;box-shadow:var(--shadowPop)}
+.srtNowT b{color:var(--text);font-weight:600}
+.srtFC,.srtGrp{border-width:1px;box-shadow:var(--shadow)}
+.srtFCh{font-weight:600} .srtFCn{color:var(--accentInk);font-weight:600}
+.srtFC.pop{animation:none}
+.srtCount.err,.srtErr{color:var(--bad)}
+.srtCount{font-weight:500}
+.srtTog i{border-width:1px}
+a.frStat:hover{border-color:var(--selEdge)!important}
+@keyframes srt-glow{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--aura) 55%,transparent)}100%{box-shadow:0 0 0 12px transparent}}
+
+/* ---- 16. readable everywhere (the owner: "cant see the text properly make every text clear and easy to read") -------------
+   The song picker on The look was drawn light-on-dark with fixed colours; on the cream base its titles vanished. ------ */
+.mus .sgChip{border:1px solid var(--line2);background:var(--panel);color:var(--text);font-weight:500}
+.mus .sgChip i{opacity:1;color:var(--dim)}
+.mus .sgChip:hover{border-color:var(--dim);color:var(--text)}
+.mus .sgChip.on{background:var(--text);border-color:var(--text);color:var(--panel)}
+.mus .sgChip.on i{color:var(--line)}
+.mus .sgGroup{color:var(--dim);font-weight:600}
+.mus .sgGroup i{opacity:1}
+.mus .sgRow:hover,.mus .sgRow.playing{background:var(--raised)}
+.mus .sgRow.on{background:var(--selBg)}
+.mus .sgCover{background:var(--frameEmpty)}
+.mus .sgText b{color:var(--text);font-weight:600}
+.mus .sgText span{color:var(--dim)}
+
+/* the audit's faint spots (text checked against its real background on every screen) */
+.stages a.cur b{color:var(--onAccent)!important}
+.stages a.s-ready:not(.cur) b{color:var(--accentInk);border-color:var(--auraPress)}
+.badge.grey{background:var(--raised);color:var(--muted)!important;border:1px solid var(--line)}
+.scard.off .badge.grey{background:rgba(17,19,24,.82);color:#f4f5f7!important;border-color:transparent}
+.galSeg button.on .galC{opacity:1}
+.btn:disabled,.btn.sm:disabled{opacity:.55}
+.hint,.muted,.sub,small{color:var(--muted)}
+.kitPic.l .small,.kitPic.l small{color:#4b5260}
+.kitPic.d .small,.kitPic.d small{color:#c9ccd3}
+.kitCorners.off{opacity:.6}
+
+/* ---- 17. The look in categories (clyp-look-tabs.js): one section at a time, picked from a sticky tab row ------------- */
+.clyp-off{display:none!important}
+.clypTabs{position:sticky;top:0;z-index:6;display:flex;flex-wrap:wrap;gap:6px;padding:10px 0 12px;margin:0 0 14px;background:var(--bg);border-bottom:1px solid var(--line)}
+.clypTabs button{height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line2);background:var(--panel);color:var(--text);font:500 13.5px/1 var(--round);cursor:pointer;white-space:nowrap;transition:background-color .12s,border-color .12s}
+.clypTabs button:hover{background:var(--raised);border-color:var(--dim)}
+.clypTabs button.on{background:var(--aura);border-color:var(--aura);color:var(--onAura);font-weight:600}
+.clypTabs button:focus-visible{outline:2px solid var(--accentInk);outline-offset:2px}
+html[data-lang="my"] .clypTabs button{height:auto;min-height:36px;padding:6px 14px;line-height:1.5}
+.lookGrid > .side > h3:nth-child(2){margin-top:0}
+.scard .lays i{color:var(--muted)}
+
+/* ---- 18. progress dots (Gallery / Videos cards): a step that's ready but not done yet is red (the owner: "make the incomplete
+   step red"). Done stays green, steps not reached yet stay grey. -------------------------------------------------------- */
+:root{--todo:#e0352b}
+.dots i.s-ready{background:var(--todo)}
+
+/* §19 Videos tab: no "N in progress →" / "N finished videos →" pills (the owner 2026-11-09: "remove this from that tab").
+   Every video is still in the Gallery (left rail). Delete this line to bring them back. */
+.vgalRow{display:none!important}
+
+/* Settings: Clyp version at the foot of the menu */
+.sxVer { margin: 18px 0 0; font-size: 12px; color: var(--muted, #8a8580); letter-spacing: .02em; }
+
+/* Visuals waiting screen: steps, counts and the newest pictures (Clyp) */
+.vprog { gap: 14px; }
+.vpSteps { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; text-align: left; min-width: 300px; }
+.vpSteps li { display: flex; align-items: center; gap: 10px; color: var(--on-surface-dim, #4B5260); font-size: 14px; }
+.vpSteps li.on { color: var(--on-surface, #111318); font-weight: 600; }
+.vpSteps li.done { color: var(--on-surface-muted, #3D434E); }
+.vpDot { width: 22px; height: 22px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600; border: 1px solid #D7DBE1; background: #fff; flex: none; }
+.vpSteps li.on .vpDot { background: #82C8E5; border-color: #82C8E5; color: #0B2230; }
+.vpSteps li.done .vpDot { background: #188049; border-color: #188049; color: #fff; }
+.vpCount { margin-left: 4px; font-weight: 500; color: #17607F; font-size: 12.5px; }
+.vpMeta { color: var(--on-surface-muted, #3D434E); }
+.vpStrip { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; max-width: 640px; }
+.vpTile { width: 72px; height: 128px; border-radius: 10px; border: 1px solid #E7E9ED; background: #ECEEF2 center / cover no-repeat; overflow: hidden; animation: vpIn .25s ease; }
+.vpTile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+@keyframes vpIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* Clyp 2026-11-09: a library pick on its way: spinner + clock in the moment's row (library-panel.js libWaitTile) */
+.libWaitT{cursor:default;border-color:#82C8E5;box-shadow:0 0 0 3px rgba(130,200,229,.28)}
+.libWaitT .libWaitBox{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;aspect-ratio:9/16;background:linear-gradient(160deg,#f3fafd,#e3f3fa);color:#1f6f92;text-align:center;padding:10px}
+.libWaitT .libWaitBox.wide{aspect-ratio:16/9}
+.libWaitT .libSpin{width:38px;height:38px;border-radius:50%;border:4px solid rgba(130,200,229,.35);border-top-color:#1f6f92;animation:libSpin .9s linear infinite}
+.libWaitT .libClock{font-size:22px;font-variant-numeric:tabular-nums;color:#0e2a38}
+.libWaitT .libWaitNote{font-size:11px;line-height:1.3;color:#1f6f92;max-width:90%}
+.libWaitT .pick{background:#82C8E5;color:#0e2a38}
+@keyframes libSpin{to{transform:rotate(360deg)}}
+
+/* Clyp 2026-11-09: the preview build's progress (studio.js buildProgressBox) */
+
+/* Preview build progress (the owner 2026-11-09: simple, the percent big) */
+.bprog{gap:0;text-align:center}
+.bprog .bpTitle{font-size:15px;font-weight:600;color:#3D434E}
+.bprog .bpNum{font-size:64px;line-height:1.05;font-weight:700;color:#1f6f92;font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin:10px 0 12px;transition:color .3s}
+.bprog .bpBar{width:min(420px,90%);height:12px;border-radius:7px;background:#e3f3fa;overflow:hidden;margin:0 auto}
+.bprog .bpBar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#82C8E5,#1f6f92);border-radius:7px;transition:width .8s ease;position:relative;overflow:hidden}
+.bprog .bpBar i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:bpShine 1.6s linear infinite}
+@keyframes bpShine{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.bprog .bpStep{margin-top:16px;font-size:15px;font-weight:600;color:#111318}
+.bprog .bpLeft{margin-top:4px;font-size:14px;color:#4B5260}
+.bprog .bpLeft.warn{color:#8a5a00}
+.bprog .bpStrip{display:flex;gap:8px;justify-content:center;margin-top:22px}
+.bprog .bpTile{width:54px;height:96px;border-radius:8px;overflow:hidden;background:#ECEEF2;border:1px solid #E7E9ED}
+.bprog .bpTile img{width:100%;height:100%;object-fit:cover;display:block}
+.pill .bpEta{margin-left:6px;font-weight:600;color:#1f6f92;white-space:nowrap}
+.pill .bpEta.warn{color:#8a5a00}
+
+/* ---- Rough cut: the side panel, tidied (the owner 2026-11-10: "make this more neat and clean, simple") ---- */
+.txHead.tidy{display:flex;flex-direction:column;align-items:stretch;gap:12px;padding:14px 16px 14px}
+.txHead.tidy .thTop{display:flex;align-items:center;gap:8px;min-height:28px}
+.txHead.tidy .thLab{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.01em}
+.txHead.tidy .speedHint{display:none}
+.txHead.tidy .seg{display:flex;width:100%;gap:0;padding:3px!important;background:var(--raised)!important;border:1px solid var(--line)!important;border-radius:10px}
+.txHead.tidy .seg button{flex:1;height:30px;padding:0 8px;border:0!important;border-radius:7px;background:transparent;box-shadow:none!important;font:500 13px/1 inherit;color:var(--muted)}
+.txHead.tidy .seg button:hover{color:var(--text)}
+.txHead.tidy .seg button.on{background:var(--panel);color:var(--selInk);font-weight:600;box-shadow:0 1px 2px rgba(16,24,40,.08),0 0 0 1px var(--line)!important}
+.txHead.tidy .switch{gap:9px;font-weight:500;font-size:13.5px;color:var(--text)}
+.txHead.tidy .switch i{width:34px;height:20px}
+.txHead.tidy .switch i::after{top:3px;left:3px;width:14px;height:14px}
+.txHead.tidy .switch input:checked+i{background:#82C8E5}
+.txHead.tidy .switch input:checked+i::after{left:17px;background:#fff}
+.txHead.tidy .undoRow{gap:2px}
+.txHead.tidy .ib{width:28px;height:28px;display:inline-grid;place-items:center;border:0;border-radius:7px;background:transparent;color:var(--muted);cursor:pointer;padding:0}
+.txHead.tidy .ib:hover:not(:disabled){background:var(--raised);color:var(--text)}
+.txHead.tidy .ib:disabled{opacity:.35;cursor:default}
+.txHead.tidy .undoRow .btn.quiet{height:28px;padding:0 8px;margin-left:4px;font-size:12.5px;font-weight:500;color:var(--muted);border:0;background:transparent;box-shadow:none}
+.txHead.tidy .undoRow .btn.quiet:hover{color:var(--text);background:var(--raised)}
+.txPanel .legend{gap:14px;font-size:11.5px;padding:9px 16px;color:var(--muted)}
+.txPanel .legend i{width:7px;height:7px;border-radius:50%}
+.txPanel .legend span.dim{display:none}
+.txPanel .tx{font-size:15px;line-height:1.75;padding:12px 16px 40px;word-spacing:0}
+.txPanel .line{gap:14px}
+.txPanel .line .ts{width:36px;font-size:11px;padding-top:4px}
+
+/* ---- Rough cut: the fine cut timeline under the player (clips you drag in / out, like the Preview timeline) ---- */
+.fineHold{flex:none}
+.fine{--fcInk:#1f6f92;--fcDim:#b4bfc9;--fcClip:#e3f2f9;display:flex;flex-direction:column;gap:8px}
+.fine .fcBox{border:1px solid var(--line);border-radius:10px;background:var(--panel);overflow:hidden}
+.fine .fcCv{display:block;width:100%;height:124px;touch-action:none}
+.fine .fcBar{display:flex;align-items:center;gap:6px;min-height:30px;flex-wrap:wrap}
+.fine .fcTool{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border:1px solid var(--line2);border-radius:8px;background:var(--panel);color:var(--text);font:500 13px/1 inherit;cursor:pointer}
+.fine .fcTool:hover{background:var(--raised)}
+.fine .fcTool span{display:inline-grid;place-items:center;color:var(--muted)}
+.fine .fcTool.fcCut{background:#82C8E5;border-color:#82C8E5;color:#0f3a4d;font-weight:600}
+.fine .fcTool.fcCut:hover{background:#6fbcdc}
+.fine .fcPick{display:none;align-items:center;gap:6px;margin-left:6px}
+.fine.picked .fcPick{display:inline-flex}
+.fine .fcPick [hidden]{display:none!important}
+.fine .fcLen{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;margin-right:2px}
+.fine .fcZoom{display:inline-flex;align-items:center;gap:2px}
+.fine .fcIco{height:28px;min-width:28px;display:inline-grid;place-items:center;border:0;border-radius:7px;background:transparent;color:var(--muted);cursor:pointer;padding:0 6px;font:500 12.5px/1 inherit}
+.fine .fcIco:hover{background:var(--raised);color:var(--text)}
+.fine .fcZs{width:110px;accent-color:#1f6f92}
+/* a wide video: the picture takes whatever height is left after the controls and the fine cut, so the column never scrolls */
+@media (min-width:721px){.landscape .player{overflow:hidden} .landscape .player .cplayer{flex:1 1 0;min-height:0}
+.landscape .player .vbox{flex:1 1 0;min-height:120px;width:auto;max-width:100%;align-self:flex-start;aspect-ratio:var(--ar,16 / 9)}}
+/* words can be drag-selected (then Backspace cuts them, studio.js txKeys); double-click clears its own selection (the owner 2026-12-15:
+   "multi select still doesn't work") */
+.txPanel .w{user-select:text}
+.txPanel .w.restored{background:rgba(46,160,90,.13);color:var(--text)}
+.fine .fcUndo{display:inline-flex;gap:2px;margin-right:4px;padding-right:8px;border-right:1px solid var(--line)}
+.fine .fcIco:disabled{opacity:.35;cursor:default;background:transparent}
+
+/* the owner 2026-11-12 vein option 4, "Soft pulse": the pulse lifts each bar to near white and swells it, 2.7 s a lap, each bar
+   0.3 s after the one before. the owner 2026-12-04: "if its stop, it stop, if its progessing, show looping": it runs only on a row
+   marked .live (studio.js cardLive: the video's files are really moving), never just because a stage says "working".
+   --ph is the lap's phase from the clock, so a card redrawn mid-lap carries on where it was. */
+.dots.live i{animation:pulseG 2.7s linear infinite;animation-delay:var(--ph,0s)}
+.dots.live i.s-waiting{animation-name:pulseW} .dots.live i.s-ready{animation-name:pulseR} .dots.live i.s-working{animation-name:pulseB}
+.dots.live i:nth-child(2){animation-delay:calc(var(--ph,0s) + .3s)} .dots.live i:nth-child(3){animation-delay:calc(var(--ph,0s) + .6s)}
+.dots.live i:nth-child(4){animation-delay:calc(var(--ph,0s) + .9s)} .dots.live i:nth-child(5){animation-delay:calc(var(--ph,0s) + 1.2s)}
+.dots.live i:nth-child(6){animation-delay:calc(var(--ph,0s) + 1.5s)} .dots.live i:nth-child(7){animation-delay:calc(var(--ph,0s) + 1.8s)}
+.dots.live i:nth-child(8){animation-delay:calc(var(--ph,0s) + 2.1s)} .dots.live i:nth-child(9){animation-delay:calc(var(--ph,0s) + 2.4s)}
+@keyframes pulseG{0%,4%,26%,100%{background-color:var(--green);transform:none}15%{background-color:color-mix(in srgb,var(--green) 25%,#fff);transform:scaleY(1.45)}}
+@keyframes pulseR{0%,4%,26%,100%{background-color:var(--todo);transform:none}15%{background-color:color-mix(in srgb,var(--todo) 25%,#fff);transform:scaleY(1.45)}}
+@keyframes pulseB{0%,4%,26%,100%{background-color:var(--blue);transform:none}15%{background-color:color-mix(in srgb,var(--blue) 25%,#fff);transform:scaleY(1.6)}}
+@keyframes pulseW{0%,4%,26%,100%{background-color:var(--line2,#d7dbe1);transform:none}15%{background-color:color-mix(in srgb,var(--blue) 45%,#fff);transform:scaleY(1.3)}}
+@media (prefers-reduced-motion:reduce){.dots i{animation:none!important}}

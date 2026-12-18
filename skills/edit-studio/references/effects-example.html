@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Clyp effects test (captions, signature echo, zooms)</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      /* The creator's brand, never a fixed look. Set --accent to "accent" in ~/.claude/creator-profile/profile.json, and point the
+         two fonts at the creator's main bold and emphasis fonts (or paste the style skill's own @font-face rules: setup filled them).
+         The values below are only stand-ins: a loud magenta that no brand uses, so a copy that missed this shows at once, Inter
+         Bold and the pack's open-licence Playfair Display Italic. REPLACE all three in any real build. */
+      :root { --accent: #FF00FF; /* STAND-IN: replace with profile.json "accent" */ }
+      @font-face { font-family: "Brand Main"; src: local("Inter Bold"), local("Inter-Bold"), url("assets/fonts/Inter-Bold.ttf"); font-weight: 700; }
+      @font-face { font-family: "Brand Accent"; src: url("assets/fonts/PlayfairDisplay-Italic.ttf"); font-style: italic; }
+      body { margin: 0; background: #050505; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #050505; }
+      /* the camera wrapper zooms for the intro (never below scale 1); the camera alone drifts */
+      #frame { position: absolute; inset: 0; transform-origin: 50% 38%; }   /* the eyes: set from the face track in a real build */
+      #cam { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+      #cam { z-index: 1; transform-origin: 50% 40%; }
+      .cap { position: absolute; left: 0; width: 1080px; text-align: center; z-index: 10; color: #fff; font-family: "Brand Main", "Helvetica Neue", Arial, sans-serif; font-weight: 700; text-shadow: 0 4px 22px rgba(0,0,0,.7); opacity: 0; }
+      .cap .w { display: inline-block; opacity: 0; }
+      .em { color: var(--accent); font-family: "Brand Accent", Georgia, serif; font-style: italic; font-weight: 400; }
+      #sig { top: 960px; height: 400px; display: grid; place-items: center; }
+      #sig span { grid-area: 1/1; font-family: "Brand Accent", Georgia, serif; font-style: italic; font-size: 190px; line-height: .9; color: var(--accent); opacity: 0; text-shadow: 0 4px 22px rgba(0,0,0,.35); }
+      #sig .ghost { color: transparent; -webkit-text-stroke: 3px var(--accent); text-shadow: none; }
+      #words { top: 1060px; font-size: 64px; letter-spacing: -.04em; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-width="1080" data-height="1920" data-duration="6" data-fps="30">
+      <div id="frame">
+        <video id="cam" src="assets/cam_full.mp4" muted playsinline data-start="0" data-duration="6" data-media-start="2" data-track-index="0"></video>
+      </div>
+      <div id="sig" class="cap"><span class="ghost">attracting</span><span class="ghost">attracting</span><span>attracting</span></div>
+      <div id="words" class="cap"><span class="w">new</span> <span class="w">buyers</span> <span class="w em" id="emw">every</span> <span class="w">day</span></div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      // ZOOMS: intro (smooth zoom in 30 % around the eyes, never below scale 1, no blur) on the camera wrapper; slow drift (subtle 1.05 -> 1) on the camera after it
+      tl.fromTo("#frame", { scale: 1 }, { scale: 1.3, duration: 2, ease: "power2.inOut" }, 0);
+      tl.fromTo("#cam", { scale: 1.05 }, { scale: 1, duration: 4, ease: "sine.out" }, 2);
+      // SIGNATURE ECHO: the phrase three times, layered (ghosts above and below), fading up one after another
+      tl.set("#sig", { opacity: 1 }, 1.0);
+      const S = document.querySelectorAll("#sig span");
+      tl.fromTo(S[2], { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 1.0);         // the solid word first
+      tl.fromTo(S[0], { y: -60, opacity: 0 }, { y: -88, opacity: 0.55, duration: 0.45, ease: "power3.out" }, 1.24);   // then the ghost above
+      tl.fromTo(S[1], { y: 116, opacity: 0 }, { y: 88, opacity: 0.55, duration: 0.45, ease: "power3.out" }, 1.5);     // then the ghost below
+      tl.to("#sig", { opacity: 0, duration: 0.2 }, 2.4);
+      // CAPTIONS word by word (each word fades in on its own time) + the stressed word FLICKERS in
+      tl.set("#words", { opacity: 1 }, 2.6);
+      const W = document.querySelectorAll("#words .w");
+      [2.6, 2.8, 3.0, 3.25].forEach((t, i) => { if (W[i].id !== "emw") tl.fromTo(W[i], { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, t); });
+      [0, 0.06, 0.12, 0.18, 0.24].forEach((d, k) => tl.set("#emw", { opacity: k % 2 ? 0 : 1 }, 3.0 + d));      // on-off-on-off-on: ends visible
+      tl.to("#words", { opacity: 0, duration: 0.15 }, 3.7);
+      window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

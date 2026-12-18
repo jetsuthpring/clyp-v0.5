@@ -1,0 +1,2021 @@
+{
+ "business-short-form-reels": {
+  "name": "UI Talking Head",
+  "kind": "reel",
+  "allowed": [
+   "graphic",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": true,
+  "layouts": [
+   "full",
+   "split",
+   "anim"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "graphics",
+   "hook",
+   "layout",
+   "sound"
+  ]
+ },
+ "personal-short-form-reels": {
+  "name": "Quick-Cut",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full",
+   "split"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "broll",
+   "captions",
+   "graphics",
+   "sound"
+  ]
+ },
+ "explainer-panel-reel": {
+  "name": "Panel Talk",
+  "kind": "reel",
+  "allowed": [
+   "graphic",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full",
+   "split"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "captions",
+   "graphics",
+   "layout"
+  ]
+ },
+ "glass-explainer-reel": {
+  "name": "Glass Effect",
+  "kind": "reel",
+  "allowed": [
+   "graphic",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full",
+   "split"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "graphics",
+   "layout"
+  ]
+ },
+ "broll-stacked-text-edit": {
+  "name": "Text Stack + B-roll Style",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "broll",
+   "captions"
+  ]
+ },
+ "fitted-stacked-captions": {
+  "name": "Fit-to-Frame Captions",
+  "kind": "caption",
+  "allowed": [],
+  "blocked": {
+   "broll": "caption template: captions only, the footage is untouched",
+   "image": "caption template: captions only, the footage is untouched",
+   "graphic": "caption template: captions only, the footage is untouched",
+   "layout": "caption template: captions only, the footage is untouched",
+   "motion": "caption template: captions only, the footage is untouched",
+   "text": "caption template: captions only, the footage is untouched"
+  },
+  "no_slots": true,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "never",
+  "sfx_default": "never",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [
+   "caption-lines"
+  ],
+  "lends": [
+   "captions"
+  ]
+ },
+ "ear-to-ear-captions": {
+  "name": "Wide-Line Captions",
+  "kind": "caption",
+  "allowed": [],
+  "blocked": {
+   "broll": "caption template: captions only, the footage is untouched",
+   "image": "caption template: captions only, the footage is untouched",
+   "graphic": "caption template: captions only, the footage is untouched",
+   "layout": "caption template: captions only, the footage is untouched",
+   "motion": "caption template: captions only, the footage is untouched",
+   "text": "caption template: captions only, the footage is untouched"
+  },
+  "no_slots": true,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "16:9",
+  "music_default": "never",
+  "sfx_default": "never",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [
+   "caption-lines"
+  ],
+  "lends": [
+   "captions"
+  ]
+ },
+ "image-cluster-reel": {
+  "name": "Image Cluster",
+  "kind": "reel",
+  "allowed": [
+   "image"
+  ],
+  "blocked": {
+   "broll": "this style shows still pictures only",
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": true,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": 0.448,
+  "cant_edit": [],
+  "lends": [
+   "captions",
+   "graphics"
+  ]
+ },
+ "cutout-backdrop-reel": {
+  "name": "Cutout Scene",
+  "kind": "reel",
+  "allowed": [
+   "image"
+  ],
+  "blocked": {
+   "broll": "this style shows still pictures only",
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": true,
+  "no_media": false,
+  "matte": true,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "backgrounds"
+  ]
+ },
+ "cutout-grid-reel": {
+  "name": "Four-Square Green Screen",
+  "kind": "reel",
+  "allowed": [
+   "image"
+  ],
+  "blocked": {
+   "broll": "this style shows still pictures only",
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": true,
+  "no_media": false,
+  "matte": true,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": null,
+  "cant_edit": [
+   "remove-image",
+   "slot-remove"
+  ],
+  "lends": [
+   "backgrounds"
+  ]
+ },
+ "cutout-mix-reel": {
+  "name": "Shuffle Green Screen",
+  "kind": "reel",
+  "allowed": [
+   "image"
+  ],
+  "blocked": {
+   "broll": "this style shows still pictures only",
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": true,
+  "no_media": false,
+  "matte": true,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "backgrounds"
+  ]
+ },
+ "depth-ui-reel": {
+  "name": "UI Screens",
+  "kind": "reel",
+  "allowed": [
+   "graphic",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": true,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "captions",
+   "graphics",
+   "layout"
+  ]
+ },
+ "ranking-format": {
+  "name": "Ranking / Tier List",
+  "kind": "reel",
+  "allowed": [],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)",
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "graphics"
+  ]
+ },
+ "top-five-ranking": {
+  "name": "Ranking Style",
+  "kind": "reel",
+  "allowed": [],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)",
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "graphics"
+  ]
+ },
+ "if-then-grid-reel": {
+  "name": "Choice Style",
+  "kind": "reel",
+  "allowed": [],
+  "blocked": {
+   "broll": "no pictures or clips to swap in this style",
+   "image": "no pictures or clips to swap in this style",
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": true,
+  "matte": false,
+  "layouts": [
+   "split",
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": false,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "graphics"
+  ]
+ },
+ "this-versus-that-format": {
+  "name": "Comparison",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "image"
+  ],
+  "blocked": {
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": 0.396,
+  "cant_edit": [],
+  "lends": [
+   "graphics"
+  ]
+ },
+ "rapid-list": {
+  "name": "Quick-Fire List",
+  "kind": "reel",
+  "allowed": [],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)",
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": false,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "graphics"
+  ]
+ },
+ "natural-story-reel": {
+  "name": "Easy Storyteller",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": true,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": 0.406,
+  "cant_edit": [],
+  "lends": [
+   "graphics"
+  ]
+ },
+ "origin-story-reel": {
+  "name": "How It Started",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "image"
+  ],
+  "blocked": {
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": []
+ },
+ "vlog-editor": {
+  "name": "Day Diary",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "image"
+  ],
+  "blocked": {
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "music": true,
+   "sfx": "off"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [
+   "caption-emphasis",
+   "mix-duck"
+  ],
+  "lends": []
+ },
+ "tiktok-style-edit": {
+  "name": "Feed Native",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "image"
+  ],
+  "blocked": {
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "music": true,
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "captions",
+   "graphics",
+   "hook"
+  ]
+ },
+ "yap-and-show": {
+  "name": "Talk & Point",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "off",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "music": false,
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": 0.307,
+  "cant_edit": [
+   "slot-remove"
+  ],
+  "lends": [
+   "graphics",
+   "hook"
+  ]
+ },
+ "overhead-explainer": {
+  "name": "Above-Head Board",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "image"
+  ],
+  "blocked": {
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": 0.255,
+  "cant_edit": [],
+  "lends": [
+   "captions",
+   "graphics"
+  ]
+ },
+ "below-head-explainer": {
+  "name": "Under-Chin Board",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "image"
+  ],
+  "blocked": {
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "captions",
+   "graphics"
+  ]
+ },
+ "pop-out-stack": {
+  "name": "Pop Cards",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": true,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {
+   "sfx": "key"
+  },
+  "own_music_step": false,
+  "headroom": 0.2,
+  "cant_edit": [],
+  "lends": [
+   "captions",
+   "graphics",
+   "layout"
+  ]
+ },
+ "monoline": {
+  "name": "One-Line Draw",
+  "kind": "reel",
+  "allowed": [
+   "graphic",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "captions",
+   "graphics"
+  ]
+ },
+ "explainer-studio": {
+  "name": "Explainer Studio",
+  "kind": "reel",
+  "allowed": [
+   "graphic",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "anim"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "all",
+  "sound_defaults": {
+   "music": true,
+   "sfx": "all"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [
+   "caption-emphasis",
+   "layout"
+  ],
+  "lends": [
+   "camera",
+   "captions",
+   "graphics",
+   "sound"
+  ]
+ },
+ "big-type-stack": {
+  "name": "Stack Words",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": true,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": 0.135,
+  "cant_edit": [],
+  "lends": [
+   "captions",
+   "graphics",
+   "hook",
+   "layout"
+  ]
+ },
+ "voice-note-reaction": {
+  "name": "Audio Note",
+  "kind": "reel",
+  "allowed": [],
+  "blocked": {
+   "broll": "The only thing on this template is the voice-note bubble, so there is no picture to swap.",
+   "image": "The only thing on this template is the voice-note bubble, so there is no picture to swap.",
+   "graphic": "The only thing on this template is the voice-note bubble, so there is no picture to swap.",
+   "layout": "The only thing on this template is the voice-note bubble, so there is no picture to swap.",
+   "motion": "The only thing on this template is the voice-note bubble, so there is no picture to swap.",
+   "text": "The only thing on this template is the voice-note bubble, so there is no picture to swap."
+  },
+  "no_slots": true,
+  "stills_only": false,
+  "no_media": true,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "music": true,
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": 0.208,
+  "cant_edit": [
+   "caption-emphasis",
+   "slot-media"
+  ],
+  "lends": [
+   "captions",
+   "graphics"
+  ]
+ },
+ "word-morph-reel": {
+  "name": "Word to Object",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": true,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [
+   "caption-lines"
+  ],
+  "lends": [
+   "captions",
+   "graphics",
+   "layout"
+  ]
+ },
+ "word-swap": {
+  "name": "Swapping",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "captions",
+   "graphics"
+  ]
+ },
+ "line-by-line": {
+  "name": "Line Switch",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [
+   "caption-lines"
+  ],
+  "lends": [
+   "captions",
+   "graphics",
+   "layout"
+  ]
+ },
+ "seven-phase-reel": {
+  "name": "Seven Steps",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [
+   "caption-lines"
+  ],
+  "lends": [
+   "captions",
+   "graphics",
+   "hook"
+  ]
+ },
+ "flip-cards": {
+  "name": "Colour Flip",
+  "kind": "reel",
+  "allowed": [],
+  "blocked": {
+   "broll": "This template's graphics are your own words, so there's no picture or clip to swap.",
+   "image": "This template's graphics are your own words, so there's no picture or clip to swap.",
+   "graphic": "This template's graphics are your own words, so there's no picture or clip to swap.",
+   "layout": "This template's graphics are your own words, so there's no picture or clip to swap.",
+   "motion": "This template's graphics are your own words, so there's no picture or clip to swap.",
+   "text": "This template's graphics are your own words, so there's no picture or clip to swap."
+  },
+  "no_slots": true,
+  "stills_only": false,
+  "no_media": true,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [
+   "caption-lines",
+   "slot-media"
+  ],
+  "lends": [
+   "captions",
+   "graphics"
+  ]
+ },
+ "glow-stack": {
+  "name": "Neon Glow",
+  "kind": "reel",
+  "allowed": [],
+  "blocked": {
+   "broll": "This template's graphics are your own words, so there's no picture or clip to swap.",
+   "image": "This template's graphics are your own words, so there's no picture or clip to swap.",
+   "graphic": "This template's graphics are your own words, so there's no picture or clip to swap.",
+   "layout": "This template's graphics are your own words, so there's no picture or clip to swap.",
+   "motion": "This template's graphics are your own words, so there's no picture or clip to swap.",
+   "text": "This template's graphics are your own words, so there's no picture or clip to swap."
+  },
+  "no_slots": true,
+  "stills_only": false,
+  "no_media": true,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [
+   "slot-media"
+  ],
+  "lends": [
+   "captions",
+   "layout"
+  ]
+ },
+ "logo-spotlight": {
+  "name": "Spotlight Style",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [
+   "caption-lines"
+  ],
+  "lends": [
+   "captions",
+   "graphics"
+  ]
+ },
+ "split-reel": {
+  "name": "Split Reel",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "split",
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "layout"
+  ]
+ },
+ "educational-youtube-editor": {
+  "name": "Educational YouTube",
+  "kind": "long",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "16:9",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": []
+ },
+ "soft-teacher": {
+  "name": "Soft Teacher",
+  "kind": "long",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "16:9",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": []
+ },
+ "minimal-youtube-edit": {
+  "name": "Minimal YouTube Edit",
+  "kind": "long",
+  "allowed": [
+   "broll",
+   "image"
+  ],
+  "blocked": {
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "16:9",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": []
+ },
+ "tips-breakdown-youtube": {
+  "name": "Tips Breakdown",
+  "kind": "long",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "16:9",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "graphics"
+  ]
+ },
+ "lesson-steps": {
+  "name": "Lesson Steps",
+  "kind": "long",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "16:9",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "graphics",
+   "layout"
+  ]
+ },
+ "screen-camera-tutorial": {
+  "name": "Screen + Camera",
+  "kind": "long",
+  "allowed": [],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)",
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full",
+   "split"
+  ],
+  "aspect": "16:9",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [
+   "caption-emphasis"
+  ],
+  "lends": []
+ },
+ "split-screen-document-plus-animations": {
+  "name": "Document + Animations",
+  "kind": "long",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full",
+   "split"
+  ],
+  "aspect": "16:9",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": []
+ },
+ "coaching-call-clips": {
+  "name": "Clips from a Call",
+  "kind": "clips",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full",
+   "split"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": []
+ },
+ "youtube-clips": {
+  "name": "Clips from a YouTube Video",
+  "kind": "clips",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full",
+   "split"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": []
+ },
+ "clone-versus-reel": {
+  "name": "Clone",
+  "kind": "reel",
+  "allowed": [
+   "graphic",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "sfx": "off"
+  },
+  "own_music_step": false,
+  "headroom": null,
+  "cant_edit": [
+   "caption-emphasis"
+  ],
+  "lends": []
+ },
+ "dual-role-dialogue": {
+  "name": "Dialogue",
+  "kind": "reel",
+  "allowed": [],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)",
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "layout"
+  ]
+ },
+ "cinematic-type-reel": {
+  "name": "Cinematic Style",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": true,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "backgrounds",
+   "captions"
+  ]
+ },
+ "modern-classic-talking-head": {
+  "name": "Modern Classic",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "graphic",
+   "image",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {},
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full",
+   "anim"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {
+   "music": true,
+   "sfx": "key"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "broll",
+   "camera",
+   "captions",
+   "sound"
+  ]
+ },
+ "montage-talking-head": {
+  "name": "Montage x Talking Head",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "image"
+  ],
+  "blocked": {
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": true,
+  "layouts": [
+   "full",
+   "anim"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "music": true,
+   "sfx": "off"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "broll",
+   "camera",
+   "captions",
+   "sound"
+  ]
+ },
+ "minimal-cards": {
+  "name": "Minimal Cards",
+  "kind": "reel",
+  "allowed": [
+   "graphic",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full",
+   "anim"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {
+   "music": true,
+   "sfx": "key"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "camera",
+   "captions",
+   "graphics",
+   "sound",
+   "transitions"
+  ]
+ },
+ "premium-talking-head": {
+  "name": "Premium Talking Head",
+  "kind": "reel",
+  "allowed": [
+   "graphic",
+   "layout",
+   "motion",
+   "text"
+  ],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full",
+   "anim"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {
+   "music": true,
+   "sfx": "key"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "camera",
+   "captions",
+   "graphics",
+   "sound",
+   "transitions"
+  ]
+ },
+ "b-roll-voiceover": {
+  "name": "B-roll Voiceover",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "image"
+  ],
+  "blocked": {
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "anim"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "music": true,
+   "sfx": "off"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "broll",
+   "camera",
+   "captions",
+   "sound"
+  ]
+ },
+ "framed-keywords": {
+  "name": "Framed Keywords",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "image"
+  ],
+  "blocked": {
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full",
+   "anim"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "off",
+  "sound_defaults": {
+   "music": true,
+   "sfx": "off"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "broll",
+   "camera",
+   "captions",
+   "sound"
+  ]
+ },
+ "challenge-funnel": {
+  "name": "Challenge Funnel",
+  "kind": "reel",
+  "allowed": [],
+  "blocked": {
+   "broll": "this style has no B-roll or picture slots (catalog pace)",
+   "image": "this style has no B-roll or picture slots (catalog pace)",
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {
+   "music": true,
+   "sfx": "key"
+  },
+  "own_music_step": true,
+  "headroom": 0.427,
+  "cant_edit": [
+   "layout"
+  ],
+  "lends": [
+   "captions",
+   "graphics"
+  ]
+ },
+ "talking-head-philosophy": {
+  "name": "Talking Head x Philosophy",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "image"
+  ],
+  "blocked": {
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full",
+   "anim"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {
+   "music": true,
+   "sfx": "key"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [],
+  "lends": [
+   "broll",
+   "camera",
+   "captions",
+   "sound"
+  ]
+ },
+ "philosophy-clips": {
+  "name": "Philosophy Clips",
+  "kind": "reel",
+  "allowed": [
+   "broll",
+   "image"
+  ],
+  "blocked": {
+   "graphic": "this style has no graphic slots (catalog pace)",
+   "layout": "this style has no graphic slots (catalog pace)",
+   "motion": "this style has no graphic slots (catalog pace)",
+   "text": "this style has no graphic slots (catalog pace)"
+  },
+  "no_slots": false,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "anim"
+  ],
+  "aspect": "9:16",
+  "music_default": "on",
+  "sfx_default": "key",
+  "sound_defaults": {
+   "music": true,
+   "sfx": "key"
+  },
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [
+   "caption-emphasis",
+   "caption-lines"
+  ],
+  "lends": [
+   "broll",
+   "camera",
+   "captions",
+   "sound"
+  ]
+ },
+ "yellow-captions": {
+  "name": "Yellow Captions",
+  "kind": "caption",
+  "allowed": [],
+  "blocked": {
+   "broll": "caption template: captions only, the footage is untouched",
+   "image": "caption template: captions only, the footage is untouched",
+   "graphic": "caption template: captions only, the footage is untouched",
+   "layout": "caption template: captions only, the footage is untouched",
+   "motion": "caption template: captions only, the footage is untouched",
+   "text": "caption template: captions only, the footage is untouched"
+  },
+  "no_slots": true,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "never",
+  "sfx_default": "never",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [
+   "caption-emphasis",
+   "caption-lines"
+  ],
+  "lends": [
+   "captions"
+  ]
+ },
+ "philosophy-captions": {
+  "name": "Philosophy Captions",
+  "kind": "caption",
+  "allowed": [],
+  "blocked": {
+   "broll": "caption template: captions only, the footage is untouched",
+   "image": "caption template: captions only, the footage is untouched",
+   "graphic": "caption template: captions only, the footage is untouched",
+   "layout": "caption template: captions only, the footage is untouched",
+   "motion": "caption template: captions only, the footage is untouched",
+   "text": "caption template: captions only, the footage is untouched"
+  },
+  "no_slots": true,
+  "stills_only": false,
+  "no_media": false,
+  "matte": false,
+  "layouts": [
+   "full"
+  ],
+  "aspect": "9:16",
+  "music_default": "never",
+  "sfx_default": "never",
+  "sound_defaults": {},
+  "own_music_step": true,
+  "headroom": null,
+  "cant_edit": [
+   "caption-emphasis",
+   "caption-lines"
+  ],
+  "lends": [
+   "captions"
+  ]
+ }
+}

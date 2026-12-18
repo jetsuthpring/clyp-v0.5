@@ -1,0 +1,240 @@
+/* Clyp: the Montage template (clyp-montage.js). Built on Clyp's classes and the Keyframes page's kf* classes; this only adds
+   what those don't have. Undo: remove this line and clyp-montage.js from index.html. */
+.mtCard{cursor:pointer}
+.mtCard .art{background-color:#111;background-size:cover;background-position:center}
+.mtCard .mtBadge{background:var(--accent,#82c8e5);color:var(--onAccent,#0b2230)}
+.mtWrap .sub{max-width:640px}
+.mtStep{margin:22px 0 0;padding:18px 18px 16px;border:1px solid var(--line,#e7e9ed);border-radius:14px;background:var(--bg,#fff);max-width:760px}
+.mtStep h3{display:flex;align-items:center;gap:10px;margin:0 0 6px;font-size:16px}
+.mtNum{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--accentBg,#eef7fb);color:var(--accent,#2a8fbf);font-size:13px;font-weight:700;flex:0 0 auto}
+.mtPaste{display:flex;gap:8px;margin:12px 0 4px}
+.mtPaste input{flex:1;min-width:0;box-sizing:border-box;border:1px solid var(--line,#e7e9ed);border-radius:10px;padding:11px 13px;font:inherit;font-size:15px;background:var(--bg,#fff);color:var(--text,#111318)}
+.mtPaste input:focus{outline:2px solid var(--accentLine,rgba(42,143,191,.35));outline-offset:1px;border-color:var(--accent,#2a8fbf)}
+.mtAlt{margin:8px 0 0}
+.mtAlt a{color:var(--muted,#6b7280)}
+.mtBad{margin:10px 0 0}
+.mtClips{display:flex;flex-direction:column;gap:8px;margin:12px 0}
+.mtClip{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line,#e7e9ed);border-radius:10px;cursor:pointer}
+.mtClip.off{opacity:.55;cursor:default}
+.mtClip input{width:18px;height:18px;accent-color:var(--accent,#2a8fbf);flex:0 0 auto}
+.mtClip span{display:flex;flex-direction:column;gap:1px}
+.mtClip em{font-style:normal;font-size:12.5px;color:var(--muted,#6b7280)}
+.mtTabs{margin:10px 0 12px}
+.mtVideo{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap}
+.mtPlayer{max-height:min(70vh,640px);max-width:100%;width:auto;height:min(70vh,640px);background:#000;border-radius:14px}
+.mtVideo .kfSide{flex:1;min-width:240px}
+.mtRow{display:flex;gap:8px;flex-wrap:wrap}
+.mtOk{display:flex;align-items:center;gap:8px;margin:0}
+.mtWarn{margin:0;color:var(--warn,#b45309)}
+.mtSheet{display:block;max-width:100%;padding:0 16px 16px;box-sizing:border-box}
+@media(max-width:600px){.mtPlayer{height:auto;width:100%}.mtStep{padding:14px}}
+/* the vibe, and shot by shot: suggestions per shot, approve, drag which part of a clip plays (2026-11-14) */
+.mtVibe{margin:12px 0;padding:12px 14px;border-radius:12px;background:var(--accentBg,#eef7fb)}
+.mtVibe b{display:block;font-size:15px;margin:2px 0 4px}
+.mtVibe p{margin:4px 0 0}
+.mtVibeK{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted,#6b7280)}
+.mtShots{max-width:none}
+.mtUpd{display:inline-flex;align-items:center;gap:6px;margin-left:auto;font-weight:400}
+.mtTimeline{overflow-x:auto;padding:4px 0 8px;margin:10px 0 4px}
+.mtLane{display:flex;gap:2px;min-width:max(100%,1100px);margin:0 0 3px}
+.mtBlock{position:relative;min-width:30px;height:58px;padding:0;border:2px solid transparent;border-radius:6px;overflow:hidden;background:#111;cursor:pointer}
+.mtLane.ref .mtBlock{height:36px;opacity:.85;cursor:default}
+.mtBlock.on{border-color:var(--accent,#2a8fbf)}
+.mtBlock.ok:not(.on){border-color:rgba(34,160,90,.65)}
+.mtBPic{display:block;width:100%;height:100%;object-fit:cover}
+.mtNoPic{display:block;background:#222}
+.mtBN{position:absolute;left:3px;bottom:3px;display:inline-flex;align-items:center;gap:2px;padding:1px 5px;border-radius:6px;background:rgba(0,0,0,.6);color:#fff;font-size:11px;font-weight:600;line-height:16px}
+.mtPanel{margin:10px 0 0;padding:14px;border:1px solid var(--line,#e7e9ed);border-radius:12px}
+.mtPHead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.mtPHead .grow{flex:1}
+.mtRole{padding:2px 8px;border-radius:999px;background:var(--accentBg,#eef7fb);font-size:12px}
+.btn.sm{padding:6px 11px;font-size:13px}
+.mtCompare{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.mtCompare figure{margin:0;flex:0 0 200px}
+.mtCompare figcaption{font-size:12px;color:var(--muted,#6b7280);margin-top:4px}
+.mtOpts{flex:1;min-width:260px;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.mtOpt{display:flex;flex-direction:column;gap:6px;padding:0;border:2px solid var(--line,#e7e9ed);border-radius:10px;overflow:hidden;background:var(--bg,#fff);text-align:left;cursor:pointer;font:inherit;color:inherit}
+.mtOpt:hover{border-color:var(--accent,#2a8fbf)}
+.mtOpt.now{border-color:var(--accent,#2a8fbf);cursor:default}
+.mtOPic{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#111;border-radius:8px 8px 0 0}
+.mtCompare figure .mtOPic{border-radius:8px}
+.mtOT{padding:0 9px 9px;font-size:12.5px;line-height:1.35;color:var(--muted,#6b7280)}
+.mtOT b{display:block;color:var(--text,#111318);font-size:13px}
+.mtTrimBody{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.mtTrimV{width:min(100%,360px);aspect-ratio:16/9;background:#000;border-radius:10px;object-fit:contain}
+.mtTrimSide{flex:1;min-width:260px}
+.mtTrack{position:relative;height:72px;border-radius:8px;background:#1b1d22 left center/100% 100% no-repeat;cursor:pointer;touch-action:none;user-select:none}
+.mtTrackWait{position:absolute;left:10px;top:26px}
+.mtWin{position:absolute;top:-3px;bottom:-3px;min-width:8px;border:3px solid var(--accent,#2a8fbf);border-radius:6px;box-shadow:0 0 0 9999px rgba(0,0,0,.45);cursor:grab}
+.mtTrack{overflow:hidden}
+.mtH{position:absolute;top:0;bottom:0;width:12px;cursor:ew-resize;background:var(--accent,#2a8fbf)}
+.mtH.l{left:0;border-radius:3px 0 0 3px}.mtH.r{right:0;border-radius:0 3px 3px 0}
+.mtTrimT{margin:8px 0}
+.mtMore{padding-top:8px}
+/* slide the footage on the timeline (slip): the picked block gets edges, drag it left or right */
+.mtLane:not(.ref) .mtBlock.on{cursor:ew-resize;touch-action:none}
+.mtEdge{position:absolute;top:0;bottom:0;width:5px;background:var(--accent,#2a8fbf);pointer-events:none}
+.mtEdge.l{left:0}.mtEdge.r{right:0}
+.mtBVid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.mtBlock.slipping .mtBPic{opacity:0}
+.mtTip{position:absolute;left:50%;top:3px;transform:translateX(-50%);z-index:2;padding:1px 6px;border-radius:6px;background:rgba(0,0,0,.75);color:#fff;font-size:11px;font-weight:600;white-space:nowrap;pointer-events:none}
+.mtBN{z-index:2}
+.mtBlock.slipping{overflow:visible;z-index:3}.mtBlock.slipping .mtTip{top:-20px}
+/* other ideas for the big moments only (the owner: "just give me some variation suggestion, important ones") */
+.mtHelp{color:var(--muted,#6b7280);margin:4px 0 0}
+.mtIdeas{margin:16px 0 0}
+.mtIdeas h4{margin:0 0 8px;font-size:14px}
+.mtIdea{padding:10px 0;border-top:1px solid var(--line,#e7e9ed)}
+.mtIHead{display:flex;align-items:baseline;gap:8px;margin:0 0 8px}
+.mtIHead .small{color:var(--muted,#6b7280)}
+.mtIRow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-items:start}
+.mtIRow figure{margin:0}
+.mtIRow figure .mtOPic{border-radius:8px}
+.mtIRow figure.now .mtOPic{outline:2px solid var(--accent,#2a8fbf);outline-offset:1px}
+.mtIRow figcaption{font-size:12px;color:var(--muted,#6b7280);margin-top:3px}
+.mtIOpt{padding:0;border:0;background:none;text-align:left;cursor:pointer;font:inherit;color:inherit}
+.mtIOpt .mtOPic{border-radius:8px;border:2px solid transparent;box-sizing:border-box}
+.mtIOpt:hover .mtOPic{border-color:var(--accent,#2a8fbf)}
+.mtIOpt span{display:block;font-size:12px;line-height:1.3;color:var(--muted,#6b7280);margin-top:3px;max-height:4em;overflow:hidden}
+@media(max-width:700px){.mtIRow{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* the six steps on the Montage page (2026-11-16): same order and names as every Clyp edit */
+.mtSix{list-style:none;margin:16px 0 4px;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;max-width:980px}
+.mtSix li{min-width:0}
+.mtSixIn{display:flex;gap:8px;align-items:flex-start;height:100%;padding:10px;border:1px solid var(--line,#e7e9ed);border-radius:12px;background:var(--bg,#fff);color:inherit;text-decoration:none;box-sizing:border-box}
+a.mtSixIn:hover{border-color:var(--accent,#2a8fbf)}
+.mtSixIn b{display:inline-grid;place-items:center;flex:0 0 22px;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--line,#e7e9ed);font-size:11px}
+.mtSixIn span{display:grid;gap:3px;font-size:12px;line-height:1.35;color:var(--muted,#5b6270)}
+.mtSixIn em{font-style:normal;font-weight:650;font-size:12.5px;color:var(--text,#111318)}
+.mtSix-done b{background:var(--accentBg,#eef7fb);border-color:transparent;color:var(--accent,#2a8fbf)}
+.mtSix-cur .mtSixIn{border-color:var(--accent,#2a8fbf)}
+.mtSix-cur b{background:var(--accent,#2a8fbf);border-color:var(--accent,#2a8fbf);color:#fff}
+@media(max-width:900px){.mtSix{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mtSpin summary{cursor:pointer;list-style:none}
+.mtSpin summary::-webkit-details-marker{display:none}
+.mtSpin p b{display:inline;font-size:inherit;margin:0}
+
+/* step by step (2026-11-21, the owner: "make it like step by step style like we are doing for other template"): one step on screen,
+   Back / Next at the top right, the Clips step built like Visuals (.opts/.opt tiles: the clip in use, then other versions) */
+.mtWrap{max-width:1180px}
+.mtHead{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.mtHead h1{margin:0;flex:1;min-width:240px}
+.mtNav{display:flex;gap:8px;flex-wrap:wrap}
+.mtNav .btn{text-decoration:none}
+.mtSub{margin:6px 0 0}
+.mtWrap .kfProg{margin:14px 0 0}
+.mtProgSm .kfNotes{display:none}
+.mtTwo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:1100px}
+.mtTwo .mtStep{max-width:none;margin-top:18px}
+.mtStep h3{font-size:15px}
+.mtEmpty{margin-top:18px;padding:16px}
+/* Plan & spin */
+.mtPlan{display:flex;gap:24px;align-items:flex-start;margin-top:16px}
+.mtCol{flex:1;min-width:0;max-width:820px}
+.mtPlan .mtVibe{margin-top:0}
+.mtVibe .small{margin-top:6px}
+.mtFacts{margin:8px 2px 12px}
+.mtSpinList ol{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.mtSpinList li{display:flex;gap:10px;align-items:flex-start;padding:9px 11px;border:1px solid var(--line,#e7e9ed);border-radius:10px}
+.mtSpinList li b{display:block;font-size:14px;margin-bottom:2px}
+.mtSpinList li .small{display:block;line-height:1.4}
+.mtAt{flex:0 0 auto;font-variant-numeric:tabular-nums;font-size:12px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--accentBg,#eef7fb);color:var(--accent,#2a8fbf)}
+.mtNote{margin:14px 0 0}
+.mtRefV{margin:0;flex:0 0 auto;width:min(340px,32%)}
+.mtRefV video{display:block;width:100%;max-height:min(62vh,560px);background:#000;border-radius:12px}
+.mtRefV figcaption{margin-top:6px}
+/* Clips */
+.mtStrip{display:flex;gap:8px;align-items:stretch;margin:14px 0 0}
+.mtLaneK{display:flex;flex-direction:column;justify-content:space-around;flex:0 0 auto;padding:4px 0 10px;font-size:11.5px}
+.mtStrip .mtTimeline{flex:1;min-width:0;margin:0}
+.mtLane{min-width:max(100%,1000px)}
+.mtLane .mtBlock{height:52px}
+.mtLane.ref .mtBlock{height:30px}
+.mtClipGrid{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:18px;align-items:start;margin-top:10px}
+.mtClipGrid.wide{grid-template-columns:minmax(0,1fr) 420px}
+.mtShot{padding:14px 16px;min-width:0}
+.mtShot .mtPHead{margin:0 0 6px}
+.mtArrow{min-width:30px;padding:4px 8px;font-size:16px;line-height:1}
+.mtWhy{margin:0 0 10px;line-height:1.4}
+.mtVers{display:flex;flex-wrap:nowrap;gap:10px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:thin}
+.mtVers .opt.mtT{width:124px}
+.mtVers .opt.mtT.wide{width:210px}
+.mtVers .opt .om{object-fit:cover}
+.mtVers .opt.wide .om{aspect-ratio:16/9}
+.mtVers .opt .ol{white-space:normal;display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3;padding:6px 8px 0;margin-bottom:7px;height:calc(3.9em + 6px);box-sizing:border-box}
+.mtVers .opt .pick{color:#fff}
+.mtVers .opt.on .pick{color:var(--onAccent,#fff)}
+.mtRefT{margin:0;cursor:default;opacity:.92;border-style:dashed}
+.mtRefT .pick{background:rgba(0,0,0,.55)}
+.mtRefT + .opt{margin-right:10px}
+.mtUsed{display:block;padding:0 8px 7px;color:var(--muted,#6b7280);font-size:11px}
+.mtWaitT .om{display:grid;place-items:center;background:var(--raised,#f2f3f5)}
+.mtNone{align-self:center;max-width:220px}
+.mtUse{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 0;padding:10px 12px;border-radius:10px;background:var(--accentBg,#eef7fb)}
+.mtUse .small{flex:1;min-width:200px;line-height:1.35}
+.mtHint{margin:8px 0 0}
+.mtShot .mtNote{margin:10px 0 0;max-width:none}
+.mtShot .mtNote textarea{min-height:0}
+.mtSide{position:sticky;top:8px}
+.mtSideK{display:flex;align-items:center;gap:6px;margin:0 0 6px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mtSideBox{position:relative;width:100%;max-height:min(64vh,560px);background:#000;border-radius:12px;overflow:hidden;margin:0 auto}
+.mtSideBox video,.mtSideBox img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mtSideBox .mtPlayer{object-fit:contain;height:100%;max-height:none}
+.mtTry{opacity:0;transition:opacity .2s}.mtTry.ready{opacity:1}
+.mtTrim{margin-top:4px}
+.mtTrimV{width:min(100%,300px)}
+/* Preview & export */
+.mtS-final .mtTabs{margin:14px 0 10px}
+.mtBig{height:min(62vh,600px)}
+.mtFinSide{display:flex;flex-direction:column;gap:10px;max-width:420px}
+.mtFinSide p{margin:0}
+.mtFinSide .btn{align-self:flex-start;text-decoration:none}
+@media(max-width:980px){.mtTwo,.mtSpinList ol{grid-template-columns:minmax(0,1fr)}.mtPlan{flex-direction:column}.mtRefV{width:100%;max-width:420px}
+  .mtClipGrid,.mtClipGrid.wide{grid-template-columns:minmax(0,1fr)}.mtSide{position:static;max-width:300px}}
+/* Clips, every shot down the page (2026-11-21, the owner: "just do it vertically, for each shot. i will approve or pick one that i
+   prefer and scroll down"): one card per shot like a Visuals moment, the player on the right stays put while you scroll */
+.mtCards{display:flex;flex-direction:column;gap:14px;min-width:0}
+.mtShotC{padding:14px 16px;min-width:0;scroll-margin-top:12px;transition:box-shadow .15s,border-color .15s}
+.mtShotC.cur{border-color:var(--accent,#2a8fbf);box-shadow:0 0 0 1px var(--accent,#2a8fbf)}
+.mtCHead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 6px}
+.mtCNum{font-size:15px}
+.mtCHead .grow{flex:1}
+.mtShotC.ok .mtCNum::after{content:" ✓";color:var(--ok,#1f9d55)}
+.mtRefT{cursor:pointer}
+.mtMoreT{border-style:dashed}
+.mtMoreT .mtPlus{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:var(--raised,#f2f3f5);color:var(--accent,#2a8fbf);aspect-ratio:9/16}
+.mtMoreT.wide .mtPlus{aspect-ratio:16/9}
+.mtMoreT .mtPlus b{font-size:28px;line-height:1}
+.mtMoreT .mtPlus span{font-size:13px;font-weight:700}
+.mtMoreT .pick{display:none}
+.mtFold{margin:10px 0 0}
+.mtFold summary{cursor:pointer;color:var(--muted,#6b7280);width:max-content;max-width:100%}
+.mtFold[open] summary{color:inherit}
+.mtFold .mtNote{margin:8px 0 0;max-width:none}
+.mtFold .mtNote textarea{min-height:0}
+.mtLane .mtBlock:not(.on) .mtEdge{display:none}
+.mtSideBox .mtSideMain{object-fit:contain;background:#000}
+.mtSideBox .mtSidePic,.mtSideBox .mtSideClip{display:none}
+.mtSideBox.clip .mtSideMain{display:none}
+.mtSideBox.clip .mtSidePic{display:block}
+.mtSideBox.clip .mtSideClip{display:block;opacity:0;transition:opacity .15s}
+.mtSideBox.clip .mtSideClip.ready{opacity:1}
+.mtTrack{margin-top:6px}
+/* More: the B-roll picker's look, with where each clip comes from */
+.mtMore .libHead h2{margin:0;font-size:20px}
+.mtMore .libThumb .brLen,.mtMore .libThumb .brDrive,.mtMore .libThumb .brTakesN{position:absolute;z-index:2;font-size:11px;font-weight:700;line-height:1;padding:4px 6px;border-radius:6px;background:rgba(0,0,0,.62);color:#fff}
+.mtMore .libThumb .brCrop{position:absolute;z-index:2;top:6px;left:6px;font-size:11px;font-weight:700;line-height:1;padding:4px 6px;border-radius:6px;background:rgba(0,0,0,.62);color:#fff}.mtMore .libThumb .brLen{bottom:6px;right:6px}.mtMore .libThumb .brDrive{bottom:6px;left:6px}.mtMore .libThumb .brTakesN{top:6px;right:6px}
+.mtMore .libThumb .libLive{opacity:0;transition:opacity .15s;object-fit:cover}.mtMore .libThumb .libLive.on{opacity:1}
+@media(max-width:980px){
+  .mtCHead .btn{padding:5px 9px}
+  .mtVers .opt.mtT{width:104px}.mtVers .opt.mtT.wide{width:168px}
+  /* the player stays on screen while you scroll: small, bottom right, like Visuals on a phone */
+  .mtS-clips .mtSide{position:fixed;top:auto;left:auto;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:40;width:min(34vw,150px);max-width:none;padding:6px;border-radius:12px;background:var(--panel,#fff);box-shadow:0 6px 24px rgba(0,0,0,.25)}
+  .mtS-clips .mtClipGrid.wide .mtSide{width:min(56vw,240px)}
+  .mtS-clips .mtSideK{font-size:11px;margin:0 0 4px}
+  .mtS-clips .mtCards{padding-bottom:40vh}
+}
+/* smaller tiles in the stacked cards, so a row shows four or five versions before it scrolls */
+.mtCards .mtVers .opt.mtT{width:112px}.mtCards .mtVers .opt.mtT.wide{width:164px}
+/* on a phone: above the bottom tab bar, on the left so the chat button stays clear */
+@media(max-width:760px){.mtS-clips .mtSide{bottom:calc(84px + env(safe-area-inset-bottom));right:auto;left:10px}}

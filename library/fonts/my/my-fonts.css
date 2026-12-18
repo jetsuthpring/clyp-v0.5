@@ -1,0 +1,358 @@
+/* library/fonts/my, written by .claude/skills/aura-library/scripts/my_fonts.py from AURAi's fonts.css (read only). */
+@font-face {
+  font-family: 'Noto Sans Myanmar';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3;
+}
+@font-face {
+  font-family: 'Noto Sans Myanmar';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Noto Sans Myanmar';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Noto Serif Myanmar';
+  font-style: normal;
+  font-weight: 100;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-100-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3, U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Noto Serif Myanmar';
+  font-style: normal;
+  font-weight: 200;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-200-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3, U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Noto Serif Myanmar';
+  font-style: normal;
+  font-weight: 300;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-300-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3, U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Noto Serif Myanmar';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-400-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3, U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Noto Serif Myanmar';
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-500-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3, U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Noto Serif Myanmar';
+  font-style: normal;
+  font-weight: 600;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-600-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3, U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Noto Serif Myanmar';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-700-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3, U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Noto Serif Myanmar';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-800-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3, U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Noto Serif Myanmar';
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3, U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Padauk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./padauk/padauk-400-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3;
+}
+@font-face {
+  font-family: 'Padauk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./padauk/padauk-400-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Padauk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./padauk/padauk-400-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Padauk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url('./padauk/padauk-700-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+200C-200D, U+25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+116D0-116E3;
+}
+@font-face {
+  font-family: 'Padauk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url('./padauk/padauk-700-normal-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Padauk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url('./padauk/padauk-700-normal-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Khyay';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./khyay/Khyay-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Tharlon';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./tharlon/Tharlon-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Waso';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-waso/MyanmarWaso.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Ponenyet';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-ponenyet/MyanmarPonenyet.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Kuttar';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-kuttar/MyanmarKuttar.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Nayone';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-nayone/MyanmarNayone.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Thuriya';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-thuriya/MyanmarThuriya.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Tagu';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-tagu/MyanmarTagu.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Phetsot';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-phetsot/MyanmarPhetsot.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Pauklay';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-pauklay/MyanmarPauklay.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Yinmar';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-yinmar/MyanmarYinmar.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Sabae';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-sabae/MyanmarSabae.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Pyidaungsu';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./pyidaungsu/Pyidaungsu-2.5.3_Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Pyidaungsu';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url('./pyidaungsu/Pyidaungsu-2.5.3_Bold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Phiksel';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-phiksel/MyanmarPhiksel.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Phiksel Smooth';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-phiksel-smooth/MyanmarPhikselSmooth.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Njaun';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-njaun/MyanmarNjaun.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Gantgaw';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-gantgaw/MyanmarGantgaw.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Chatu';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-chatu/MyanmarChatu.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Chatu Light';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-chatu-light/MyanmarChatuLight.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Square Light';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-square-light/MyanmarSquareLight.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Angoun';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-angoun/MyanmarAngoun.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Sagar';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-sagar/MyanmarSagar.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Sanpya';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-sanpya/MyanmarSanpya.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Sans Pro';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-sans-pro/MyanmarSansPro.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Black';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Masterpiece Uni Round';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Census';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-census/MyanmarCensus.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Square';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-square/MyanmarSquare.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Myanmar Head One';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-head-one/MyanmarHeadOne.ttf') format('truetype');
+}

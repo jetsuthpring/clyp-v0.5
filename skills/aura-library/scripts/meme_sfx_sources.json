@@ -1,0 +1,1703 @@
+{
+ "sounds": [
+  {
+   "name": "boom-drama",
+   "fs": "802074",
+   "title": "Drama Boom 02",
+   "user": "modusmogulus",
+   "tags": [
+    "boom",
+    "vine-boom",
+    "punch-card",
+    "reveal"
+   ],
+   "max": 2.2,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-reveal",
+   "mp3": "https://cdn.freesound.org/previews/802/802074_15956618-lq.mp3",
+   "desc": "Recorded this from hitting a drawer with a glove on a stick, sounds a bit like the vine boom in my opinion :P"
+  },
+  {
+   "name": "boom-sub",
+   "fs": "59540",
+   "title": "sub bass 4 seconds",
+   "user": "uzerx",
+   "tags": [
+    "boom",
+    "bass",
+    "punch-card"
+   ],
+   "max": 1.8,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-reveal",
+   "mp3": "https://cdn.freesound.org/previews/59/59540_704648-lq.mp3",
+   "desc": "4 second long sub bass bomb made in audacity"
+  },
+  {
+   "name": "boom-cinematic",
+   "fs": "671306",
+   "title": "Cinematic Hit Bass (title)",
+   "user": "xkeril",
+   "tags": [
+    "boom",
+    "impact",
+    "reveal",
+    "number-one"
+   ],
+   "max": 3.0,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-reveal",
+   "mp3": "https://cdn.freesound.org/previews/671/671306_13504080-lq.mp3",
+   "desc": "A deep hit with echo, perfect for trailer, drama or suspense. A classic. Commonnly used in blockbuster, made with vst."
+  },
+  {
+   "name": "record-scratch-short",
+   "fs": "71853",
+   "title": "record_scratch.wav",
+   "user": "ludvique",
+   "tags": [
+    "record-scratch",
+    "stop"
+   ],
+   "max": 0.6,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-stop",
+   "mp3": "https://cdn.freesound.org/previews/71/71853_1062668-lq.mp3",
+   "desc": "The sound of a cartridge that is scratched/pressed over the surface of a vinyl record"
+  },
+  {
+   "name": "airhorn",
+   "fs": "414208",
+   "title": "Airhorn",
+   "user": "jacksonacademyashmore",
+   "tags": [
+    "airhorn",
+    "hype",
+    "win"
+   ],
+   "max": 1.6,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-win",
+   "mp3": "https://cdn.freesound.org/previews/414/414208_6938106-lq.mp3",
+   "desc": "A airhorn sound effect. Made in audacity."
+  },
+  {
+   "name": "laugh-small-crowd",
+   "fs": "17121",
+   "title": "small audience laughter.wav",
+   "user": "cognito perceptu",
+   "tags": [
+    "laugh",
+    "crowd",
+    "roast"
+   ],
+   "max": 3.0,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-laugh",
+   "mp3": "https://cdn.freesound.org/previews/17/17121_57789-lq.mp3",
+   "desc": "Laughter from a small fellowship hall. Some people closer than others to the mics."
+  },
+  {
+   "name": "laugh-haha",
+   "fs": "165291",
+   "title": "Laughing(HAHAHA)",
+   "user": "monkeyby",
+   "tags": [
+    "laugh",
+    "voice",
+    "roast"
+   ],
+   "max": 2.5,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-laugh",
+   "mp3": "https://cdn.freesound.org/previews/165/165291_3004371-lq.mp3",
+   "desc": "Just laughing put it in sitcoms"
+  },
+  {
+   "name": "laugh-awkward",
+   "fs": "346682",
+   "title": "Crowd awkward laughter.wav",
+   "user": "deleted_user_2104797",
+   "tags": [
+    "laugh",
+    "awkward",
+    "crowd"
+   ],
+   "max": 3.0,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-laugh",
+   "mp3": "https://cdn.freesound.org/previews/346/346682_2104797-lq.mp3",
+   "desc": "A crowd laughing when they know they shouldn't."
+  },
+  {
+   "name": "sad-trombone",
+   "fs": "175409",
+   "title": "wah wah sad trombone.wav",
+   "user": "kirbydx",
+   "tags": [
+    "fail",
+    "sad-trombone",
+    "loser"
+   ],
+   "max": 3.5,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-fail",
+   "mp3": "https://cdn.freesound.org/previews/175/175409_1326576-lq.mp3",
+   "desc": "recording of myself playing a well known trombone tune. recording device: Zoom H2next"
+  },
+  {
+   "name": "horn-fail",
+   "fs": "362206",
+   "title": "horn_fail_wahwah_1.wav",
+   "user": "TaranP",
+   "tags": [
+    "fail",
+    "sad-trombone"
+   ],
+   "max": 3.0,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-fail",
+   "mp3": "https://cdn.freesound.org/previews/362/362206_6629901-lq.mp3",
+   "desc": "A \"wah wah\" sound produced using the right hand in the bell of a horn. Makes a great comedic effect for \"fail\" or \"you lose\" situations. Notes: E4, Eb4, D4. Recorded with a Zoom h4n placed about a met"
+  },
+  {
+   "name": "bonk",
+   "fs": "573047",
+   "title": "Bonk Sound effect",
+   "user": "thecoolcookie17",
+   "tags": [
+    "bonk",
+    "hit",
+    "dumb"
+   ],
+   "max": 1.2,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-hit",
+   "mp3": "https://cdn.freesound.org/previews/573/573047_12946586-lq.mp3",
+   "desc": "Sounds like something being hit with a baseball bat"
+  },
+  {
+   "name": "bonk-short",
+   "fs": "458572",
+   "title": "Bonk.wav",
+   "user": "facklere",
+   "tags": [
+    "bonk",
+    "hit"
+   ],
+   "max": 0.7,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-hit",
+   "mp3": "https://cdn.freesound.org/previews/458/458572_9571654-lq.mp3",
+   "desc": "A low-pitch \"bonk\" sound. Drum hit recorded on a Samson Meteor Mic and edited in Audacity."
+  },
+  {
+   "name": "dun-dun-dun",
+   "fs": "215558",
+   "title": "Dun Dun Duuun v.01",
+   "user": "divenorth",
+   "tags": [
+    "dun-dun-dun",
+    "drama",
+    "damage-sting"
+   ],
+   "max": 4.0,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-drama",
+   "mp3": "https://cdn.freesound.org/previews/215/215558_4031177-lq.mp3",
+   "desc": "Classic film sting."
+  },
+  {
+   "name": "cartoon-fall",
+   "fs": "395443",
+   "title": "Cartoon Fall",
+   "user": "plasterbrain",
+   "tags": [
+    "slide-whistle",
+    "fall",
+    "dipped"
+   ],
+   "max": 2.0,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-cartoon",
+   "mp3": "https://cdn.freesound.org/previews/395/395443_4284968-lq.mp3",
+   "desc": "Sounds like a slide whistle, tastes like it too! But it's a BREAKFAST CEREAL! You can use this sound for cartoon characters falling off the cliff, but this stock sound will always evoke Yume 2kki for "
+  },
+  {
+   "name": "slide-dizzy",
+   "fs": "403002",
+   "title": "classic dizzy take slide whistle",
+   "user": "martian",
+   "tags": [
+    "slide-whistle",
+    "confused"
+   ],
+   "max": 1.1,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-cartoon",
+   "mp3": "https://cdn.freesound.org/previews/403/403002_84709-lq.mp3",
+   "desc": "cartoon dizzy take slide whistle tweetie birds."
+  },
+  {
+   "name": "error-buzzer",
+   "fs": "493163",
+   "title": "Buzzer sounds (Wrong answer / Error)",
+   "user": "Breviceps",
+   "tags": [
+    "error",
+    "wrong",
+    "fail"
+   ],
+   "max": 1.4,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-fail",
+   "mp3": "https://cdn.freesound.org/previews/493/493163_9159316-lq.mp3",
+   "desc": "Several error/wrong answer buzzer sounds"
+  },
+  {
+   "name": "wrong-buzzer",
+   "fs": "331912",
+   "title": "Wrong Buzzer",
+   "user": "KevinVG207",
+   "tags": [
+    "error",
+    "wrong"
+   ],
+   "max": 0.5,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-fail",
+   "mp3": "https://cdn.freesound.org/previews/331/331912_3248244-lq.mp3",
+   "desc": "Quick Wrong sound I generated in Audacity after I couldn't find any on the internet.It's CC0, so use it without limits :)"
+  },
+  {
+   "name": "huh",
+   "fs": "150505",
+   "title": "Huh? - Vocal",
+   "user": "davdud101",
+   "tags": [
+    "huh",
+    "voice",
+    "confused"
+   ],
+   "max": 0.9,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-voice",
+   "mp3": "https://cdn.freesound.org/previews/150/150505_1883289-lq.mp3",
+   "desc": "Young male voice saying 'huh?"
+  },
+  {
+   "name": "gasp",
+   "fs": "341908",
+   "title": "Gasp.",
+   "user": "bacruz666",
+   "tags": [
+    "gasp",
+    "voice",
+    "shock"
+   ],
+   "max": 1.5,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-voice",
+   "mp3": "https://cdn.freesound.org/previews/341/341908_5395569-lq.mp3",
+   "desc": "Basically someone gasping..."
+  },
+  {
+   "name": "crowd-gasp",
+   "fs": "264376",
+   "title": "small crowd gasp shock surprise",
+   "user": "HowardV",
+   "tags": [
+    "gasp",
+    "crowd",
+    "shock"
+   ],
+   "max": 2.5,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-crowd",
+   "mp3": "https://cdn.freesound.org/previews/264/264376_1654262-lq.mp3",
+   "desc": "A crowd of about 20 people gasp - reacting in surprise or horror to the scene before them. Interior recording in small hall (Somerset, UK). Part of a series of recordings made for an amateur show feat"
+  },
+  {
+   "name": "ding-correct",
+   "fs": "335908",
+   "title": "Correct.mp3",
+   "user": "LittleRainySeasons",
+   "tags": [
+    "ding",
+    "correct",
+    "score"
+   ],
+   "max": 1.0,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-win",
+   "mp3": "https://cdn.freesound.org/previews/335/335908_5865517-lq.mp3",
+   "desc": "A correct sound I used in one of my animations. Feel free to use it. Created in 3ML Piano Editor."
+  },
+  {
+   "name": "crickets",
+   "fs": "129678",
+   "title": "crickets",
+   "user": "FreethinkerAnon",
+   "tags": [
+    "crickets",
+    "silence",
+    "awkward"
+   ],
+   "max": 3.0,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-awkward",
+   "mp3": "https://cdn.freesound.org/previews/129/129678_2362707-lq.mp3",
+   "desc": "Chirping crickets."
+  },
+  {
+   "name": "wow",
+   "fs": "323438",
+   "title": "wow/whoa",
+   "user": "Alivvie",
+   "tags": [
+    "wow",
+    "voice"
+   ],
+   "max": 1.0,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-voice",
+   "mp3": "https://cdn.freesound.org/previews/323/323438_4347097-lq.mp3",
+   "desc": "Surprised wow."
+  },
+  {
+   "name": "wow-male",
+   "fs": "398933",
+   "title": "WOW male voice",
+   "user": "ahab2000",
+   "tags": [
+    "wow",
+    "voice"
+   ],
+   "max": 1.5,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-voice",
+   "mp3": "https://cdn.freesound.org/previews/398/398933_909016-lq.mp3",
+   "desc": "Me Saying: \"Wow\""
+  },
+  {
+   "name": "punch",
+   "fs": "104183",
+   "title": "punch.wav",
+   "user": "Ekokubza123",
+   "tags": [
+    "punch",
+    "hit",
+    "damage-sting"
+   ],
+   "max": 1.0,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-hit",
+   "mp3": "https://cdn.freesound.org/previews/104/104183_1690027-lq.mp3",
+   "desc": "A sound of a punch."
+  },
+  {
+   "name": "oof",
+   "fs": "438912",
+   "title": "HomemadeOof.wav",
+   "user": "LucyTheDev",
+   "tags": [
+    "oof",
+    "voice",
+    "hurt"
+   ],
+   "max": 0.5,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-voice",
+   "mp3": "https://cdn.freesound.org/previews/438/438912_8988572-lq.mp3",
+   "desc": "An \"Oof\" sound effect made using my voice and edited via Audacity."
+  },
+  {
+   "name": "whoosh",
+   "fs": "60013",
+   "title": "Whoosh",
+   "user": "qubodup",
+   "tags": [
+    "whoosh",
+    "transition"
+   ],
+   "max": 0.5,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-cartoon",
+   "mp3": "https://cdn.freesound.org/previews/60/60013_71257-lq.mp3",
+   "desc": "I use a bamboo stick to generate some wind *swash* sounds. I used following bamboo stick: Find more similar sounds in the bamboo stick swosh, whoosh, whosh, swhoosh... sounds pack. This recording was "
+  },
+  {
+   "name": "boing",
+   "fs": "61847",
+   "title": "Boink_v3.wav",
+   "user": "simon.rue",
+   "tags": [
+    "boing",
+    "jump",
+    "cartoon"
+   ],
+   "max": 0.8,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-cartoon",
+   "mp3": "https://cdn.freesound.org/previews/61/61847_142047-lq.mp3",
+   "desc": "A Sound made for jump jumping in a flash game."
+  },
+  {
+   "name": "fart",
+   "fs": "811264",
+   "title": "Big and wet fart",
+   "user": "M0nsterHD",
+   "tags": [
+    "fart",
+    "scared",
+    "bathroom"
+   ],
+   "max": 2.0,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-gross",
+   "mp3": "https://cdn.freesound.org/previews/811/811264_17413817-lq.mp3",
+   "desc": "I ate taco bell but my stomach did not like it."
+  },
+  {
+   "name": "horror-realisation",
+   "fs": "218495",
+   "title": "the horror realisation.wav",
+   "user": "martian",
+   "tags": [
+    "horror-sting",
+    "realisation",
+    "drama"
+   ],
+   "max": 3.5,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-drama",
+   "mp3": "https://cdn.freesound.org/previews/218/218495_84709-lq.mp3",
+   "desc": "recorded on RC09 - hands on glass to create a squeak in a revbant room pitched down...."
+  },
+  {
+   "name": "bruh",
+   "fs": "506582",
+   "title": "bruh.m4a",
+   "user": "ivar.nohre",
+   "tags": [
+    "bruh",
+    "voice",
+    "disappointed"
+   ],
+   "max": 1.3,
+   "from": "Clip Finder SFX Library/meme (2026-11-27)",
+   "pool": "meme-voice",
+   "mp3": "https://cdn.freesound.org/previews/506/506582_11033252-lq.mp3",
+   "desc": "bruh"
+  },
+  {
+   "name": "boom-bass-reverb",
+   "fs": "268084",
+   "title": "Bass Boom",
+   "user": "LordHannes",
+   "tags": [
+    "boom",
+    "vine-boom",
+    "reveal",
+    "punchline"
+   ],
+   "max": 2.5,
+   "mp3": "https://cdn.freesound.org/previews/268/268084_3812550-lq.mp3",
+   "desc": "Epic Cinematic Bass Boom. Created from Logic Samples, finished with Echo and Reverb, Sub Bass and some EQ.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-reveal"
+  },
+  {
+   "name": "boom-explosion",
+   "fs": "189779",
+   "title": "Big Boom",
+   "user": "unfa",
+   "tags": [
+    "boom",
+    "explosion",
+    "nuke",
+    "chaos"
+   ],
+   "max": 3.0,
+   "mp3": "https://cdn.freesound.org/previews/189/189779_1038806-lq.mp3",
+   "desc": "This is a sound I created for a music track. EDIT: Now the track is out, so you can hear this sound in context:http://www.jamendo.com/en/track/1082692/ready-to-go Big boom with long reverbant decay. S",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-reveal"
+  },
+  {
+   "name": "tiny-violin",
+   "fs": "234311",
+   "title": "Hearts and Flowers.wav",
+   "user": "andyssoundbox",
+   "tags": [
+    "sad",
+    "sad-violin",
+    "tiny-violin",
+    "pity",
+    "sarcastic"
+   ],
+   "max": 6.0,
+   "mp3": "https://cdn.freesound.org/previews/234/234311_4232887-lq.mp3",
+   "desc": "The classic sad violin piece, performed by my girlfriend, on her Czech violin. \"Hearts and Flowers\" composed by Theodore Moses-Tobani and published in 1893. Recorded with AT2020 USB directly to Audaci",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-fail"
+  },
+  {
+   "name": "rimshot",
+   "fs": "132418",
+   "title": "Rimshot (sweet)",
+   "user": "Sajmund",
+   "tags": [
+    "rimshot",
+    "punchline",
+    "joke",
+    "ba-dum-tss"
+   ],
+   "max": 1.1,
+   "mp3": "https://cdn.freesound.org/previews/132/132418_2412414-lq.mp3",
+   "desc": "Rimshot played on 14\" wood snare with 7a stick. Recorded with recording device EastJutland, Holme, Århus, Denmark",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-punchline"
+  },
+  {
+   "name": "ba-dum-tss",
+   "fs": "713649",
+   "title": "Musical, Percussion, Drums, Ba-Dum-Tss",
+   "user": "Vein_Adams",
+   "tags": [
+    "rimshot",
+    "punchline",
+    "joke",
+    "ba-dum-tss"
+   ],
+   "max": 3.0,
+   "mp3": "https://cdn.freesound.org/previews/713/713649_14535773-lq.mp3",
+   "desc": "ba-dum-tss!",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-punchline"
+  },
+  {
+   "name": "slide-whistle-up",
+   "fs": "517633",
+   "title": "SLIDE WHISTLE - 1",
+   "user": "SamuelGremaud",
+   "tags": [
+    "slide-whistle",
+    "goofy",
+    "jump"
+   ],
+   "max": 2.5,
+   "mp3": "https://cdn.freesound.org/previews/517/517633_8031303-lq.mp3",
+   "desc": "Sound of slide whistle (up and down). Sound recorded with a ZOOM H4N Pro. Son d’une flûte à coulisse (montée et descente). Son enregistré avec un ZOOM H4N Pro. My sounds are licensed under the Creativ",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-cartoon"
+  },
+  {
+   "name": "falling-whistle",
+   "fs": "518104",
+   "title": "Cartoon Falling Whistle",
+   "user": "se2001",
+   "tags": [
+    "falling",
+    "bomb",
+    "incoming",
+    "about-to-fail"
+   ],
+   "max": 4.0,
+   "mp3": "https://cdn.freesound.org/previews/518/518104_8472935-lq.mp3",
+   "desc": "A cartoon-ish falling sound created by me in Chiptone.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-tension"
+  },
+  {
+   "name": "cartoon-run-slip",
+   "fs": "609936",
+   "title": "Funny Running Footsteps Slip into Glass Bottles and Crash.wav",
+   "user": "WannyManny",
+   "tags": [
+    "run",
+    "slip",
+    "fall",
+    "escape",
+    "goofy"
+   ],
+   "max": 4.8,
+   "mp3": "https://cdn.freesound.org/previews/609/609936_13497056-lq.mp3",
+   "desc": "This is a sound of running feet slipping on a banana and crashing into one of somebody’s glass bottles. Like the last sound, I was inspired by a Cartoon Trax Volume 1 sound effect. You can use this so",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-cartoon"
+  },
+  {
+   "name": "zip-quick",
+   "fs": "541507",
+   "title": "Cartoon Quick Zip 02",
+   "user": "se2001",
+   "tags": [
+    "zip",
+    "run-away",
+    "exit",
+    "fast"
+   ],
+   "max": 0.3,
+   "mp3": "https://cdn.freesound.org/previews/541/541507_8472935-lq.mp3",
+   "desc": "A quick cartoony zip sound, made with my mouth and sped-up in Audacity. Basically the first one but higher-pitched.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-cartoon"
+  },
+  {
+   "name": "glass-break",
+   "fs": "141563",
+   "title": "Glass Break",
+   "user": "avrahamy",
+   "tags": [
+    "glass",
+    "shatter",
+    "broken",
+    "heartbreak"
+   ],
+   "max": 1.9,
+   "mp3": "https://cdn.freesound.org/previews/141/141563_1422573-lq.mp3",
+   "desc": "Breaking a glass window.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-fail"
+  },
+  {
+   "name": "metal-pipe",
+   "fs": "244983",
+   "title": "ANI Big Pipe Hit",
+   "user": "ani_music",
+   "tags": [
+    "metal-pipe",
+    "clang",
+    "fall",
+    "random"
+   ],
+   "max": 1.5,
+   "mp3": "https://cdn.freesound.org/previews/244/244983_3008343-lq.mp3",
+   "desc": "A heavy slightly detuned metallic ringing thud.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-hit"
+  },
+  {
+   "name": "metal-pipe-drop",
+   "fs": "164572",
+   "title": "Metal pipe on concrete.wav",
+   "user": "deleted_user_2104797",
+   "tags": [
+    "metal-pipe",
+    "clang",
+    "drop"
+   ],
+   "max": 2.3,
+   "mp3": "https://cdn.freesound.org/previews/164/164572_2104797-lq.mp3",
+   "desc": "A metal pipe knocking on concrete",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-hit"
+  },
+  {
+   "name": "metal-hit-cartoon",
+   "fs": "209771",
+   "title": "Metal Hit Cartoon",
+   "user": "Johnnyfarmer",
+   "tags": [
+    "metal",
+    "clang",
+    "hit",
+    "bonk"
+   ],
+   "max": 1.4,
+   "mp3": "https://cdn.freesound.org/previews/209/209771_2012390-lq.mp3",
+   "desc": "Cartoon-like sound of an impact with a metal object.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-hit"
+  },
+  {
+   "name": "sparkle",
+   "fs": "639429",
+   "title": "Crystal Twinkle",
+   "user": "LaurenPonder",
+   "tags": [
+    "sparkle",
+    "shine",
+    "cute",
+    "flex",
+    "anime"
+   ],
+   "max": 2.5,
+   "mp3": "https://cdn.freesound.org/previews/639/639429_5685306-lq.mp3",
+   "desc": "Could be used for some sort of treasure, gemstone, stars, etc.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-cartoon"
+  },
+  {
+   "name": "clown-horn",
+   "fs": "251611",
+   "title": "Clown_Horn.mp3",
+   "user": "inplay",
+   "tags": [
+    "clown",
+    "honk",
+    "dumb",
+    "goofy"
+   ],
+   "max": 1.1,
+   "mp3": "https://cdn.freesound.org/previews/251/251611_2459595-lq.mp3",
+   "desc": "My first upload. It's a clown horn being used at an office. Great for all clown lovers and haters! Recorded with wireless Sennheiser Lav onto Canon C300. Mono mix 48k",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-cartoon"
+  },
+  {
+   "name": "squeak-toy",
+   "fs": "468443",
+   "title": "Squeaky Toy #1",
+   "user": "Breviceps",
+   "tags": [
+    "squeak",
+    "cute",
+    "goofy",
+    "small"
+   ],
+   "max": 0.5,
+   "mp3": "https://cdn.freesound.org/previews/468/468443_9159316-lq.mp3",
+   "desc": "A squeaky toy for dogs. Recorded with mobile phone.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-cartoon"
+  },
+  {
+   "name": "slap",
+   "fs": "460509",
+   "title": "Hitting in a Face",
+   "user": "florianreichelt",
+   "tags": [
+    "slap",
+    "hit",
+    "reality-check"
+   ],
+   "max": 1.2,
+   "mp3": "https://cdn.freesound.org/previews/460/460509_6253486-lq.mp3",
+   "desc": "Watch our beautiful travel video about Tokyo here: https://youtu.be/QcGmpWx4DXQ Leave a comment and tell me for which project you used it!! :) If you want to support me and my work or acknowledge that",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-hit"
+  },
+  {
+   "name": "whip-crack",
+   "fs": "529925",
+   "title": "Whip Crack.m4a",
+   "user": "SciFiSounds",
+   "tags": [
+    "whip",
+    "crack",
+    "fast",
+    "snap"
+   ],
+   "max": 0.6,
+   "mp3": "https://cdn.freesound.org/previews/529/529925_11751070-lq.mp3",
+   "desc": "Whip crack",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-hit"
+  },
+  {
+   "name": "boxing-bell",
+   "fs": "438626",
+   "title": "G39-09-Boxing Fight Bell.wav",
+   "user": "craigsmith",
+   "tags": [
+    "bell",
+    "fight",
+    "versus",
+    "round"
+   ],
+   "max": 2.5,
+   "mp3": "https://cdn.freesound.org/previews/438/438626_2524442-lq.mp3",
+   "desc": "Boxing fight bell. Single clang.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-win"
+  },
+  {
+   "name": "tada",
+   "fs": "397355",
+   "title": "Tada Fanfare A",
+   "user": "plasterbrain",
+   "tags": [
+    "tada",
+    "win",
+    "reveal-good",
+    "success"
+   ],
+   "max": 1.8,
+   "mp3": "https://cdn.freesound.org/previews/397/397355_4284968-lq.mp3",
+   "desc": "\"Tada!\" in A major. Made with Bravura Scoring Brass and Kontakt Factory Library, with BitterSweet 3 and Maximal 2 put on the mix.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-win"
+  },
+  {
+   "name": "fanfare-win",
+   "fs": "456966",
+   "title": "Success Fanfare Trumpets.mp3",
+   "user": "FunWithSound",
+   "tags": [
+    "fanfare",
+    "win",
+    "victory",
+    "success"
+   ],
+   "max": 4.5,
+   "mp3": "https://cdn.freesound.org/previews/456/456966_6456158-lq.mp3",
+   "desc": "A simple success/triumph/resolution fanfare made using the brass sound on Musescore. Enjoy!",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-win"
+  },
+  {
+   "name": "power-up",
+   "fs": "368651",
+   "title": "Game Powerup",
+   "user": "Jofae",
+   "tags": [
+    "power-up",
+    "game",
+    "level-up",
+    "glow-up"
+   ],
+   "max": 1.1,
+   "mp3": "https://cdn.freesound.org/previews/368/368651_6512973-lq.mp3",
+   "desc": "A game style sound effect for when a player receives a power up - or at least that's what it was intended for, but it could also be used for other things, too. Have fun using it! Thanks for listening!",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-win"
+  },
+  {
+   "name": "coin-8bit",
+   "fs": "647977",
+   "title": "8-Bit Coin Or Power Up FX For Retro Video Games",
+   "user": "Cloud-10",
+   "tags": [
+    "coin",
+    "8-bit",
+    "game",
+    "money",
+    "point"
+   ],
+   "max": 1.9,
+   "mp3": "https://cdn.freesound.org/previews/647/647977_10403690-lq.mp3",
+   "desc": "One of those coin or power up FX from games like Super Mario Bros. and such. 👾👾 WITH THIS SOUND, YOU CAN MAKE YOUR CHARACTERS INVINCIBLE!!!!!! Made with Harmor in FL Studio 20.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-win"
+  },
+  {
+   "name": "game-over-8bit",
+   "fs": "533034",
+   "title": "8-bit Game Over Sound/Tune",
+   "user": "EVRetro",
+   "tags": [
+    "game-over",
+    "8-bit",
+    "fail",
+    "died"
+   ],
+   "max": 4.8,
+   "mp3": "https://cdn.freesound.org/previews/533/533034_6299573-lq.mp3",
+   "desc": "This is a sound made in Famitracker that could be used to indicate a game over.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-fail"
+  },
+  {
+   "name": "error-8bit",
+   "fs": "450616",
+   "title": "8-Bit - Error",
+   "user": "Breviceps",
+   "tags": [
+    "error",
+    "8-bit",
+    "wrong",
+    "game"
+   ],
+   "max": 0.3,
+   "mp3": "https://cdn.freesound.org/previews/450/450616_9159316-lq.mp3",
+   "desc": "Error sound (Old School 8bit style)",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-fail"
+  },
+  {
+   "name": "jackpot",
+   "fs": "361346",
+   "title": "slot machine payout.wav",
+   "user": "jack126guy",
+   "tags": [
+    "jackpot",
+    "slot",
+    "money",
+    "win",
+    "lucky"
+   ],
+   "max": 3.8,
+   "mp3": "https://cdn.freesound.org/previews/361/361346_5506271-lq.mp3",
+   "desc": "Coins coming out of a slot machine, with casino ambience. Loopable! I isolated the coin-dropping parts from #320006 and sped them up.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-win"
+  },
+  {
+   "name": "alarm-nuclear",
+   "fs": "242856",
+   "title": "Nuclear Alarm",
+   "user": "plasterbrain",
+   "tags": [
+    "alarm",
+    "danger",
+    "warning",
+    "bad-idea"
+   ],
+   "max": 2.2,
+   "mp3": "https://cdn.freesound.org/previews/242/242856_4284968-lq.mp3",
+   "desc": "An alarm inspired by the Utsuho Reiuji one in Touhou 11/12.3! This might have been done with a VST called Ice Cream but that's only because I hear some suggestions of a tritone in there. (I made this ",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-tension"
+  },
+  {
+   "name": "siren-air-raid",
+   "fs": "412171",
+   "title": "Air Raid Siren Alarm",
+   "user": "Poligonstudio",
+   "tags": [
+    "siren",
+    "alarm",
+    "danger",
+    "incoming"
+   ],
+   "max": 4.0,
+   "mp3": "https://cdn.freesound.org/previews/412/412171_7383104-lq.mp3",
+   "desc": "High quality Air Raid Siren Sound FX. You can donate me here: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted;_button_id=JB6LP3EPGYWX4 Thanks :)",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-tension"
+  },
+  {
+   "name": "jumpscare",
+   "fs": "341670",
+   "title": "Jump scare sound 3",
+   "user": "dangthaiduy007",
+   "tags": [
+    "jumpscare",
+    "horror",
+    "scare",
+    "shock"
+   ],
+   "max": 1.7,
+   "mp3": "https://cdn.freesound.org/previews/341/341670_5612688-lq.mp3",
+   "desc": "Sound made for jumpscare scenes in games or movies. Made with Musescore",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-scare"
+  },
+  {
+   "name": "scream-horror",
+   "fs": "333832",
+   "title": "Demonic Woman Scream.wav",
+   "user": "nick121087",
+   "tags": [
+    "scream",
+    "horror",
+    "scare"
+   ],
+   "max": 3.0,
+   "mp3": "https://cdn.freesound.org/previews/333/333832_3840537-lq.mp3",
+   "desc": "Recorded my girlfriend doing her hawk screech added some processing to make it more demonic sounding",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-scare"
+  },
+  {
+   "name": "scream-male",
+   "fs": "556976",
+   "title": "Male Screams [1]",
+   "user": "marc3122",
+   "tags": [
+    "scream",
+    "panic",
+    "scare"
+   ],
+   "max": 2.5,
+   "mp3": "https://cdn.freesound.org/previews/556/556976_12497831-lq.mp3",
+   "desc": "A small compilation of myself screaming, and my first try at voice work! This audio has been uploaded under the CC0 license, so it may be used without credit (though if you would like to credit me, I ",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-scare"
+  },
+  {
+   "name": "shock-stab",
+   "fs": "578374",
+   "title": "Shock Stab 04",
+   "user": "nomiqbomi",
+   "tags": [
+    "stab",
+    "horror-sting",
+    "shock",
+    "realisation"
+   ],
+   "max": 3.0,
+   "mp3": "https://cdn.freesound.org/previews/578/578374_10522382-lq.mp3",
+   "desc": "A loud orchestral stab for a horror reveal. Credit is appreciated, but I understand that keeping track is kind of a pain. If you use it in your project, feel free to send me a link! I'd love to see it",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-drama"
+  },
+  {
+   "name": "heartbeat",
+   "fs": "21409",
+   "title": "heart beat.mp3",
+   "user": "greyseraphim",
+   "tags": [
+    "heartbeat",
+    "tension",
+    "suspense",
+    "nervous"
+   ],
+   "max": 4.0,
+   "mp3": "https://cdn.freesound.org/previews/21/21409_106798-lq.mp3",
+   "desc": "This was produced by tapping on a stethoscope which had an earbud pressed against a Shure SM57 mic. Low pass filter applied, as well as compression and a gate. Chorus added. Used a recording cassette ",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-tension"
+  },
+  {
+   "name": "angel-choir",
+   "fs": "392172",
+   "title": "AHHHH",
+   "user": "random_intruder",
+   "tags": [
+    "choir",
+    "angel",
+    "heavenly",
+    "glow-up",
+    "blessed"
+   ],
+   "max": 4.0,
+   "mp3": "https://cdn.freesound.org/previews/392/392172_7387785-lq.mp3",
+   "desc": "This is an heavenly choir singing. (Like you know when something good happens in a movie.) Sorry, this is weirdly named.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-win"
+  },
+  {
+   "name": "angel-reveal",
+   "fs": "608892",
+   "title": "Angel Reveal.wav",
+   "user": "MarknKris1996",
+   "tags": [
+    "choir",
+    "angel",
+    "heavenly",
+    "reveal-good"
+   ],
+   "max": 4.0,
+   "mp3": "https://cdn.freesound.org/previews/608/608892_3427082-lq.mp3",
+   "desc": "A short angelic sound for reveling text or images. Heavenly sound. Choir of Angels",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-win"
+  },
+  {
+   "name": "crowd-cheer",
+   "fs": "365132",
+   "title": "Crowd Cheering",
+   "user": "SoundsExciting",
+   "tags": [
+    "cheer",
+    "crowd",
+    "hype",
+    "win"
+   ],
+   "max": 4.0,
+   "mp3": "https://cdn.freesound.org/previews/365/365132_3279490-lq.mp3",
+   "desc": "An excited medium size crowd cheering, clapping and woo-ing",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-crowd"
+  },
+  {
+   "name": "crowd-roar",
+   "fs": "130568",
+   "title": "RoaringCrowd.wav",
+   "user": "benfree",
+   "tags": [
+    "cheer",
+    "crowd",
+    "roar",
+    "hype",
+    "goal"
+   ],
+   "max": 4.0,
+   "mp3": "https://cdn.freesound.org/previews/130/130568_2024417-lq.mp3",
+   "desc": "Rock concert roaring audience.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-crowd"
+  },
+  {
+   "name": "crowd-ooh",
+   "fs": "264499",
+   "title": "Crowd Ooohs and Ahhhs in Excitement",
+   "user": "noah0189",
+   "tags": [
+    "ooh",
+    "crowd",
+    "impressed",
+    "wow"
+   ],
+   "max": 3.0,
+   "mp3": "https://cdn.freesound.org/previews/264/264499_3890365-lq.mp3",
+   "desc": "Excited audience likes what they see. Perfect for a game show type of piece or for that retro infomercial feel. Four different oohs and ahhs.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-crowd"
+  },
+  {
+   "name": "crowd-aww",
+   "fs": "124996",
+   "title": "aww.wav",
+   "user": "phmiller42",
+   "tags": [
+    "aww",
+    "crowd",
+    "sympathy",
+    "cute"
+   ],
+   "max": 2.0,
+   "mp3": "https://cdn.freesound.org/previews/124/124996_687791-lq.mp3",
+   "desc": "small audience pity moan",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-crowd"
+  },
+  {
+   "name": "crowd-boo",
+   "fs": "353925",
+   "title": "boo.wav",
+   "user": "dr_skitz",
+   "tags": [
+    "boo",
+    "crowd",
+    "bad-take",
+    "hate"
+   ],
+   "max": 3.0,
+   "mp3": "https://cdn.freesound.org/previews/353/353925_4161250-lq.mp3",
+   "desc": "Small group booing \"boo\"",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-crowd"
+  },
+  {
+   "name": "kids-yay",
+   "fs": "563845",
+   "title": "yay.mp3",
+   "user": "Disarmenemyships",
+   "tags": [
+    "yay",
+    "kids",
+    "win",
+    "celebrate"
+   ],
+   "max": 2.4,
+   "mp3": "https://cdn.freesound.org/previews/563/563845_11121005-lq.mp3",
+   "desc": "yaaaaaaaay",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-voice"
+  },
+  {
+   "name": "kids-woah",
+   "fs": "397317",
+   "title": "kids_WOAH.wav",
+   "user": "DesignDean",
+   "tags": [
+    "woah",
+    "wow",
+    "kids",
+    "impressed"
+   ],
+   "max": 3.0,
+   "mp3": "https://cdn.freesound.org/previews/397/397317_3366726-lq.mp3",
+   "desc": "kids say \"woah\"",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-voice"
+  },
+  {
+   "name": "uh-oh",
+   "fs": "504654",
+   "title": "Uh Oh.mp3",
+   "user": "Ant103010",
+   "tags": [
+    "uh-oh",
+    "voice",
+    "trouble",
+    "mistake"
+   ],
+   "max": 2.0,
+   "mp3": "https://cdn.freesound.org/previews/504/504654_3923096-lq.mp3",
+   "desc": "Uh oh, stinky",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-voice"
+  },
+  {
+   "name": "nope",
+   "fs": "269542",
+   "title": "No.wav",
+   "user": "allietron",
+   "tags": [
+    "nope",
+    "no",
+    "voice",
+    "refuse"
+   ],
+   "max": 0.6,
+   "mp3": "https://cdn.freesound.org/previews/269/269542_3801101-lq.mp3",
+   "desc": "No need to credit me for this recording. Use it for whatever purpose.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-voice"
+  },
+  {
+   "name": "what",
+   "fs": "215381",
+   "title": "male what.wav",
+   "user": "Reitanna",
+   "tags": [
+    "what",
+    "voice",
+    "confused",
+    "wait-what"
+   ],
+   "max": 0.8,
+   "mp3": "https://cdn.freesound.org/previews/215/215381_950925-lq.mp3",
+   "desc": "my boyfriend saying \"WHAT?!?\"",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-voice"
+  },
+  {
+   "name": "toilet-flush",
+   "fs": "274448",
+   "title": "Toilet Flushing",
+   "user": "lorenzgillner",
+   "tags": [
+    "flush",
+    "down-the-drain",
+    "wasted",
+    "fail"
+   ],
+   "max": 3.5,
+   "mp3": "https://cdn.freesound.org/previews/274/274448_5169846-lq.mp3",
+   "desc": "Simple toilet sound.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-fail"
+  },
+  {
+   "name": "pop-cartoon",
+   "fs": "245646",
+   "title": "Cartoon Pop (Distorted)",
+   "user": "unfa",
+   "tags": [
+    "pop",
+    "cartoon",
+    "appear"
+   ],
+   "max": 0.2,
+   "mp3": "https://cdn.freesound.org/previews/245/245646_1038806-lq.mp3",
+   "desc": "A popping sound made with human mouth. Captured with Zoom H2 via USB into Audacity, processed and edited with Audacity.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-cartoon"
+  },
+  {
+   "name": "drum-roll",
+   "fs": "191718",
+   "title": "drumroll.wav",
+   "user": "adriann",
+   "tags": [
+    "drum-roll",
+    "build",
+    "suspense",
+    "reveal"
+   ],
+   "max": 6.0,
+   "mp3": "https://cdn.freesound.org/previews/191/191718_185249-lq.mp3",
+   "desc": "Drum Roll with Cymbal Clash.Made from a Midi sequence of a drum-roll, a bass drum kick, and a cymbal clash.I used a Yamaha S-30 synthesiser.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-tension"
+  },
+  {
+   "name": "gong",
+   "fs": "121800",
+   "title": "gong.WAV",
+   "user": "BOSS MUSIC",
+   "tags": [
+    "gong",
+    "dramatic",
+    "announce",
+    "fail"
+   ],
+   "max": 4.0,
+   "mp3": "https://cdn.freesound.org/previews/121/121800_1525789-lq.mp3",
+   "desc": "gong",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-drama"
+  },
+  {
+   "name": "thunder",
+   "fs": "840628",
+   "title": "Closeup Thunder Strike 01",
+   "user": "loganzsound",
+   "tags": [
+    "thunder",
+    "dramatic",
+    "doom",
+    "reveal"
+   ],
+   "max": 4.0,
+   "mp3": "https://cdn.freesound.org/previews/840/840628_16682330-lq.mp3",
+   "desc": "A close-up thunder strike that was recorded on a Blue Yeti Pro XLR in Stereo Mode in Savannah, Georgia on 5-8-25",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-reveal"
+  },
+  {
+   "name": "punch-cartoon",
+   "fs": "563356",
+   "title": "CartoonPunch.wav",
+   "user": "nicholasdaryl",
+   "tags": [
+    "punch",
+    "cartoon",
+    "hit"
+   ],
+   "max": 0.9,
+   "mp3": "https://cdn.freesound.org/previews/563/563356_10415593-lq.mp3",
+   "desc": "Cartoon punch sound effect with swing.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-hit"
+  },
+  {
+   "name": "anime-impact",
+   "fs": "464839",
+   "title": "Anime Sound Effect - Piercing impact / Stabbing",
+   "user": "Breviceps",
+   "tags": [
+    "anime",
+    "impact",
+    "power-move",
+    "reveal"
+   ],
+   "max": 2.3,
+   "mp3": "https://cdn.freesound.org/previews/464/464839_9159316-lq.mp3",
+   "desc": "Impact/piercing/stabbing sound effect in Anime-style. Arrow, swung weapon or dart hits a person.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-reveal"
+  },
+  {
+   "name": "burp",
+   "fs": "12730",
+   "title": "Burp.wav",
+   "user": "Pingel",
+   "tags": [
+    "burp",
+    "gross",
+    "random"
+   ],
+   "max": 1.7,
+   "mp3": "https://cdn.freesound.org/previews/12/12730_2211-lq.mp3",
+   "desc": "A fairly dirty burp. Recorded with an AKG C2000b microphone.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-gross"
+  },
+  {
+   "name": "yawn",
+   "fs": "221519",
+   "title": "yawning",
+   "user": "Danieka",
+   "tags": [
+    "yawn",
+    "boring",
+    "sleepy"
+   ],
+   "max": 4.2,
+   "mp3": "https://cdn.freesound.org/previews/221/221519_4119778-lq.mp3",
+   "desc": "me yawning",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-awkward"
+  },
+  {
+   "name": "cha-ching",
+   "fs": "209578",
+   "title": "Cash Register Purchase",
+   "user": "Zott820",
+   "tags": [
+    "cash",
+    "money",
+    "cha-ching",
+    "profit"
+   ],
+   "max": 2.8,
+   "mp3": "https://cdn.freesound.org/previews/209/209578_2558531-lq.mp3",
+   "desc": "Cash Register Sound by CapsLok remixed for extra depth.Created in Audacity. Uses:184438__capslok__cash-register-fakehttp://freesound.org/people/CapsLok/sounds/184438/-- License: Creative Commons 0 142",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-win"
+  },
+  {
+   "name": "camera-snap",
+   "fs": "431588",
+   "title": "iPhone Camera Capture.wav",
+   "user": "pooky1",
+   "tags": [
+    "camera",
+    "snap",
+    "screenshot",
+    "freeze"
+   ],
+   "max": 0.6,
+   "mp3": "https://cdn.freesound.org/previews/431/431588_2339776-lq.mp3",
+   "desc": "iPhone camera sound/click captured with zoom h4n recorder",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-stop"
+  },
+  {
+   "name": "laugh-sitcom",
+   "fs": "383207",
+   "title": "Sitcom Laughter 9x, Small Audience",
+   "user": "Kinoton",
+   "tags": [
+    "laugh",
+    "sitcom",
+    "crowd",
+    "laugh-track"
+   ],
+   "max": 3.0,
+   "mp3": "https://cdn.freesound.org/previews/383/383207_2247456-lq.mp3",
+   "desc": "laugh machine, canned laughter ORTF wide stereo fieldRecorder: Tascam DR-60D MkIIMicrophone: 2x RØDE M5",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-laugh"
+  },
+  {
+   "name": "laugh-cartoon",
+   "fs": "173933",
+   "title": "Cartoon Laugh",
+   "user": "JohnsonBrandEditing",
+   "tags": [
+    "laugh",
+    "cartoon",
+    "goofy"
+   ],
+   "max": 3.0,
+   "mp3": "https://cdn.freesound.org/previews/173/173933_3229685-lq.mp3",
+   "desc": "Processed laughing box sound.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-laugh"
+  },
+  {
+   "name": "laugh-evil",
+   "fs": "169826",
+   "title": "Evil Laugh.wav",
+   "user": "timtube",
+   "tags": [
+    "laugh",
+    "evil",
+    "villain",
+    "plan"
+   ],
+   "max": 4.0,
+   "mp3": "https://cdn.freesound.org/previews/169/169826_718003-lq.mp3",
+   "desc": "My best evil laugh yet!! like the Count!",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-laugh"
+  },
+  {
+   "name": "baby-giggle",
+   "fs": "458645",
+   "title": "babygiggle.mp3",
+   "user": "jamesmbock",
+   "tags": [
+    "laugh",
+    "baby",
+    "cute"
+   ],
+   "max": 1.9,
+   "mp3": "https://cdn.freesound.org/previews/458/458645_6996390-lq.mp3",
+   "desc": "Baby giggling, baby sounds, baby laughing. This is my son in his crib",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-laugh"
+  },
+  {
+   "name": "awkward-tag",
+   "fs": "395502",
+   "title": "Awkward Tag",
+   "user": "plasterbrain",
+   "tags": [
+    "awkward",
+    "cringe",
+    "silence",
+    "tag"
+   ],
+   "max": 2.0,
+   "mp3": "https://cdn.freesound.org/previews/395/395502_4284968-lq.mp3",
+   "desc": "A little musical stinger for when a character is blinking awkwardly or looks at the camera. Made with Cardinals by AAS",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-awkward"
+  },
+  {
+   "name": "bike-horn",
+   "fs": "188039",
+   "title": "Bicycle Horn",
+   "user": "AntumDeluge",
+   "tags": [
+    "honk",
+    "horn",
+    "goofy"
+   ],
+   "max": 0.8,
+   "mp3": "https://cdn.freesound.org/previews/188/188039_3403708-lq.mp3",
+   "desc": "Honking a child's plastic bicycle horn.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-cartoon"
+  },
+  {
+   "name": "airhorn-blast",
+   "fs": "68999",
+   "title": "airhorn-short.wav",
+   "user": "guitarguy1985",
+   "tags": [
+    "airhorn",
+    "hype",
+    "win",
+    "mlg"
+   ],
+   "max": 2.0,
+   "mp3": "https://cdn.freesound.org/previews/68/68999_533680-lq.mp3",
+   "desc": "Quick air horn with echo.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-win"
+  },
+  {
+   "name": "piano-tension",
+   "fs": "231562",
+   "title": "Dark Piano Tension",
+   "user": "Werra",
+   "tags": [
+    "piano",
+    "tension",
+    "suspense",
+    "dark"
+   ],
+   "max": 3.0,
+   "mp3": "https://cdn.freesound.org/previews/231/231562_525427-lq.mp3",
+   "desc": "Reversed recording of hitting the low piano keys. Dark horror scene or flashback building up to a particular moment before release. Recorded stereo with a Zoom H4n.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-tension"
+  },
+  {
+   "name": "piano-chord-dramatic",
+   "fs": "183500",
+   "title": "Piano Cord.wav",
+   "user": "ecfike",
+   "tags": [
+    "piano",
+    "dramatic",
+    "sting",
+    "realisation"
+   ],
+   "max": 1.8,
+   "mp3": "https://cdn.freesound.org/previews/183/183500_2337290-lq.mp3",
+   "desc": "Just a simple minor piano cord hit. (That's me, by the way!)",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-drama"
+  },
+  {
+   "name": "body-fall",
+   "fs": "504626",
+   "title": "BODY FALL - V HVY - DIRT",
+   "user": "leonelmail",
+   "tags": [
+    "fall",
+    "faceplant",
+    "thud",
+    "hurt"
+   ],
+   "max": 1.6,
+   "mp3": "https://cdn.freesound.org/previews/504/504626_4437257-lq.mp3",
+   "desc": "Heavy body fall, followed by feet hitting ground. Dirt surface.",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-hit"
+  },
+  {
+   "name": "wrong-answer",
+   "fs": "648462",
+   "title": "Wrong Answer",
+   "user": "-Andreas",
+   "tags": [
+    "wrong",
+    "error",
+    "fail",
+    "buzzer"
+   ],
+   "max": 1.1,
+   "mp3": "https://cdn.freesound.org/previews/648/648462_11771918-lq.mp3",
+   "desc": "Wrong Answer Buzzer",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-fail"
+  },
+  {
+   "name": "correct-answer",
+   "fs": "528957",
+   "title": "Correct Answer / That's Right!",
+   "user": "Beetlemuse",
+   "tags": [
+    "correct",
+    "right",
+    "ding",
+    "win"
+   ],
+   "max": 0.8,
+   "mp3": "https://cdn.freesound.org/previews/528/528957_10334845-lq.mp3",
+   "desc": "Sound for a right answer [CC ZERO]",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-win"
+  },
+  {
+   "name": "censor-beep",
+   "fs": "195116",
+   "title": "Censor Beep",
+   "user": "mattskydoodle",
+   "tags": [
+    "censor",
+    "bleep",
+    "swear"
+   ],
+   "max": 0.5,
+   "mp3": "https://cdn.freesound.org/previews/195/195116_3628285-lq.mp3",
+   "desc": "A Censor Beep 'BEEP' sound effect that you are free to use at your own discretion for your projects. If you'd be so kind as to link me in the comments section to where you used the sound effect, I'd g",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-stop"
+  },
+  {
+   "name": "needle-skip",
+   "fs": "117512",
+   "title": "Vinyl Needle Skip.wav",
+   "user": "ZeSoundResearchInc.",
+   "tags": [
+    "record-scratch",
+    "stop",
+    "wait-what",
+    "needle"
+   ],
+   "max": 1.5,
+   "mp3": "https://cdn.freesound.org/previews/117/117512_2101444-lq.mp3",
+   "desc": "Needle crashes across the record, like someone bumped into the vinyl deck or the dj is sloppy when taking the needle of the record. Has been used as a comic effect on tv-shows I edited: Dude is tellin",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-stop"
+  },
+  {
+   "name": "kiss",
+   "fs": "730936",
+   "title": "Kisses",
+   "user": "SoundBiterSFX",
+   "tags": [
+    "kiss",
+    "mwah",
+    "love",
+    "flirty"
+   ],
+   "max": 1.5,
+   "mp3": "https://cdn.freesound.org/previews/730/730936_15857333-lq.mp3",
+   "desc": "Miscellaneous: Kiss Recorded/Produced by: VoiceBosch (SoundBiter) Attribution not required, but always appreciated! Support my work by subscribing to: https://www.youtube.com/@SoundBiter Website: http",
+   "from": "Freesound CC0 search 2026-11-29",
+   "pool": "meme-voice"
+  }
+ ],
+ "dropped": {
+  "394288": "a remake of a film/cartoon melody (uploader says so): origin unclear",
+  "502915": "recorded from a news broadcast: not the uploader's own",
+  "407258": "uploader found it in a school library: not their own",
+  "213101": "credits another composer (Kerry Callery): rights unclear",
+  "418509": "cut from another user's upload: the original's licence not checked",
+  "43404": "a cut of another user's record scratch (3636_luffy); that original's licence could not be traced"
+ }
+}

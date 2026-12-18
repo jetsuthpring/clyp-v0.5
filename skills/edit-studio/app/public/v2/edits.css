@@ -1,0 +1,69 @@
+/* Direct editing on the Preview stage: only the Studio loads this (with edits.js). Same tokens as v2.css. */
+#tabs{overflow-x:auto;scrollbar-width:none} #tabs button{white-space:nowrap;padding:9px 7px}
+.count.dHot{background:var(--accent);color:#111}
+#tab-direct{display:flex;flex-direction:column;gap:10px} #tab-direct.hidden{display:none}
+.dCard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 11px;display:flex;flex-direction:column;gap:9px}
+.dCard:empty{display:none}
+.dInfo{background:var(--accentBg);border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);border-radius:10px;padding:9px 11px;font-size:13px}
+.dHead{display:flex;align-items:center;gap:8px;font-size:13px} .dHead .timePill{font-size:12px;margin-left:auto}
+.dHint{font-size:12.5px;color:var(--muted);line-height:1.4} .dHint b{color:var(--text);font-weight:600}
+.dHintI{font-size:12px;color:var(--accent);font-weight:600;margin-left:auto;font-variant-numeric:tabular-nums}
+.dField{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);min-width:0;flex:1}
+.dField small{color:var(--dim);font-size:11px} .dField input{width:100%;padding:5px 8px;font-size:13px;font-variant-numeric:tabular-nums;color:var(--text)} .dField input:disabled,.dField textarea:disabled{opacity:.55}
+.dField textarea{width:100%;resize:vertical;font-size:14px;color:var(--text);min-height:44px}
+.dLine{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end} .dLine.acts{align-items:center} .dLine select{flex:1;min-width:0;font-size:12.5px;padding:5px 6px}
+#dInspect select{width:100%;font-size:12.5px}
+.dChips{display:flex;gap:5px;flex-wrap:wrap}
+.dChip{background:transparent;border:1px solid var(--line2);border-radius:7px;padding:2px 9px;font-size:13px;color:var(--text);cursor:pointer}
+.dChip:hover{border-color:#555} .dChip.on{background:var(--accent);border-color:var(--accent);color:#111;font-weight:650} .dChip:disabled{opacity:.5;cursor:not-allowed}
+.btn.dDanger{color:var(--bad);border-color:rgba(255,122,107,.4);background:transparent} .btn.dDanger:hover{background:rgba(255,122,107,.12)}
+.dListHead{font-size:12px;font-weight:600;color:var(--muted);margin:2px 2px 0}
+#dList details summary{cursor:pointer;font-size:12.5px;color:var(--muted);padding:4px 2px}
+.dItem{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:8px 10px;margin-top:7px}
+.dItem.done{opacity:.72} .dItem.failed{border-color:rgba(255,122,107,.45)}
+.dTop{display:flex;align-items:center;gap:7px} .dTop .timePill{font-size:11.5px;padding:2px 7px} .dSp{flex:1}
+.dTxt{font-size:13px;margin-top:5px;word-break:break-word}
+.dPill{font-size:10.5px;font-weight:700;letter-spacing:.02em;border-radius:6px;padding:2px 7px;background:var(--raised);color:var(--muted);white-space:nowrap}
+.dPill.pending{background:var(--accentBg);color:var(--accent)} .dPill.sent{background:rgba(143,181,255,.14);color:#a9c5ff} .dPill.done{background:var(--okBg);color:var(--ok)} .dPill.failed{background:rgba(255,122,107,.15);color:var(--bad)}
+.dX{background:var(--raised);border:1px solid var(--line2);border-radius:6px;padding:1px 8px;font-size:11.5px;cursor:pointer;color:var(--muted)} .dX:hover{color:var(--text)}
+.reply.bad{background:rgba(255,122,107,.12);color:#ffc2b9} .reply.bad b{color:var(--bad)}
+
+/* the bar above the timeline */
+#dBar{display:flex;align-items:center;gap:6px;margin-right:8px;min-width:0}
+.dWait{font-size:12px;color:var(--accent);font-weight:600;white-space:nowrap} .dSaved{font-size:11.5px;color:var(--muted);white-space:nowrap} .dSaved.bad{color:var(--bad)}
+#dBar .icon{font-size:15px} #dBar .icon:disabled{opacity:.3;cursor:default;background:transparent}
+
+/* the timeline */
+#lanes,#ruler{user-select:none;-webkit-user-select:none} #ruler{position:sticky;top:0;z-index:4;background:var(--surface)}
+.ev.dg{cursor:grab;touch-action:none} .ev.dDragging{cursor:grabbing;opacity:1;z-index:6;box-shadow:0 0 0 2px var(--accent)}
+.ev.sel.dg::before,.ev.sel.dg::after{content:"";position:absolute;top:1px;bottom:1px;width:3px;border-radius:2px;background:rgba(0,0,0,.55)}
+.ev.sel.dg::before{left:1px} .ev.sel.dg::after{right:1px}
+.ev.dPend{outline:1.5px dashed var(--accent);outline-offset:0} .ev.dSentEv{outline:1.5px solid #8fb5ff;outline-offset:0}
+.ev.dGone{opacity:.45;text-decoration:line-through;background-image:repeating-linear-gradient(45deg,rgba(0,0,0,.35) 0 4px,transparent 4px 8px)!important}
+.ev.dMuted{opacity:.5;background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.45) 0 3px,transparent 3px 6px)!important}
+.dGhost{position:absolute;top:4px;height:16px;border-radius:4px;border:1px dashed var(--line2);pointer-events:none}
+.dLay{position:absolute;top:4px;height:16px;border-radius:4px;font-size:10.5px;line-height:16px;color:#111;padding:0 5px;overflow:hidden;white-space:nowrap;pointer-events:none}
+.dLay.base{background:#242424} .dLay.pending{outline:1.5px dashed var(--accent)} .dLay.sent{outline:1.5px solid #8fb5ff} .dLay.keep{background:#f0b43c}
+.lane[data-lane="layout"]{cursor:crosshair}
+#dSel{position:absolute;top:2px;bottom:2px;border-radius:4px;background:var(--accentBg);border:1.5px solid var(--accent);pointer-events:none;z-index:2}
+#dGuide{position:absolute;top:0;bottom:0;width:1px;background:var(--accent);pointer-events:none;z-index:6}
+#dTip{position:absolute;top:1px;background:#f2f2f2;color:#111;font-size:11px;font-weight:600;border-radius:5px;padding:1px 6px;pointer-events:none;z-index:7;white-space:nowrap;font-variant-numeric:tabular-nums}
+.capW{border-radius:4px;padding:0 2px;cursor:text} .capW:hover{background:var(--accentBg);color:var(--text)}
+
+/* Compare versions */
+#cmpBtn{margin-left:6px} #cmpBtn.on{border-color:var(--accent);color:var(--accent)}
+#cmpBar{display:flex;align-items:center;gap:8px;padding:10px 18px 0;flex-wrap:wrap} #cmpBar select{font-size:12.5px;padding:4px 6px} #cmpBar .seg{margin-left:4px} #cmpBar .seg button{padding:3px 9px;font-size:12px}
+.cmpWarn{font-size:12px;color:var(--warn)}
+.cmpOn #stageWrap{gap:12px} .cmpOn #versionToggle{display:none}
+#stage2{position:relative;background:#000;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px var(--line);flex:none}
+#twin{width:100%;height:100%;display:block;background:#000;cursor:pointer}
+.cmpTag{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;font-weight:650;padding:2px 8px;border-radius:7px;pointer-events:none;backdrop-filter:blur(6px)}
+@media (max-width:860px){ .legend{display:none} #cmpBar{padding:8px 16px 0} }
+
+/* Visuals and the sound mix on the Edit tab */
+.dSlotRow{display:flex;align-items:center;gap:8px;width:100%;background:transparent;border:0;border-top:1px solid rgba(255,255,255,.07);padding:6px 2px;color:inherit;text-align:left;cursor:pointer;font:inherit}
+.dSlotRow:hover,.dSlotRow.on{background:rgba(255,255,255,.05)} .dSlotRow.dHas .dSlotName{color:#ffd28a} .dSlotRow.dGoneRow .dSlotName{text-decoration:line-through;opacity:.6}
+.dSlotName{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12.5px}
+.dFieldsBox{display:flex;flex-direction:column;gap:6px;margin:6px 0}
+#dMix input[type=range]{width:100%}
+#dNewNote{flex:1;min-width:0}

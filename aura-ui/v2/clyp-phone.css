@@ -1,0 +1,38 @@
+/* Clyp on a phone: the Preview player (2026-11-13). body.onPhone is set in v2/index.html when the page around it is on a
+   phone. The player fills the width, the timeline is hidden and the Notes tab is the way to ask for changes ("add a note at
+   0:12"); the Edit tab (timeline edits) stays on the Mac. Remove this file's <link> in v2/index.html to undo. */
+body.onPhone.embed{display:block!important;overflow-x:hidden;overflow-y:auto;height:auto}
+body.onPhone #main{display:block!important;height:auto!important}
+body.onPhone #viewer{height:auto!important}
+body.onPhone #stageWrap{height:var(--phStage,62vh)!important;min-height:340px;padding:6px 0!important}
+body.onPhone #transport{flex-wrap:wrap;gap:8px;padding:8px 12px!important;height:auto!important}
+body.onPhone #transport .btn,body.onPhone #transport select,body.onPhone #transport .seg button{min-height:40px}
+body.onPhone #panel{width:auto!important;height:auto!important;max-height:none!important;border-left:0!important;border-top:1px solid var(--line,#e7e9ed)}
+body.onPhone #tabs button{min-height:44px}
+body.onPhone #transport .icon,body.onPhone #transport button.icon{width:44px!important;height:44px!important;min-width:44px}      /* play / pause: a thumb-sized tap */
+body.onPhone #noteList .nActs button,body.onPhone #noteList .nAsk button,body.onPhone #noteList .timePill{min-height:40px;padding-left:12px;padding-right:12px}
+body.onPhone #dTabBtn{display:none!important}
+body.onPhone #composer textarea,body.onPhone #composer input{font-size:16px!important}       /* 16px: iOS doesn't zoom into the field */
+body.onPhone #composer .btn,body.onPhone #composer button{min-height:44px}
+body.onPhone #noteList{max-height:none!important;overflow:visible!important}
+body.onPhone section#tl,body.onPhone #tlGrip{display:none!important}
+body.onPhone .kfMedia,body.onPhone #kfLeft,body.onPhone .kfLeft{display:none!important}
+/* dark (the page around it sets html.phDark on the phone): the same cool greys as /clyp-phone.css */
+:root.phDark{
+  --bg:#0f1114; --surface:#15181c; --panel:#171a1f; --raised:#1e2228; --hover:#252a31; --line:#262b32; --line2:#363c45;
+  --text:#eef1f5; --muted:#b4bcc7; --dim:#9aa3ae; --selBg:#12303d; --selEdge:#2f6f8c; --selInk:#9fd6ee; --accentInk:#9fd6ee; --blue:#9fd6ee;
+  --ok:#5fd08f; --okBg:rgba(76,194,122,.14); --warn:#f0c15a; --bad:#ff7b70; --stage:#0a0b0d; --scrim:rgba(0,0,0,.6);
+  --shadowPop:0 18px 40px rgba(0,0,0,.55); color-scheme:dark;
+}
+:root.phDark body{background:var(--bg);color:var(--text)}
+:root.phDark input,:root.phDark textarea,:root.phDark select{background:var(--raised);color:var(--text);border-color:var(--line2)}
+:root.phDark .seg button.on{background:var(--raised)}
+:root.phDark .reply{color:#7fdca5} :root.phDark .warn{background:#3a2e10;color:#f6dd9b}
+:root.phDark .toast{background:#eef1f5;color:#0f1114}
+/* the editor layout's own tokens (clyp-kf.css), dark: without these the Notes panel, note cards and note box stay white */
+:root.phDark{
+  --kf-ground:#0f1114; --kf-dot:#262b32; --kf-panel:#171a1f; --kf-panel2:#15181c; --kf-raise:#1e2228; --kf-raise2:#252a31;
+  --kf-line:#262b32; --kf-line2:#363c45; --kf-text:#eef1f5; --kf-text2:#c9d0d9; --kf-text3:#b4bcc7;
+  --kf-cutSoft:#12303d; --kf-edge:#2f6f8c; --kf-ink:#9fd6ee; --kf-good:#5fd08f;
+  --kf-row:#1a1d22; --kf-float:rgba(23,26,31,.94); --kf-pop:0 18px 40px rgba(0,0,0,.55);
+}

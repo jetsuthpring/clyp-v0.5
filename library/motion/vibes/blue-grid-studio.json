@@ -1,0 +1,356 @@
+{
+ "id": "blue-grid-studio",
+ "name": "Blue Grid Studio",
+ "line": "A deep navy world with a faint grid: you sit in a glowing rounded card at the bottom while a new graphic builds above you every couple of seconds.",
+ "feel": "Techy, busy, confident",
+ "for": [
+  "AI, software and business teachers",
+  "Creators who explain a system or a process",
+  "Anyone with a mic and a desk setup"
+ ],
+ "source": "Copied from a reel the owner uploaded",
+ "world": {
+  "bg": "radial-gradient(120% 70% at 50% 100%, #0d4a86 0%, #072447 42%, #040f22 100%)",
+  "room": "radial-gradient(110% 70% at 50% 28%, #1f78c4 0%, #0b3a6e 48%, #06152e 100%)",
+  "card": "#0a1d3a",
+  "glass": "rgba(8,26,54,.72)",
+  "text": "#ffffff",
+  "muted": "rgba(255,255,255,.58)",
+  "faint": "rgba(120,180,255,.08)",
+  "line": "rgba(110,190,255,.28)",
+  "radius": 44,
+  "shadow": "0 24px 60px rgba(0,8,24,.6)",
+  "accent": "#38bdf8",
+  "highlight": "#38bdf8"
+ },
+ "captions": {
+  "en": {
+   "chunk": "1 word at a time, sometimes 2 for a name or a pair ('10 years')",
+   "font": "Geist (matched to the reel's bold geometric sans, close to Montserrat / Poppins SemiBold)",
+   "weight": 700,
+   "size": 78,
+   "case": "as said",
+   "color": "#ffffff",
+   "shadow": "0 4px 18px rgba(0,0,0,.45)",
+   "plate": "a full-width dark band about 110 px tall, black at 55% in the middle, fading out at the left and right edges",
+   "y": "on the seam: about y 880 where a graphic sits above the face card; about y 1230 on a full-face shot",
+   "anim": "hard swap, word on word; a tiny 0.08 s pop, no exit animation"
+  },
+  "my": {
+   "chunk": "a phrase: split at ။ ၊ and the final particles; at most 22 characters a line, 2 lines, held at least 1.2 s",
+   "font": "the Burmese font picked on New edit, else Noto Sans Myanmar",
+   "weight": 700,
+   "size": 62,
+   "color": "#ffffff",
+   "shadow": "0 4px 18px rgba(0,0,0,.45)",
+   "plate": "the same dark band, taller (about 150 px) so two lines fit",
+   "y": "on the seam",
+   "anim": "fade-up 0.15 s"
+  },
+  "keyword": "No coloured key words: every word is white and the graphic above carries the emphasis. At most one word a minute in the cyan highlight, only when a number or a tool name is the point."
+ },
+ "punch": {
+  "style": "hard-stack",
+  "scales": [
+   1.3,
+   1.4
+  ],
+  "cap1080": 1.25,
+  "origin": "the eyes (the eyes stay on the same spot)",
+  "on": "A single hard cut-in on a full-face moment: the camera jumps to about 1.3–1.4× on a stressed word and holds until the next cut. About 4 a minute (5 in 75 s). Inside the face card nothing punches; the card stays the same size.",
+  "push": {
+   "scale": [
+    1.05,
+    1.08
+   ],
+   "seconds": [
+    2,
+    3
+   ],
+   "on": "a slow drift on the full-face shot while a long idea lands; a SEPARATE camera move, never mixed into a punch"
+  },
+  "burmese": "Cut in on the sentence-final phrase (…ပါ။ …တယ်။), never inside a word or a particle."
+ },
+ "layouts": [
+  {
+   "id": "panel-bottom",
+   "share": 0.7,
+   "use": "the workhorse: a graphic on the dark grid above, you in a rounded card with a cyan glow on its edges underneath; the graphic changes every 2–3 s"
+  },
+  {
+   "id": "stage",
+   "share": 0.08,
+   "use": "a full-screen wall of UI pages or one big diagram while the speaker steps out for a moment; a big list or system shown at once"
+  },
+  {
+   "id": "full-face",
+   "share": 0.08,
+   "use": "a hard punch-in on the face for a feeling or a turn in the story; the blue room shows behind you"
+  },
+  {
+   "id": "behind-head",
+   "share": 0.07,
+   "use": "columns of real thumbnails and screenshots rise behind the cut-out head, side by side, filling the frame"
+  },
+  {
+   "id": "three-above",
+   "share": 0.07,
+   "use": "a fan of 3 to 5 phone-shaped cards above your head, the middle one biggest"
+  }
+ ],
+ "pieces": [
+  "steps",
+  "reel-cards",
+  "pictures",
+  "document",
+  "terminal",
+  "rapid-list",
+  "title",
+  "big-word",
+  "progress",
+  "chat"
+ ],
+ "motion": {
+  "curve": "expo-out, cubic-bezier(.16, 1, .3, 1)",
+  "changeEvery": [
+   1.5,
+   3
+  ],
+  "weights": {
+   "heavy": "full-screen walls and diagrams: slide and scale in over 0.4 s with a slight 3D tilt, settle without a bounce",
+   "card": "graphics above the card: rise 30 px and scale 0.9 → 1.0 in 0.25 s, staggered 0.06 s one after the other; the previous graphic is replaced on a hard swap",
+   "label": "caption words: 0.08 s pop, hard swap"
+  },
+  "rules": [
+   "A new graphic every 2–3 s; the face card never moves while graphics change above it.",
+   "Real artefacts first (thumbnails, app screens, file lists); drawn diagrams use the cyan line and the dark card colour.",
+   "Hold a clean cut-in on the face now and then so the screen can breathe."
+  ]
+ },
+ "grade": {
+  "look": "cool and contrasty: deep blue shadows, a cyan rim on the speaker's card, skin kept natural",
+  "ffmpeg": "eq=contrast=1.06:saturation=1.05:brightness=-0.01,colorbalance=bs=0.04:bm=0.02"
+ },
+ "sound": {
+  "bed": "a steady, modern, quiet electronic beat about 14 dB under the voice, ducked a little more on every full-screen graphic",
+  "sfx": "one soft UI tick when a graphic lands, a small click for each item that builds; never on a punch-in or a camera move. No whoosh, riser or downlifter (the owner's rule): the quiet tick or nothing replaces them."
+ },
+ "burmese": "A strong fit for Myanmar teachers of tech, AI and online business: the face stays in the card while graphics carry the lesson. Captions are a Burmese phrase in the dark band on the seam (never word by word), UI and tool names inside graphics can stay English, and cut-ins land on the sentence-final phrase.",
+ "formats": [
+  "brand-a/split-screen",
+  "brand-a/talking-head-x-picture",
+  "yourbrand/split-screen",
+  "kit/explainer-panel",
+  "kit/split-reel",
+  "kit/tips-breakdown",
+  "kit/depth-ui"
+ ],
+ "demo": [
+  {
+   "layout": "full-face",
+   "captions": [
+    [
+     0,
+     "Here's"
+    ],
+    [
+     0.5,
+     "how it"
+    ],
+    [
+     1,
+     "works"
+    ]
+   ],
+   "punch": [
+    {
+     "at": 0.5,
+     "scale": 1.3
+    }
+   ],
+   "L": 2.2,
+   "who": 3,
+   "captions_my": [
+    [
+     0,
+     "ဒါက"
+    ],
+    [
+     0.5,
+     "ဘယ်လို"
+    ],
+    [
+     1,
+     "အလုပ်လုပ်လဲ"
+    ]
+   ]
+  },
+  {
+   "layout": "panel-bottom",
+   "piece": "steps",
+   "fill": {
+    "title": "Three simple steps",
+    "items": [
+     "Record your idea",
+     "Add the graphics",
+     "Share it today"
+    ]
+   },
+   "captions": [
+    [
+     0.2,
+     "record"
+    ],
+    [
+     1,
+     "add graphics"
+    ],
+    [
+     2,
+     "share"
+    ]
+   ],
+   "L": 3.4,
+   "who": 3,
+   "fill_my": {
+    "title": "အဆင့် ၃ ဆင့်ပဲ",
+    "items": [
+     "idea ကို record လုပ်",
+     "graphic ထည့်",
+     "ဒီနေ့ပဲ share လိုက်"
+    ]
+   },
+   "captions_my": [
+    [
+     0.2,
+     "record"
+    ],
+    [
+     1,
+     "graphic ထည့်"
+    ],
+    [
+     2,
+     "share"
+    ]
+   ]
+  },
+  {
+   "layout": "three-above",
+   "piece": "reel-cards",
+   "captions": [
+    [
+     0.2,
+     "all of"
+    ],
+    [
+     0.8,
+     "my videos"
+    ]
+   ],
+   "L": 2.6,
+   "who": 3,
+   "captions_my": [
+    [
+     0.2,
+     "ကျွန်တော့်"
+    ],
+    [
+     0.8,
+     "video အားလုံး"
+    ]
+   ],
+   "fill": {
+    "items": [
+     {
+      "title": "The hook rule",
+      "views": "3.1M"
+     },
+     {
+      "title": "Day 21",
+      "views": "842K"
+     }
+    ]
+   }
+  },
+  {
+   "layout": "stage",
+   "piece": "terminal",
+   "captions": [
+    [
+     0.3,
+     "everything"
+    ],
+    [
+     1,
+     "at once"
+    ]
+   ],
+   "L": 2.6,
+   "captions_my": [
+    [
+     0.3,
+     "အကုန်"
+    ],
+    [
+     1,
+     "တစ်ပြိုင်နက်"
+    ]
+   ]
+  }
+ ],
+ "plain": "A deep-blue tech edit: you in a glowing rounded card at the bottom, a new graphic building above you every 2–3 seconds, plain white one-word captions on a dark band, and a hard cut-in on your face now and then.",
+ "measured": [
+  {
+   "label": "Length",
+   "value": "75 seconds, 720×1280"
+  },
+  {
+   "label": "Whole-frame cuts",
+   "value": "about 6 a minute"
+  },
+  {
+   "label": "New graphic",
+   "value": "every 2–3 seconds"
+  },
+  {
+   "label": "Main layout",
+   "value": "graphic on top + face card, 70%"
+  },
+  {
+   "label": "Face punch-ins",
+   "value": "about 4 a minute, 1.3–1.4×"
+  },
+  {
+   "label": "Captions",
+   "value": "1 word at a time, white, mid-frame band"
+  },
+  {
+   "label": "Pauses",
+   "value": "none over 0.4 s"
+  },
+  {
+   "label": "Loudness range",
+   "value": "2.7 LU, very even voice"
+  }
+ ],
+ "notExact": [
+  "The app's own study script failed on this file, so these numbers come from a quick ffmpeg check and two contact sheets, not the full report: cuts and shares are estimates.",
+  "Their exact caption font is not one we have; Geist is the closest match.",
+  "The 3D walls of tilted screens and the rotating ring of cards are 3D scenes we cannot rebuild yet; stage and behind-head give a flat version.",
+  "Their real screen recordings, thumbnails and app UI are the creator's own; yours will use your pictures or stand-ins.",
+  "The faint grid on the background and the cyan glow around the face card are approximated with gradients and a line colour, not drawn exactly.",
+  "Their music bed and sound effects were not measured."
+ ],
+ "invent": [
+  {
+   "name": "Tilted screen wall",
+   "what": "A wall of app screens and thumbnails tilts in 3D above you when a whole system or a big list is shown."
+  },
+  {
+   "name": "Spinning card ring",
+   "what": "A ring of thumbnail cards turns slowly around one point while you name many examples."
+  }
+ ],
+ "aurai_id": "vmvwf4uau"
+}

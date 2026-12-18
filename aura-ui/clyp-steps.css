@@ -1,0 +1,48 @@
+/* Clyp step bar "connected dots" (the owner 2026-11-13, option C): a dot per step with its name under it, a line joining the dots.
+   Done = light dot with a check, the step you're on = solid dot with its number, later steps = an outlined dot. Remove this
+   file's <link> in index.html to go back to the slim tabs. */
+body.kf-proj #stages{height:50px;padding:0 16px;gap:0;align-items:stretch}
+body.kf-proj.fr-bar:has(#stages:not(.hidden)){--nav:102px}      /* step strip 50 + bottom bar 52 */
+body.kf-proj #stages a{position:relative;flex:1 1 0;min-width:84px;height:50px;padding:7px 4px 0;flex-direction:column;justify-content:flex-start;align-items:center;gap:5px;
+  box-shadow:none!important;color:var(--kf-text3);font:500 11.5px/1.15 var(--kf-sans);text-align:center;white-space:nowrap}
+body.kf-proj #stages a::before{content:"";position:absolute;top:16px;left:-50%;width:100%;height:1.5px;background:var(--kf-line2);z-index:0}
+body.kf-proj #stages a:first-child::before{display:none}
+body.kf-proj #stages a.s-done::before,body.kf-proj #stages a.cur::before{background:var(--kf-cut)}
+body.kf-proj #stages a b{position:relative;z-index:1;width:20px!important;height:20px!important;min-width:20px;font:600 10.5px/18px var(--kf-mono)!important;
+  background:var(--kf-panel)!important;color:var(--kf-text3)!important;border:1.5px solid var(--kf-line2)!important;box-shadow:0 0 0 4px var(--kf-panel)!important}
+body.kf-proj #stages a.s-done b{background:color-mix(in srgb,var(--kf-cut) 22%,var(--kf-panel))!important;border-color:transparent!important;color:var(--kf-ink)!important}
+body.kf-proj #stages a.s-done{color:var(--kf-text2)}
+body.kf-proj #stages a.cur{color:var(--kf-text);font-weight:650;box-shadow:none!important}
+body.kf-proj #stages a.cur b{background:var(--kf-cut)!important;border-color:var(--kf-cut)!important;color:var(--kf-onCut)!important}
+body.kf-proj #stages a.s-failed b{border-color:var(--bad)!important;color:var(--bad)!important}
+body.kf-proj #stages a.s-chat b,body.kf-proj #stages a.s-working b{border-color:var(--kf-cut)!important;color:var(--kf-ink)!important}
+body.kf-proj #stages a:hover{color:var(--kf-text)}
+body.kf-proj #stages a:hover b{border-color:var(--kf-cutHi)!important}
+html[data-lang="my"] body.kf-proj #stages a{line-height:1.3;font-size:11px}
+
+/* the Preview page pins "Claude is connected / working" into the right end of the step strip: keep the steps clear of it */
+body.kf-pv #stages{padding-right:200px}
+body.kf-pv header#top #claudePill,body.kf-pv header#top #progPill,body.kf-pv header#top #footPill{height:50px!important}
+
+/* Claude's question: an X folds it to one slim line (the video gets the room back), the line opens it again */
+.qaBox{position:relative}
+.qaBox .qaX{position:absolute;top:8px;right:10px;width:28px;height:28px;border:0;border-radius:8px;background:transparent;color:var(--kf-text3,#4b5260);font:400 20px/1 var(--kf-sans,inherit);cursor:pointer}
+.qaBox .qaX:hover{background:var(--kf-raise2,#eef0f3);color:var(--kf-text,#111318)}
+.qaBox.qaFold{padding:7px 14px!important;align-items:center;gap:10px;cursor:pointer;min-height:0}
+.qaBox.qaFold .qmark{width:20px;height:20px;font-size:12px}
+.qaBox.qaFold .qaOpen{font:600 12.5px/1 var(--kf-sans,inherit);color:var(--kf-ink,#17607f)}
+.qaBox.qaFold:hover .qaOpen{text-decoration:underline}
+
+/* Step 6: Carousel / Story / Trial reels under the bar (the owner 2026-11-13); each opens its own page */
+.pvMore{display:flex;align-items:center;gap:8px;padding:6px 14px;border-bottom:1px solid var(--kf-line,#e7e9ed);background:var(--kf-panel,#fff)}
+.pvMore .small{margin-right:4px}
+/* the sidebar's Carousel / Story / Trial reels pages: pick a finished video */
+.mkGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px;margin-top:14px}
+.mkCard{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--text)}
+.mkTh{aspect-ratio:9/16;border-radius:12px;background:var(--raised,#f4f5f7) center/cover no-repeat;border:1px solid var(--line,#e7e9ed);transition:border-color .12s}
+.mkCard:hover .mkTh{border-color:var(--kf-cut,#82c8e5)}
+.mkT{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* the Preview bar's drop-downs (Your files, Continue editing with…) open below it: clyp-kf.css's overflow-x:auto clipped them away */
+body.kf-pv .rvBar{overflow:visible}
+.expList .expCopy{display:block;margin-top:8px;padding-top:10px;border-top:1px solid var(--kf-line,#e7e9ed);font:600 12.5px/1.3 var(--kf-sans,inherit);color:var(--kf-ink,#17607f);text-decoration:none}
+.expList .expCopy:hover{text-decoration:underline}

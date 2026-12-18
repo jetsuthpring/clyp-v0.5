@@ -1,0 +1,290 @@
+{
+ "look:p13": [
+  "playful energy",
+  "comic-book punch",
+  "loud and fun",
+  "cartoon hype"
+ ],
+ "look:e16": [
+  "bold clarity",
+  "cinematic night text",
+  "dramatic statement",
+  "readable on anything"
+ ],
+ "look:b3": [
+  "clean explainer",
+  "confident callout",
+  "tech-brand clarity",
+  "key point highlight"
+ ],
+ "look:b6": [
+  "handwritten warmth",
+  "personal note",
+  "cosy and friendly",
+  "journal-like honesty"
+ ],
+ "look:o4": [
+  "neutral and clean",
+  "understated clarity",
+  "modern default",
+  "quiet confidence"
+ ],
+ "look:d26": [
+  "calm authority",
+  "soft-spoken clarity",
+  "gentle reassurance",
+  "relaxed and friendly"
+ ],
+ "look:dj1": [
+  "punchy creator voice",
+  "loud confidence",
+  "direct and blunt",
+  "high-impact statement"
+ ],
+ "capfx:.claude": [
+  "thoughtful explainer",
+  "warm tech calm",
+  "considered and minimal",
+  "ai-tool walkthrough"
+ ],
+ "capfx:anchor": [
+  "editorial elegance",
+  "trusted authority",
+  "refined emphasis",
+  "magazine voice"
+ ],
+ "capfx:anchor-my": [
+  "elegant authority",
+  "editorial poise",
+  "trust-building tone",
+  "polished emphasis"
+ ],
+ "capfx:arcade": [
+  "retro gaming fun",
+  "pixel nostalgia",
+  "playful challenge",
+  "quirky energy"
+ ],
+ "capfx:arcade-my": [
+  "playful retro vibe",
+  "gamer energy",
+  "lighthearted challenge",
+  "nostalgic fun"
+ ],
+ "capfx:bold": [
+  "strong opinion",
+  "clear and assertive",
+  "myth-busting punch",
+  "highlighted key claim"
+ ],
+ "capfx:bold-my": [
+  "assertive statement",
+  "punchy highlight",
+  "no-nonsense tone",
+  "confident claim"
+ ],
+ "capfx:bubblegum": [
+  "sweet and playful",
+  "girly charm",
+  "soft pink fun",
+  "lighthearted flirt"
+ ],
+ "capfx:bubblegum-my": [
+  "cute and friendly",
+  "pastel playfulness",
+  "gentle fun",
+  "charming lightness"
+ ],
+ "capfx:cool-dude": [
+  "laid-back swagger",
+  "stylish confidence",
+  "editorial cool",
+  "effortless authority"
+ ],
+ "capfx:cool-dude-my": [
+  "relaxed confidence",
+  "cool editorial voice",
+  "stylish ease",
+  "smooth swagger"
+ ],
+ "capfx:cool-girl": [
+  "chic and effortless",
+  "fashion-editorial",
+  "soft confidence",
+  "aesthetic lifestyle"
+ ],
+ "capfx:cool-girl-my": [
+  "effortless chic",
+  "aesthetic softness",
+  "stylish calm",
+  "lifestyle elegance"
+ ],
+ "capfx:field-notes": [
+  "research-backed calm",
+  "thoughtful essay",
+  "considered evidence",
+  "literary seriousness"
+ ],
+ "capfx:field-notes-my": [
+  "studied and calm",
+  "essay-like depth",
+  "evidence-first tone",
+  "quiet credibility"
+ ],
+ "capfx:golden-hour": [
+  "warm storytelling",
+  "nostalgic glow",
+  "gentle optimism",
+  "soft literary voice"
+ ],
+ "capfx:golden-hour-my": [
+  "warm and hopeful",
+  "story-time glow",
+  "soft nostalgia",
+  "golden optimism"
+ ],
+ "capfx:karaoke": [
+  "follow-along energy",
+  "rhythmic emphasis",
+  "bold talking points",
+  "high-retention hype"
+ ],
+ "capfx:karaoke-my": [
+  "word-by-word rhythm",
+  "energetic read-along",
+  "punchy delivery",
+  "retention focus"
+ ],
+ "capfx:keyword": [
+  "key takeaway highlight",
+  "business clarity",
+  "sharp value point",
+  "confident tips"
+ ],
+ "capfx:keyword-my": [
+  "highlighted takeaway",
+  "clear business point",
+  "focused emphasis",
+  "practical advice"
+ ],
+ "capfx:loud-lowercase": [
+  "casual but loud",
+  "internet-native voice",
+  "relaxed bluntness",
+  "unpolished honesty"
+ ],
+ "capfx:loud-lowercase-my": [
+  "chill bluntness",
+  "casual internet tone",
+  "raw and direct",
+  "laid-back loudness"
+ ],
+ "capfx:low-key": [
+  "understated premium",
+  "calm confidence",
+  "minimal sophistication",
+  "quiet power"
+ ],
+ "capfx:low-key-my": [
+  "subtle authority",
+  "premium minimal",
+  "composed and calm",
+  "quiet confidence"
+ ],
+ "capfx:moodboard": [
+  "aesthetic inspiration",
+  "creative curation",
+  "soft editorial",
+  "dreamy taste"
+ ],
+ "capfx:moodboard-my": [
+  "curated aesthetic",
+  "inspired softness",
+  "creative mood",
+  "editorial dreaminess"
+ ],
+ "capfx:outline": [
+  "bold headline",
+  "poster impact",
+  "urgent statement",
+  "strong hook"
+ ],
+ "capfx:outline-my": [
+  "headline punch",
+  "loud poster voice",
+  "urgent claim",
+  "attention grabber"
+ ],
+ "capfx:signature": [
+  "personal brand flair",
+  "premium handwritten touch",
+  "luxury confidence",
+  "signature authority"
+ ],
+ "capfx:signature-my": [
+  "personal signature feel",
+  "luxe brand voice",
+  "crafted elegance",
+  "confident flair"
+ ],
+ "capfx:spec-sheet": [
+  "technical precision",
+  "data-driven urgency",
+  "industrial bold",
+  "fact-sheet authority"
+ ],
+ "capfx:spec-sheet-my": [
+  "spec-like precision",
+  "factual urgency",
+  "structured boldness",
+  "no-fluff data"
+ ],
+ "capfx:terminal": [
+  "techy insider",
+  "code and culture",
+  "smart contrast",
+  "nerdy cool"
+ ],
+ "capfx:terminal-my": [
+  "developer vibe",
+  "tech-savvy tone",
+  "clever contrast",
+  "insider knowledge"
+ ],
+ "capfx:vanity": [
+  "glamorous elegance",
+  "luxury softness",
+  "sales confidence",
+  "polished beauty"
+ ],
+ "capfx:vanity-my": [
+  "glam and polished",
+  "soft luxury",
+  "elegant persuasion",
+  "beauty-brand voice"
+ ],
+ "capfx:viral-guy": [
+  "relatable creator voice",
+  "clean viral style",
+  "friendly confidence",
+  "trust-building talk"
+ ],
+ "capfx:viral-guy-my": [
+  "approachable creator tone",
+  "viral-ready clarity",
+  "warm confidence",
+  "easy trust"
+ ],
+ "capfx:weight-shift": [
+  "elegant emphasis",
+  "modern refinement",
+  "calm persuasion",
+  "subtle drama"
+ ],
+ "capfx:weight-shift-my": [
+  "refined emphasis",
+  "smooth modern tone",
+  "gentle persuasion",
+  "understated drama"
+ ]
+}

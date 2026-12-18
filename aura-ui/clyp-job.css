@@ -1,0 +1,39 @@
+/* The small status line under every progress bar (clyp-job.js). Small, dim, one line; amber when stalled or not connected,
+   red when stopped; a tiny ↻ Retry only then. */
+.cjob{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:6px;font-size:12px;line-height:1.35;color:var(--dim,#6b7280);text-align:left}
+.cjob.cjobEmpty{display:none}
+.cjobTxt{min-width:0}
+.cjobEta{opacity:.75}
+.cjobClock{font-variant-numeric:tabular-nums;font-weight:700;color:var(--text,#111827)}      /* the time so far: the number that moves */
+.waiting .cjob{font-size:13px}
+.cjobDot{flex:none;width:6px;height:6px;border-radius:50%;background:var(--line2,#d7dbe1)}
+.cjobDot.live{background:var(--green,#188049);animation:cjobBeat 1.6s ease-in-out infinite}
+.cjobDot.wait{background:var(--line2,#d7dbe1)}
+.cjobDot.warn{background:var(--warn,#8a5a00)}
+.cjobDot.bad{background:var(--bad,#b42f24)}
+.cjob.s-stalled,.cjob.s-no-worker{color:var(--warn,#8a5a00)}
+.cjob.s-failed{color:var(--bad,#b42f24)}
+.cjobRetry{font:inherit;font-size:11.5px;font-weight:600;line-height:1;padding:3px 8px;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;opacity:.9}
+.cjobRetry:hover{opacity:1;background:color-mix(in srgb,currentColor 10%,transparent)}
+.vcard .cjob{margin-top:4px;font-size:11.5px}
+.waiting .cjob,.bprog .cjob{justify-content:center}
+@keyframes cjobBeat{0%,100%{opacity:1}50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.cjobDot.live{animation:none}}
+
+/* a stopped / stuck job: no "Claude has this" banner, no spinning wheels on its page (clyp-job.js haltCheck) */
+.cjob-halted .kfWait,.cjob-halted .banner.queue{display:none}
+.cjob-halted .kfSpin,.cjob-halted .spin{animation:none!important;opacity:.35}
+
+/* on gallery / home cards the line wraps to two lines instead of being cut after a few words (the owner 2026-12-04) */
+.galCard .cjob .cjobTxt,.vcard .cjob .cjobTxt{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-overflow:clip}
+.galCard .cjob,.vcard .cjob{align-items:flex-start}
+
+/* a card's old "turn" line ("Waiting for Claude") steps aside when the real status line has something to say (the owner 2026-12-04) */
+.vb:has(> .cjob:not(.cjobEmpty)) > .turn{display:none}
+/* the older error line on cards wraps to two lines too (the full text stays on hover) */
+.vcard .errLine{align-items:flex-start}
+.vcard .errLine .errTxt{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-overflow:clip}
+/* ❚❚ Pause / ▶ Resume on every progress line (2026-12-15) */
+.cjobPause{display:inline-flex;align-items:center;gap:4px;font:inherit;font-size:11.5px;font-weight:600;line-height:1;padding:3px 8px;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;opacity:.75;margin-left:6px;white-space:nowrap}
+.cjobPause:hover{opacity:1;background:color-mix(in srgb,currentColor 10%,transparent)}
+.cjobDot.paused{background:#c9a227;animation:none}

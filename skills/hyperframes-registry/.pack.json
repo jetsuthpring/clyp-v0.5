@@ -1,0 +1,17 @@
+{
+"files": {
+"SKILL.md": "c1c97e70408e3d3c8f5067a863ad1a9e31794bdf",
+"examples/add-block.md": "283f18478d3c398a5671f87333842291fbe250bc",
+"examples/add-component.md": "e6f7741dae3a010164e9c361044efd103f130c9c",
+"references/component-quality-bar.md": "f4677a1205facf0292148047e13eebd03f3a35b0",
+"references/contributing.md": "1519869616356aac9494863550965057d094d666",
+"references/demo-html-pattern.md": "82de52df7c406895f413a293a87bd0627b86e252",
+"references/discovery.md": "1e95a129ef7faba50c3f791e31455b8c39399aaf",
+"references/install-locations.md": "ba1a6e45a2c725eb97a5d1ac2c9ba41b5c76e11b",
+"references/placeholder-material.md": "8de937e4fcd01989dbef130b258cc43e719fc7db",
+"references/templates.md": "719c8229715735bb5aaa0c495520a2367b6c7887",
+"references/wiring-blocks.md": "f51473076e6404cbc06d52a713f8e37ba90dc463",
+"references/wiring-components.md": "8610cefebb7bb0b60aa36996e4b46bd2906bef7e"
+},
+"pack": "2026.11.01.1303"
+}

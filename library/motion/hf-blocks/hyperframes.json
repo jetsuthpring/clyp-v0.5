@@ -1,0 +1,744 @@
+{
+  "registryItems": [
+    {
+      "name": "aurora",
+      "type": "hyperframes:block",
+      "target": "compositions/aurora.html"
+    },
+    {
+      "name": "blob",
+      "type": "hyperframes:block",
+      "target": "compositions/blob.html"
+    },
+    {
+      "name": "camcorder-hud",
+      "type": "hyperframes:block",
+      "target": "compositions/camcorder-hud.html"
+    },
+    {
+      "name": "chrome-orb",
+      "type": "hyperframes:block",
+      "target": "compositions/chrome-orb.html"
+    },
+    {
+      "name": "cinemagraph",
+      "type": "hyperframes:block",
+      "target": "compositions/cinemagraph.html"
+    },
+    {
+      "name": "code-3d-extrude",
+      "type": "hyperframes:block",
+      "target": "compositions/code-3d-extrude.html"
+    },
+    {
+      "name": "code-particle-assemble",
+      "type": "hyperframes:block",
+      "target": "compositions/code-particle-assemble.html"
+    },
+    {
+      "name": "code-scroll",
+      "type": "hyperframes:block",
+      "target": "compositions/code-scroll.html"
+    },
+    {
+      "name": "camera-dolly-zoom",
+      "type": "hyperframes:block",
+      "target": "compositions/camera-dolly-zoom.html"
+    },
+    {
+      "name": "falling-lines",
+      "type": "hyperframes:block",
+      "target": "compositions/falling-lines.html"
+    },
+    {
+      "name": "fractal-noise",
+      "type": "hyperframes:block",
+      "target": "compositions/fractal-noise.html"
+    },
+    {
+      "name": "freeze-frame-dressing",
+      "type": "hyperframes:block",
+      "target": "compositions/freeze-frame-dressing.html"
+    },
+    {
+      "name": "gabor-noise",
+      "type": "hyperframes:block",
+      "target": "compositions/gabor-noise.html"
+    },
+    {
+      "name": "godrays",
+      "type": "hyperframes:block",
+      "target": "compositions/godrays.html"
+    },
+    {
+      "name": "gooey-split",
+      "type": "hyperframes:block",
+      "target": "compositions/gooey-split.html"
+    },
+    {
+      "name": "halftone-field",
+      "type": "hyperframes:block",
+      "target": "compositions/halftone-field.html"
+    },
+    {
+      "name": "lens-flare",
+      "type": "hyperframes:block",
+      "target": "compositions/lens-flare.html"
+    },
+    {
+      "name": "light-edge",
+      "type": "hyperframes:block",
+      "target": "compositions/light-edge.html"
+    },
+    {
+      "name": "marble",
+      "type": "hyperframes:block",
+      "target": "compositions/marble.html"
+    },
+    {
+      "name": "obsidian",
+      "type": "hyperframes:block",
+      "target": "compositions/obsidian.html"
+    },
+    {
+      "name": "plasma",
+      "type": "hyperframes:block",
+      "target": "compositions/plasma.html"
+    },
+    {
+      "name": "prism",
+      "type": "hyperframes:block",
+      "target": "compositions/prism.html"
+    },
+    {
+      "name": "ripples",
+      "type": "hyperframes:block",
+      "target": "compositions/ripples.html"
+    },
+    {
+      "name": "yt-lcd-background",
+      "type": "hyperframes:block",
+      "target": "compositions/yt-lcd-background.html"
+    },
+    {
+      "name": "snow",
+      "type": "hyperframes:block",
+      "target": "compositions/snow.html"
+    },
+    {
+      "name": "starfield",
+      "type": "hyperframes:block",
+      "target": "compositions/starfield.html"
+    },
+    {
+      "name": "strands",
+      "type": "hyperframes:block",
+      "target": "compositions/strands.html"
+    },
+    {
+      "name": "sun-burst",
+      "type": "hyperframes:block",
+      "target": "compositions/sun-burst.html"
+    },
+    {
+      "name": "yt-vertical-fill",
+      "type": "hyperframes:block",
+      "target": "compositions/yt-vertical-fill.html"
+    },
+    {
+      "name": "worley-noise",
+      "type": "hyperframes:block",
+      "target": "compositions/worley-noise.html"
+    },
+    {
+      "name": "ai-answer-rank",
+      "type": "hyperframes:block",
+      "target": "compositions/ai-answer-rank.html"
+    },
+    {
+      "name": "bar-chart-race",
+      "type": "hyperframes:block",
+      "target": "compositions/bar-chart-race.html"
+    },
+    {
+      "name": "code-diff",
+      "type": "hyperframes:block",
+      "target": "compositions/code-diff.html"
+    },
+    {
+      "name": "code-morph",
+      "type": "hyperframes:block",
+      "target": "compositions/code-morph.html"
+    },
+    {
+      "name": "code-typing",
+      "type": "hyperframes:block",
+      "target": "compositions/code-typing.html"
+    },
+    {
+      "name": "color-wheel",
+      "type": "hyperframes:block",
+      "target": "compositions/color-wheel.html"
+    },
+    {
+      "name": "yt-comment-card",
+      "type": "hyperframes:block",
+      "target": "compositions/yt-comment-card.html"
+    },
+    {
+      "name": "mk-progress-stat",
+      "type": "hyperframes:block",
+      "target": "compositions/mk-progress-stat.html"
+    },
+    {
+      "name": "cuboid-carousel",
+      "type": "hyperframes:block",
+      "target": "compositions/cuboid-carousel/cuboid-carousel.html"
+    },
+    {
+      "name": "data-chart",
+      "type": "hyperframes:block",
+      "target": "compositions/data-chart.html"
+    },
+    {
+      "name": "exploded-stack",
+      "type": "hyperframes:block",
+      "target": "compositions/exploded-stack.html"
+    },
+    {
+      "name": "flowchart",
+      "type": "hyperframes:block",
+      "target": "compositions/flowchart.html"
+    },
+    {
+      "name": "flowchart-vertical",
+      "type": "hyperframes:block",
+      "target": "compositions/flowchart-vertical.html"
+    },
+    {
+      "name": "flowing-gradient",
+      "type": "hyperframes:block",
+      "target": "compositions/flowing-gradient.html"
+    },
+    {
+      "name": "frost",
+      "type": "hyperframes:block",
+      "target": "compositions/frost.html"
+    },
+    {
+      "name": "frost-sequence-camera-orbit",
+      "type": "hyperframes:block",
+      "target": "compositions/frost-sequence-camera-orbit/frost-sequence-camera-orbit.html"
+    },
+    {
+      "name": "glass-hero",
+      "type": "hyperframes:block",
+      "target": "compositions/glass-hero.html"
+    },
+    {
+      "name": "goo",
+      "type": "hyperframes:block",
+      "target": "compositions/goo.html"
+    },
+    {
+      "name": "hw-pipeline",
+      "type": "hyperframes:block",
+      "target": "compositions/hw-pipeline.html"
+    },
+    {
+      "name": "heatmap",
+      "type": "hyperframes:block",
+      "target": "compositions/heatmap.html"
+    },
+    {
+      "name": "hologram",
+      "type": "hyperframes:block",
+      "target": "compositions/hologram.html"
+    },
+    {
+      "name": "holographic",
+      "type": "hyperframes:block",
+      "target": "compositions/holographic.html"
+    },
+    {
+      "name": "instagram-follow",
+      "type": "hyperframes:block",
+      "target": "compositions/instagram-follow.html"
+    },
+    {
+      "name": "ios26-liquid-glass",
+      "type": "hyperframes:block",
+      "target": "compositions/ios26-liquid-glass.html"
+    },
+    {
+      "name": "vfx-iphone-device",
+      "type": "hyperframes:block",
+      "target": "compositions/vfx-iphone-device.html"
+    },
+    {
+      "name": "vfx-liquid-background",
+      "type": "hyperframes:block",
+      "target": "compositions/vfx-liquid-background.html"
+    },
+    {
+      "name": "vfx-liquid-glass",
+      "type": "hyperframes:block",
+      "target": "compositions/vfx-liquid-glass.html"
+    },
+    {
+      "name": "liquid-glass-notification",
+      "type": "hyperframes:block",
+      "target": "compositions/liquid-glass-notification.html"
+    },
+    {
+      "name": "liquid-glass-widgets",
+      "type": "hyperframes:block",
+      "target": "compositions/liquid-glass-widgets.html"
+    },
+    {
+      "name": "liquid-metal",
+      "type": "hyperframes:block",
+      "target": "compositions/liquid-metal.html"
+    },
+    {
+      "name": "yt-logo-intro",
+      "type": "hyperframes:block",
+      "target": "compositions/yt-logo-intro.html"
+    },
+    {
+      "name": "logo-outro",
+      "type": "hyperframes:block",
+      "target": "compositions/logo-outro.html"
+    },
+    {
+      "name": "lottie-character-walk",
+      "type": "hyperframes:block",
+      "target": "compositions/lottie-character-walk/lottie-character-walk.html"
+    },
+    {
+      "name": "lt-accent-underline",
+      "type": "hyperframes:block",
+      "target": "compositions/lt-accent-underline.html"
+    },
+    {
+      "name": "lower-third-bild",
+      "type": "hyperframes:block",
+      "target": "compositions/lower-third-bild.html"
+    },
+    {
+      "name": "lt-bold-block",
+      "type": "hyperframes:block",
+      "target": "compositions/lt-bold-block.html"
+    },
+    {
+      "name": "lt-clean-bar",
+      "type": "hyperframes:block",
+      "target": "compositions/lt-clean-bar.html"
+    },
+    {
+      "name": "lt-color-block",
+      "type": "hyperframes:block",
+      "target": "compositions/lt-color-block.html"
+    },
+    {
+      "name": "lt-dark-card",
+      "type": "hyperframes:block",
+      "target": "compositions/lt-dark-card.html"
+    },
+    {
+      "name": "lt-kicker-name",
+      "type": "hyperframes:block",
+      "target": "compositions/lt-kicker-name.html"
+    },
+    {
+      "name": "lt-mask-reveal",
+      "type": "hyperframes:block",
+      "target": "compositions/lt-mask-reveal.html"
+    },
+    {
+      "name": "lt-side-rule",
+      "type": "hyperframes:block",
+      "target": "compositions/lt-side-rule.html"
+    },
+    {
+      "name": "lt-soft-pill",
+      "type": "hyperframes:block",
+      "target": "compositions/lt-soft-pill.html"
+    },
+    {
+      "name": "lt-stack-bars",
+      "type": "hyperframes:block",
+      "target": "compositions/lt-stack-bars.html"
+    },
+    {
+      "name": "macos-notification",
+      "type": "hyperframes:block",
+      "target": "compositions/macos-notification.html"
+    },
+    {
+      "name": "vfx-magnetic",
+      "type": "hyperframes:block",
+      "target": "compositions/vfx-magnetic.html"
+    },
+    {
+      "name": "mesh-gradient",
+      "type": "hyperframes:block",
+      "target": "compositions/mesh-gradient.html"
+    },
+    {
+      "name": "mk-background",
+      "type": "hyperframes:block",
+      "target": "compositions/mk-background.html"
+    },
+    {
+      "name": "mk-line-graph",
+      "type": "hyperframes:block",
+      "target": "compositions/mk-line-graph.html"
+    },
+    {
+      "name": "nebula",
+      "type": "hyperframes:block",
+      "target": "compositions/nebula.html"
+    },
+    {
+      "name": "lt-neon-border",
+      "type": "hyperframes:block",
+      "target": "compositions/lt-neon-border.html"
+    },
+    {
+      "name": "news-ticker",
+      "type": "hyperframes:block",
+      "target": "compositions/news-ticker.html"
+    },
+    {
+      "name": "orbit-card",
+      "type": "hyperframes:block",
+      "target": "compositions/orbit-card/orbit-card.html"
+    },
+    {
+      "name": "plastic",
+      "type": "hyperframes:block",
+      "target": "compositions/plastic.html"
+    },
+    {
+      "name": "vfx-portal",
+      "type": "hyperframes:block",
+      "target": "compositions/vfx-portal.html"
+    },
+    {
+      "name": "product-turntable",
+      "type": "hyperframes:block",
+      "target": "compositions/product-turntable.html"
+    },
+    {
+      "name": "reddit-post",
+      "type": "hyperframes:block",
+      "target": "compositions/reddit-post.html"
+    },
+    {
+      "name": "mk-placeholder-grid",
+      "type": "hyperframes:block",
+      "target": "compositions/mk-placeholder-grid.html"
+    },
+    {
+      "name": "vfx-shatter",
+      "type": "hyperframes:block",
+      "target": "compositions/vfx-shatter.html"
+    },
+    {
+      "name": "sine-wave",
+      "type": "hyperframes:block",
+      "target": "compositions/sine-wave.html"
+    },
+    {
+      "name": "hw-frame",
+      "type": "hyperframes:block",
+      "target": "compositions/hw-frame.html"
+    },
+    {
+      "name": "spain-map",
+      "type": "hyperframes:block",
+      "target": "compositions/spain-map.html"
+    },
+    {
+      "name": "mk-specs-list",
+      "type": "hyperframes:block",
+      "target": "compositions/mk-specs-list.html"
+    },
+    {
+      "name": "spiral",
+      "type": "hyperframes:block",
+      "target": "compositions/spiral.html"
+    },
+    {
+      "name": "spiral-galaxy",
+      "type": "hyperframes:block",
+      "target": "compositions/spiral-galaxy.html"
+    },
+    {
+      "name": "spotify-card",
+      "type": "hyperframes:block",
+      "target": "compositions/spotify-card.html"
+    },
+    {
+      "name": "stripes",
+      "type": "hyperframes:block",
+      "target": "compositions/stripes.html"
+    },
+    {
+      "name": "swirl",
+      "type": "hyperframes:block",
+      "target": "compositions/swirl.html"
+    },
+    {
+      "name": "thin-film",
+      "type": "hyperframes:block",
+      "target": "compositions/thin-film.html"
+    },
+    {
+      "name": "thread-message-stack",
+      "type": "hyperframes:block",
+      "target": "compositions/thread-message-stack.html"
+    },
+    {
+      "name": "tiktok-follow",
+      "type": "hyperframes:block",
+      "target": "compositions/tiktok-follow.html"
+    },
+    {
+      "name": "us-map-bubble",
+      "type": "hyperframes:block",
+      "target": "compositions/us-map-bubble.html"
+    },
+    {
+      "name": "us-map-flow",
+      "type": "hyperframes:block",
+      "target": "compositions/us-map-flow.html"
+    },
+    {
+      "name": "us-map-hex",
+      "type": "hyperframes:block",
+      "target": "compositions/us-map-hex.html"
+    },
+    {
+      "name": "us-map",
+      "type": "hyperframes:block",
+      "target": "compositions/us-map.html"
+    },
+    {
+      "name": "vfx-text-cursor",
+      "type": "hyperframes:block",
+      "target": "compositions/vfx-text-cursor.html"
+    },
+    {
+      "name": "voronoi",
+      "type": "hyperframes:block",
+      "target": "compositions/voronoi.html"
+    },
+    {
+      "name": "water",
+      "type": "hyperframes:block",
+      "target": "compositions/water.html"
+    },
+    {
+      "name": "waveform",
+      "type": "hyperframes:block",
+      "target": "compositions/waveform.html"
+    },
+    {
+      "name": "week-in-merges",
+      "type": "hyperframes:block",
+      "target": "compositions/week-in-merges.html"
+    },
+    {
+      "name": "world-map",
+      "type": "hyperframes:block",
+      "target": "compositions/world-map.html"
+    },
+    {
+      "name": "x-post",
+      "type": "hyperframes:block",
+      "target": "compositions/x-post.html"
+    },
+    {
+      "name": "yt-lower-third",
+      "type": "hyperframes:block",
+      "target": "compositions/yt-lower-third.html"
+    },
+    {
+      "name": "canopy-part-title",
+      "type": "hyperframes:block",
+      "target": "compositions/canopy-part-title/canopy-part-title.html"
+    },
+    {
+      "name": "yt-prism-title",
+      "type": "hyperframes:block",
+      "target": "compositions/yt-prism-title.html"
+    },
+    {
+      "name": "code-highlight",
+      "type": "hyperframes:block",
+      "target": "compositions/code-highlight.html"
+    },
+    {
+      "name": "extruded-logo",
+      "type": "hyperframes:block",
+      "target": "compositions/extruded-logo.html"
+    },
+    {
+      "name": "glass-shard-title",
+      "type": "hyperframes:block",
+      "target": "compositions/glass-shard-title/glass-shard-title.html"
+    },
+    {
+      "name": "hw-title",
+      "type": "hyperframes:block",
+      "target": "compositions/hw-title.html"
+    },
+    {
+      "name": "hw-write-title",
+      "type": "hyperframes:block",
+      "target": "compositions/hw-write-title.html"
+    },
+    {
+      "name": "hw-text-cloud",
+      "type": "hyperframes:block",
+      "target": "compositions/hw-text-cloud.html"
+    },
+    {
+      "name": "split-flap-board",
+      "type": "hyperframes:block",
+      "target": "compositions/split-flap-board.html"
+    },
+    {
+      "name": "hw-path-text",
+      "type": "hyperframes:block",
+      "target": "compositions/hw-path-text.html"
+    },
+    {
+      "name": "weight-wave",
+      "type": "hyperframes:block",
+      "target": "compositions/weight-wave.html"
+    },
+    {
+      "name": "wireframe-portal-title",
+      "type": "hyperframes:block",
+      "target": "compositions/wireframe-portal-title/wireframe-portal-title.html"
+    },
+    {
+      "name": "mk-callout-highlight",
+      "type": "hyperframes:block",
+      "target": "compositions/mk-callout-highlight.html"
+    },
+    {
+      "name": "beat-freeze-cut",
+      "type": "hyperframes:block",
+      "target": "compositions/beat-freeze-cut.html"
+    },
+    {
+      "name": "chromatic-radial-split",
+      "type": "hyperframes:block",
+      "target": "compositions/chromatic-radial-split.html"
+    },
+    {
+      "name": "cinematic-zoom",
+      "type": "hyperframes:block",
+      "target": "compositions/cinematic-zoom.html"
+    },
+    {
+      "name": "code-shader-dissolve",
+      "type": "hyperframes:block",
+      "target": "compositions/code-shader-dissolve.html"
+    },
+    {
+      "name": "code-slice-hero",
+      "type": "hyperframes:block",
+      "target": "compositions/code-slice-hero/code-slice-hero.html"
+    },
+    {
+      "name": "cross-warp-morph",
+      "type": "hyperframes:block",
+      "target": "compositions/cross-warp-morph.html"
+    },
+    {
+      "name": "domain-warp-dissolve",
+      "type": "hyperframes:block",
+      "target": "compositions/domain-warp-dissolve.html"
+    },
+    {
+      "name": "editorial-flash-overlay",
+      "type": "hyperframes:block",
+      "target": "compositions/editorial-flash-overlay.html"
+    },
+    {
+      "name": "flash-through-white",
+      "type": "hyperframes:block",
+      "target": "compositions/flash-through-white.html"
+    },
+    {
+      "name": "glitch",
+      "type": "hyperframes:block",
+      "target": "compositions/glitch.html"
+    },
+    {
+      "name": "gravitational-lens",
+      "type": "hyperframes:block",
+      "target": "compositions/gravitational-lens.html"
+    },
+    {
+      "name": "light-leak",
+      "type": "hyperframes:block",
+      "target": "compositions/light-leak.html"
+    },
+    {
+      "name": "organic-light-leak-overlay",
+      "type": "hyperframes:block",
+      "target": "compositions/organic-light-leak-overlay.html"
+    },
+    {
+      "name": "ridged-burn",
+      "type": "hyperframes:block",
+      "target": "compositions/ridged-burn.html"
+    },
+    {
+      "name": "ripple-waves",
+      "type": "hyperframes:block",
+      "target": "compositions/ripple-waves.html"
+    },
+    {
+      "name": "hw-scribble-transition",
+      "type": "hyperframes:block",
+      "target": "compositions/hw-scribble-transition.html"
+    },
+    {
+      "name": "sdf-iris",
+      "type": "hyperframes:block",
+      "target": "compositions/sdf-iris.html"
+    },
+    {
+      "name": "swirl-vortex",
+      "type": "hyperframes:block",
+      "target": "compositions/swirl-vortex.html"
+    },
+    {
+      "name": "mk-clone-wall-transition",
+      "type": "hyperframes:block",
+      "target": "compositions/mk-clone-wall-transition.html"
+    },
+    {
+      "name": "thermal-distortion",
+      "type": "hyperframes:block",
+      "target": "compositions/thermal-distortion.html"
+    },
+    {
+      "name": "whip-pan",
+      "type": "hyperframes:block",
+      "target": "compositions/whip-pan.html"
+    },
+    {
+      "name": "macos-tahoe-liquid-glass",
+      "type": "hyperframes:block",
+      "target": "compositions/macos-tahoe-liquid-glass.html"
+    }
+  ]
+}

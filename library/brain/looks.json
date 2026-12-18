@@ -1,0 +1,235 @@
+{
+ "about": "Picture looks for AURAi's web picture search (tools/find_pictures.py). the owner 2026-11-09: \"i want our image search to use these tag when finding image, u can drop the overlap keyword ... cuz i dont like bad quality image being use. the overall vibe i like on every image is - vintage, aesthetic, cinematic, philosophy. i like the way kai use the image on his videos\" (@kairubok). Each word belongs to ONE look: overlaps were dropped (see dropped). 'search' words go one at a time after the picture's own words (the search needs every word to match, so stacking them finds nothing); 'match' words score a picture's title, tags and description.",
+ "default": [
+  "cinematic",
+  "vintage",
+  "philosophy"
+ ],
+ "quality": {
+  "frame": [
+   1080,
+   1920
+  ],
+  "max_upscale": 1.4,
+  "min_short_side": 720,
+  "why": "aesthetic = the picture fills the frame it is used in with at most 1.4x enlargement (a 940x1670 Pinterest portrait fills a 9:16 reel; a 1024x683 landscape does not), never under 720 px on its short side, and never soft, over-compressed or snapshot-looking"
+ },
+ "looks": {
+  "cinematic": {
+   "label": "cinematic (default)",
+   "search": [
+    "cinematic",
+    "film still"
+   ],
+   "match": [
+    "cinematic",
+    "movie still",
+    "film still",
+    "atmospheric",
+    "cinematography",
+    "dramatic light",
+    "silhouette"
+   ]
+  },
+  "vintage": {
+   "label": "vintage",
+   "search": [
+    "vintage",
+    "black and white"
+   ],
+   "match": [
+    "vintage",
+    "nostalgic",
+    "sepia",
+    "analog",
+    "film photo",
+    "film camera",
+    "35mm",
+    "kodak",
+    "90s",
+    "lofi",
+    "retro",
+    "black and white",
+    "monochrome",
+    "old photo"
+   ]
+  },
+  "dreamy": {
+   "label": "dreamy",
+   "search": [
+    "hazy",
+    "ethereal"
+   ],
+   "match": [
+    "ethereal",
+    "hazy",
+    "haze",
+    "soft focus",
+    "glow",
+    "magical realism",
+    "tranquil",
+    "pastel"
+   ]
+  },
+  "moody": {
+   "label": "moody",
+   "search": [
+    "night",
+    "rain"
+   ],
+   "match": [
+    "melancholic",
+    "melancholy",
+    "noir",
+    "rain",
+    "night",
+    "nocturnal",
+    "solitude",
+    "alone",
+    "lonely"
+   ]
+  },
+  "romantic": {
+   "label": "romantic",
+   "search": [
+    "paris"
+   ],
+   "match": [
+    "poetic",
+    "intimate",
+    "paris",
+    "parisian",
+    "timeless",
+    "love"
+   ]
+  },
+  "mysterious": {
+   "label": "mysterious",
+   "search": [
+    "fog"
+   ],
+   "match": [
+    "haunting",
+    "fog",
+    "foggy",
+    "mist",
+    "desaturated",
+    "dark academia",
+    "shadow"
+   ]
+  },
+  "light": {
+   "label": "light",
+   "search": [
+    "golden hour",
+    "backlit"
+   ],
+   "match": [
+    "golden hour",
+    "sunlight",
+    "sunset",
+    "backlit",
+    "backlight",
+    "warm light",
+    "diffused"
+   ]
+  },
+  "philosophy": {
+   "label": "philosophy (the owner's own)",
+   "search": [
+    "painting",
+    "statue"
+   ],
+   "match": [
+    "painting",
+    "oil painting",
+    "statue",
+    "sculpture",
+    "marble",
+    "classical",
+    "renaissance",
+    "ancient",
+    "ruins",
+    "museum",
+    "philosopher",
+    "contemplation",
+    "thinker"
+   ],
+   "art": true
+  },
+  "editorial": {
+   "label": "editorial (Kai's lifestyle photos)",
+   "search": [
+    "lifestyle",
+    "candid"
+   ],
+   "match": [
+    "lifestyle",
+    "editorial",
+    "candid",
+    "natural light",
+    "street photography",
+    "penthouse",
+    "skyline",
+    "private jet",
+    "yacht"
+   ]
+  },
+  "surreal": {
+   "label": "surreal (Kai's abstract ideas)",
+   "search": [
+    "surreal",
+    "conceptual"
+   ],
+   "match": [
+    "surreal",
+    "surrealism",
+    "conceptual",
+    "minimalist",
+    "levitation",
+    "long exposure",
+    "double exposure",
+    "dreamscape",
+    "fine art photography"
+   ]
+  }
+ },
+ "dropped": {
+  "movie-like": "same as cinematic",
+  "dreamlike cinematography": "dreamlike is the dreamy look; cinematography stays under cinematic",
+  "film aesthetic / parisian aesthetic": "'aesthetic' says nothing a search can use: it became the quality bar every picture must pass",
+  "golden-hour lighting / backlighting / warm color grading": "'lighting' and 'grading' repeat; kept golden hour, backlit, warm light",
+  "soft-focus glow": "split into soft focus and glow (dreamy)",
+  "rain-soaked / quiet solitude": "kept rain and solitude (moody)",
+  "timeless beauty": "kept timeless (romantic)",
+  "diffused sunlight": "kept sunlight and diffused (light)",
+  "editorial (cinematic)": "moved to the editorial look (Kai's lifestyle photos)"
+ },
+ "kai": {
+  "about": "How @kairubok uses pictures (studied 2026-11-09 from 4 reels, frame by frame). the owner: 'study what kai use, i like his vibe' and 'the image u choose need to match with what im saying, like engine does'.",
+  "rules": [
+   "Meaning first (the owner 2026-11-09: 'match with context and meaning ... not with keyword'): the picture shows what the line MEANS in this video, never just its words (a meaning brief comes first: brain/meaning.py). A named person, brand or place is that real one (Rick Rubin meditating, on his couch, in a podcast frame); results and proof are the real screenshots.",
+   "Whole video first (the owner 2026-11-09: 'understand the overall context first ... and plan it. You start the brief'): read the full script, write the brief's story, subjects (each with show_as) and plan, then the per-picture slots. brain meaning check, suggest and find_pictures refuse without them.",
+   "Show and tell (the owner 2026-11-09, Kai 'showing and telling simultaneously'): one brief slot per PICTURE with says (its words), at (when they start) and 1-3 look tags; the picture lands on its words. Every image search, every template.",
+   "Break a subject down (the owner 2026-11-09): when the video talks about a specific person, brand or example, show the REAL one, several angles of it, mixed with general pictures; people examples from people.json, used only where they help.",
+   "Real, proof or metaphor: say which (the owner 2026-11-09: 'match with what the speaker is saying. something we use real exmaple and someitime metaphor'; on 'Everyone thinks ads is the fastest way to grow' getting a rocket: 'I'm pairing with the ads dashboard and visual gonna be more clear ... its using explosion pic for no reason'). Each picture's brief slot has mode: real (the actual person, brand or example), proof (the real screenshot where the thing lives on a screen: ads -> Meta Ads Manager, ad spend -> Amount spent, return -> ROAS, research -> the actual study page, results -> analytics, sales call -> a video call) or metaphor (only for an abstract idea no real or proof picture says more clearly). The check refuses an ads / research / analytics line that is not proof unless mode_why says why.",
+   "A metaphor never echoes a word (the owner 2026-11-09 on 'brand equity still stem from this' getting tree roots: 'stem doestn mean that root. that w why i let u understand the whole meaning of the sciprt'): stem from = comes from, fit = right match (not puzzle pieces), fastest = not a rocket, doesn't stop = not a road. Read what the line means in the whole script; a bridge line can hold the picture before.",
+   "Never the creator's own footage (the owner 2026-11-09: 'dont use any of the b-roll of the user footage ... only when the context mention specifically'): their B-roll clips and pictures cut from it (licence class own) are hidden from every search, unless the line talks about it specifically ('when I was filming in Bangkok', 'this is my studio'): then the slot sets own_footage with why.",
+   "Never more than 4 pictures on screen at once (a 2x2). No close-up microphone pictures.",
+   "Real editorial photography, never stock: candid lifestyle photos in natural light (golden hour over a skyline, an overcast lake, a warm living room), muted colour, high resolution. Look: editorial, light, cinematic.",
+   "Abstract ideas get surreal or conceptual art photos: a blank silhouette on a mountain, a man climbing a ladder into the sky, a motion-blurred figure. Muted teal and sand tones. Look: surreal, dreamy, philosophy.",
+   "Calm backdrops behind screenshots: a painted cloud sky, an Alpine meadow.",
+   "One subject, many pictures: a 2x2 of the same person reads as one idea.",
+   "No film borders, watermarks, clip art or 3D renders."
+  ],
+  "line_to_look": {
+   "a named person, brand or place": "the real one (search the name; no look word)",
+   "money, success, lifestyle, status": "editorial,light",
+   "an abstract idea, a belief, a feeling": "surreal,philosophy,dreamy",
+   "time, history, the past": "vintage,philosophy",
+   "a struggle, doubt, night thoughts": "moody,cinematic",
+   "proof, results, a post": "the real screenshot (not a web search)"
+  },
+  "sources": "Pinterest (in the owner's Chrome, tools/pinterest_pins.js) is the main source for this look; the local picture judge (brain/judge.py, CLIP) checks each pin shows the line. Openverse / Wikimedia add vintage and archive photos."
+ }
+}

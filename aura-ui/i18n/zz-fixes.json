@@ -1,0 +1,20 @@
+{
+"Send edits": "ပြင်ချက်တွေ ပို့မယ်",
+"Send {1} edit{2}": "ပြင်ချက် {1} ခု ပို့မယ်",
+"Your edits": "သင့် ပြင်ချက်တွေ",
+"{1} edit{2} not sent yet": "ပြင်ချက် {1} ခု မပို့ရသေးဘူး",
+"Sent {1} edit{2} to Claude": "ပြင်ချက် {1} ခုကို Claude ဆီ ပို့ပြီးပါပြီ",
+"Claude is working on {1} edit{2}…": "Claude က ပြင်ချက် {1} ခုကို လုပ်နေတယ်…",
+"Your edits aren't saved yet: is the app running?": "ပြင်ချက်တွေ မသိမ်းရသေးပါဘူး။ app ဖွင့်ထားလား စစ်ကြည့်ပါ။",
+"{1} without the {2} edit{3}": "ပြင်ချက် {2} ခု မပါဘဲ {1}",
+"You have {1} edit{2} on the timeline you haven't sent. This renders without {3}. Press Send edits first if {4} should be in.": "အချိန်လိုင်းပေါ်မှာ မပို့ရသေးတဲ့ ပြင်ချက် {1} ခု ရှိပါတယ်။ အခု render လုပ်ရင် အဲဒါတွေ မပါပါဘူး။ ထည့်စေချင်ရင် “ပြင်ချက်တွေ ပို့မယ်” ကို အရင် နှိပ်ပါ။",
+"{1} open note{2}": "မပြီးသေးတဲ့ မှတ်ချက် {1} ခု",
+"Send {1} note{2} to Claude": "မှတ်ချက် {1} ခု Claude ဆီ ပို့မယ်",
+"Claude is working on {1} note{2}…": "Claude က မှတ်ချက် {1} ခုကို ပြင်နေတယ်…",
+"{1} without the {2} note{3}": "မှတ်ချက် {2} ခု မပါဘဲ {1}",
+"You still have {1} open note{2}{3}. This renders without {4}. Send {5} to Claude instead if {6} should be applied.": "မပြီးသေးတဲ့ မှတ်ချက် {1} ခု ကျန်နေပါသေးတယ်{3}။ အခု render လုပ်ရင် အဲဒါတွေ မပါပါဘူး။ ပြင်စေချင်ရင် Claude ဆီ အရင် ပို့ပါ။",
+"You still have {1} open note{2}. Approving renders the final without them. Send them to Claude instead if they should be applied.": "မပြီးသေးတဲ့ မှတ်ချက် {1} ခု ကျန်နေပါသေးတယ်။ အတည်ပြုရင် အဲဒါတွေ မပါဘဲ final ကို render ထုတ်ပါမယ်။ ထည့်စေချင်ရင် Claude ဆီ အရင် ပို့ပါ။",
+"Press “Build my preview”, or “Use Claude's picks for the rest”.": "“Preview ဆောက်မယ်” ဒါမှမဟုတ် “ကျန်တာကို Claude ရွေးထားတာ သုံးမယ်” ကို နှိပ်ပါ။",
+"Press again: {1} video{2} it": "ထပ်နှိပ်ပါ။ ဒါကို video {1} ခု သုံးနေပါတယ်",
+"About the only edit on screen ({1}). Pick “General note” if it’s about something else.": "Screen ပေါ်မှာ တစ်ခုတည်း ရှိတဲ့ edit ({1}) အကြောင်းပါ။ တခြားအကြောင်းဆိုရင် “အထွေထွေ မှတ်ချက်” ကို ရွေးပါ။"
+}

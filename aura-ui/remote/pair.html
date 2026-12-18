@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffffff">
+<title>Clyp</title>
+<link rel="icon" href="/aurai-icon.svg" type="image/svg+xml">
+<!-- Clyp phone remote: pairing (remote.js). Served to a phone that has no token yet. Shows nothing from the Mac. -->
+<style>
+  :root { --text:#111318; --muted:#3d434e; --line:#e7e9ed; --aura:#82c8e5; --auraPress:#6dbbdc; --onAura:#0b2230; --bad:#b42f24; --ok:#16703f; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #fff; color: var(--text); font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Noto Sans Myanmar", "Myanmar Sangam MN", "Helvetica Neue", Arial, sans-serif; }
+  main { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; padding: max(28px, env(safe-area-inset-top)) 20px max(24px, env(safe-area-inset-bottom)); max-width: 460px; margin: 0 auto; }
+  .brand { font-weight: 800; letter-spacing: .28em; font-size: 15px; } .brand i { color: #2f8fb8; font-style: normal; }
+  .art { margin: 44px 0 26px; width: 92px; height: 92px; border-radius: 26px; background: #eef7fb; display: grid; place-items: center; }
+  h1 { font-size: 26px; line-height: 1.25; margin: 0 0 10px; font-weight: 800; }
+  p { margin: 0 0 14px; color: var(--muted); }
+  .sp { flex: 1; }
+  button { width: 100%; min-height: 56px; border: 0; border-radius: 16px; font: inherit; font-weight: 700; font-size: 18px; background: var(--aura); color: var(--onAura); }
+  button:active { background: var(--auraPress); }
+  button[disabled] { opacity: .55; }
+  .msg { min-height: 24px; margin: 12px 0 0; font-size: 15px; } .msg.bad { color: var(--bad); } .msg.ok { color: var(--ok); }
+  .lang { background: none; color: var(--muted); min-height: 44px; font-weight: 500; font-size: 15px; margin-top: 8px; }
+  .steps { margin: 4px 0 0; padding: 0; list-style: none; } .steps li { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); color: var(--muted); }
+  .steps b { flex: 0 0 28px; height: 28px; border-radius: 50%; background: #eef7fb; color: #17607f; display: grid; place-items: center; font-size: 14px; }
+  section { flex: 1; display: flex; flex-direction: column; }
+  .hidden { display: none !important; }
+  @media (prefers-color-scheme: dark) { :root { --text:#eef1f5; --muted:#b4bcc7; --line:#262b32; --bad:#ff7b70; --ok:#5fd08f; } html, body { background:#0f1114; } .art, .steps b { background:#12303d !important; color:#9fd6ee; } .art svg rect, .art svg path { stroke:#9fd6ee; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">CLY<i>P</i></div>
+  <div class="art" aria-hidden="true"><svg width="44" height="44" viewBox="0 0 44 44"><rect x="12" y="4" width="20" height="36" rx="5" fill="none" stroke="#17607f" stroke-width="3"/><path d="M19 34h6" stroke="#17607f" stroke-width="3" stroke-linecap="round"/></svg></div>
+
+  <section id="withCode" class="hidden">
+    <h1 data-t="Connect this phone to your Mac">Connect this phone to your Mac</h1>
+    <p data-t="Your Mac does the editing. This phone controls it from anywhere.">Your Mac does the editing. This phone controls it from anywhere.</p>
+    <div class="sp"></div>
+    <button id="go" type="button" data-t="Connect">Connect</button>
+    <div id="msg" class="msg" role="status"></div>
+  </section>
+
+  <section id="noCode" class="hidden">
+    <h1 data-t="This phone isn't connected yet">This phone isn't connected yet</h1>
+    <ol class="steps">
+      <li><b>1</b><span data-t="On your Mac, open Clyp and go to Phone.">On your Mac, open Clyp and go to Phone.</span></li>
+      <li><b>2</b><span data-t="Press Connect a phone.">Press Connect a phone.</span></li>
+      <li><b>3</b><span data-t="Scan the code with this phone's camera.">Scan the code with this phone's camera.</span></li>
+    </ol>
+    <div class="sp"></div>
+  </section>
+
+  <button id="lang" class="lang" type="button">မြန်မာ</button>
+</main>
+<script>
+(function () {
+  "use strict";
+  // Myanmar lines: written with the /burmese skill and gated with its check.py (see i18n/zz-remote.json)
+  var MY = window.CLYP_MY || {};
+  var lang = "en"; try { lang = localStorage.getItem("aurai-lang") === "my" ? "my" : "en"; } catch (e) {}
+  function t(s) { return lang === "my" && MY[s] ? MY[s] : s; }
+  function paint() {
+    document.documentElement.lang = lang === "my" ? "my" : "en";
+    [].forEach.call(document.querySelectorAll("[data-t]"), function (el) { el.textContent = t(el.getAttribute("data-t")); });
+    document.getElementById("lang").textContent = lang === "my" ? "English" : "မြန်မာ";
+  }
+  document.getElementById("lang").onclick = function () { lang = lang === "my" ? "en" : "my"; try { localStorage.setItem("aurai-lang", lang); } catch (e) {} paint(); };
+
+  var code = (location.hash || "").slice(1);
+  if (code) history.replaceState(null, "", "/pair");            // the code leaves the address bar (and history) at once
+  document.getElementById(code ? "withCode" : "noCode").classList.remove("hidden");
+  paint();
+  var go = document.getElementById("go"), msg = document.getElementById("msg");
+  go.onclick = function () {
+    go.disabled = true; msg.className = "msg"; msg.textContent = "";
+    fetch("/remote/pair", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code: code }), credentials: "same-origin" })
+      .then(function (r) { return r.json().then(function (b) { return { ok: r.ok, b: b }; }); })
+      .then(function (x) {
+        if (!x.ok) throw new Error(x.b && x.b.error || "Couldn't connect");
+        msg.className = "msg ok"; msg.textContent = t("Connected. Opening Clyp…");
+        setTimeout(function () { location.replace("/"); }, 600);
+      })
+      .catch(function (e) { go.disabled = false; msg.className = "msg bad"; msg.textContent = t(e.message === "Failed to fetch" ? "Your Mac didn't answer. Check it's awake and try again." : e.message); });
+  };
+})();
+</script>
+</body>
+</html>

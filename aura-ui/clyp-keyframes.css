@@ -1,0 +1,81 @@
+/* Clyp: the two Keyframes templates (clyp-keyframes.js). Built on Clyp's own classes (.wrap, h1 em, .scard, .banner, .btn);
+   this only adds what those don't have. Undo: remove this line and clyp-keyframes.js from index.html. */
+.kfCard{cursor:pointer}
+.kfCard .art{background-color:#111;background-size:cover;background-position:center top}
+.kfCard .kfBadge{background:var(--accent,#82c8e5);color:var(--onAccent,#0b2230)}
+.kfHi{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--accentBg,#eef7fb);color:var(--accent,#2a8fbf);font-size:15px;margin-right:10px;vertical-align:-4px}
+.kfWrap .sub{max-width:640px}
+.kfActs{display:flex;gap:10px;margin:18px 0}
+.kfWait{margin-top:16px}
+.kfSpin{width:16px;height:16px;border-radius:50%;border:2px solid var(--line,#e7e9ed);border-top-color:var(--accent,#2a8fbf);animation:kfSpin .9s linear infinite;flex:0 0 auto}
+@keyframes kfSpin{to{transform:rotate(360deg)}}
+.kfDone{margin-top:16px}
+.kfOk{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--green,#188049);color:#fff;flex:0 0 auto}
+.kfDoc{margin:14px 0;border:1px solid var(--line,#e7e9ed);border-radius:12px;background:var(--bg,#fff)}
+.kfDoc summary{cursor:pointer;padding:12px 16px;font-weight:600;text-transform:capitalize}
+.kfPre{white-space:pre-wrap;word-break:break-word;margin:0;padding:0 16px 16px;font:inherit;font-size:14px;line-height:1.55;max-height:420px;overflow:auto;color:var(--text,#111318)}
+.kfSide .kfPre{padding:12px 14px;border:1px solid var(--line,#e7e9ed);border-radius:10px;max-height:260px}
+.kfNote{display:flex;flex-direction:column;gap:8px;margin:18px 0;max-width:640px}
+.kfNote textarea{width:100%;box-sizing:border-box;border:1px solid var(--line,#e7e9ed);border-radius:10px;padding:10px 12px;font:inherit;font-size:14px;resize:vertical;background:var(--bg,#fff);color:var(--text,#111318)}
+.kfNote .btn{align-self:flex-start}
+.kfVars{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px;margin:18px 0}
+.kfVar{margin:0;display:flex;flex-direction:column;gap:10px;padding:8px 8px 12px;border:1px solid var(--line,#e7e9ed);border-radius:14px;background:var(--bg,#fff);transition:border-color .15s,box-shadow .15s}
+.kfVar:hover{box-shadow:0 6px 18px rgba(16,24,40,.08)}
+.kfVar.rec,.kfVar.on{border-color:var(--accent,#2a8fbf);box-shadow:0 0 0 2px var(--accentLine,rgba(42,143,191,.2))}
+.kfMedia{position:relative;aspect-ratio:9/16;border-radius:10px;overflow:hidden;background:#000}
+.kfMedia video{width:100%;height:100%;object-fit:cover;display:block}
+.kfMedia .badge{position:absolute;top:8px;left:8px}
+.kfMedia .kfOk{position:absolute;top:8px;right:8px}
+.kfVar figcaption{display:flex;flex-direction:column;gap:3px;padding:0 4px;font-size:14px;line-height:1.35}
+.kfVar figcaption span{font-size:12.5px;color:var(--muted,#6b7280)}
+.kfVar .btn{margin:auto 4px 0;justify-content:center}
+.kfVideo{display:flex;gap:24px;align-items:flex-start;margin:18px 0;flex-wrap:wrap}
+.kfVideo video{height:min(70vh,640px);aspect-ratio:9/16;max-width:100%;background:#000;border-radius:14px}
+.kfSide{flex:1;min-width:240px;max-width:420px;display:flex;flex-direction:column;gap:10px}
+.kfSide h3{margin:0}
+.kfSide .btn{align-self:flex-start}
+.kfFoot{margin-top:34px}
+@media(max-width:600px){.kfVars{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.kfVideo video{height:auto;width:100%}}
+/* the percent bar and Claude's live notes (top of every Keyframes step page) */
+.kfProg{margin:0 0 14px;padding:14px 16px;border:1px solid var(--line,#e7e9ed);border-radius:14px;background:var(--bg,#fff)}
+.kfProgHead{display:flex;align-items:center;gap:12px;min-width:0}
+.kfPct{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums;min-width:52px;color:var(--text,#111318)}
+.kfNow{display:flex;align-items:center;gap:8px;min-width:0;flex:1;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kfNow .kfSpin{width:13px;height:13px}
+.kfLang{flex:0 0 auto;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--accentBg,#eef7fb);color:var(--accent,#2a8fbf)}
+.kfBar{height:8px;margin-top:10px;border-radius:999px;background:var(--line,#e7e9ed);overflow:hidden}
+.kfBar i{display:block;height:100%;border-radius:999px;background:var(--accent,#2a8fbf);transition:width .6s ease}
+.kfNotes{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:4px}
+.kfNotes li{font-size:13px;color:var(--muted,#6b7280);padding-left:16px;position:relative}
+.kfNotes li::before{content:"";position:absolute;left:4px;top:.6em;width:5px;height:5px;border-radius:50%;background:var(--line2,#cfd4da)}
+.kfVoiceRow{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;margin:0 0 6px}
+.kfVoiceRow:empty{display:none}
+/* when the work last changed, under the bar (2026-12-03) */
+.kfLive{margin:8px 0 0;font-size:12.5px;font-weight:600;color:var(--muted,#6b7280)}
+.kfLive.warn{color:#b45309}
+.kfLive.turn{color:var(--ok,#15803d)}
+
+/* Claude's question for the creator (scripts/clyp-ask.mjs, 2026-12-15): what it couldn't do, a reply and files to attach */
+.kfAsk{margin:0 0 14px;padding:16px 18px;border:1px solid var(--selEdge);background:var(--selBg);display:flex;flex-direction:column;gap:10px}
+.kfAskHead{display:flex;align-items:center;gap:8px;font-size:15px}
+.kfAskDot{width:9px;height:9px;border-radius:50%;background:var(--accent,#e0a100);box-shadow:0 0 0 4px rgba(224,161,0,.18)}
+.kfAskText{margin:0;font-size:14px;line-height:1.6;white-space:pre-wrap}
+.kfAsk textarea{width:100%;resize:vertical;min-height:64px}
+.kfAskFiles{display:flex;flex-wrap:wrap;gap:6px}
+.kfAskFiles:empty{display:none}
+.kfAskFile{display:inline-flex;align-items:center;gap:6px;padding:3px 6px 3px 10px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;background:var(--bg)}
+.kfAskFile button{border:0;background:none;color:var(--dim);cursor:pointer;font-size:12px}
+.kfAskActs{display:flex;gap:8px;justify-content:flex-end;align-items:center}
+.kfAskActs label.btn{cursor:pointer}
+/* your clean cut on the Transcript step (own voice, 2026-12-15) */
+.kfCut{display:flex;align-items:center;gap:12px;margin:12px 0 4px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.kfCut b{font-size:13.5px;white-space:nowrap} .kfCut audio{flex:1;min-width:0;height:36px}
+/* the Rough cut editor on Full Visual's Transcript step (own voice, 2026-12-15) */
+.kfRough{display:block;width:100%;height:min(860px,calc(100vh - 140px));margin:12px 0 4px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+html.embedCut #rail,html.embedCut #top,html.embedCut #stages,html.embedCut #frBar{display:none!important}
+html.embedCut .appcol{margin-left:0!important}
+/* the transcript you can fix, on Full Visual's Transcript step (2026-12-15) */
+.kfTxEdit{margin:12px 0 4px;padding:14px 16px}
+.kfTxHead{display:flex;flex-direction:column;gap:2px;margin-bottom:8px}
+.kfTxArea{width:100%;box-sizing:border-box;min-height:220px;resize:vertical;padding:12px;border:1px solid var(--line);border-radius:10px;font:15px/1.8 inherit;font-family:inherit;background:var(--bg);color:inherit}
+.kfTxEdit .kfActs{margin-top:8px}

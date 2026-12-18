@@ -1,0 +1,8 @@
+# Python packages for Clyp's scripts. studio_check.py --fix installs them into the Studio's own Python
+# ($STUDIO_HOME/.venv, default ~/edit-studio/.venv), never into the system's.
+numpy
+soundfile
+pillow
+requests
+# Apple's Python 3.9 is built with LibreSSL: urllib3 2 (pulled in by requests) prints a NotOpenSSLWarning on every use there
+urllib3<2; python_version < "3.10"

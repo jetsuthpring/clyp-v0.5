@@ -1,0 +1,32 @@
+{
+ "_why": "the owner 2026-11-09: keep these people in mind when a line needs a PEOPLE example in the online-business space. Mix them in only when it helps (not every time). e.g. 'still posting content' -> one of them filming or recording, better than a bare camera. Never a close-up microphone picture instead.",
+ "_how": "In the meaning brief put the person in `named` and the action in `show` ('MrBeast filming a video on set'). Prefer a photo of them DOING what the line says (filming, on stage, speaking to a crowd, at work), real and candid, in the owner's look; never a logo, a thumbnail screenshot or a meme. Keep picks in library/images as people-<slug>-<what>.jpg with a SOURCES.md line and a meanings/people.json entry.",
+ "groups": {
+  "tech": "Tech & internet pioneers",
+  "info": "Info-business & scaling strategists",
+  "marketing": "Digital marketing & audience building",
+  "creators": "Creators & attention economies"
+ },
+ "people": [
+  {"name": "Jeff Bezos", "group": "tech", "known_for": "founded Amazon; modern e-commerce and cloud computing", "good_for": ["building a giant company", "e-commerce", "long-term thinking", "the biggest names"]},
+  {"name": "Mark Zuckerberg", "group": "tech", "known_for": "co-founder and CEO of Meta", "good_for": ["social media", "platforms", "the algorithm", "the biggest names"]},
+  {"name": "Elon Musk", "group": "tech", "known_for": "owns X; leads high-tech ventures", "good_for": ["posting on X", "the biggest names", "personal brand of a founder", "bold moves"]},
+  {"name": "Jimmy Wales", "group": "tech", "known_for": "co-founded Wikipedia", "good_for": ["free information", "community-built knowledge"]},
+  {"name": "Tobias Lütke", "group": "tech", "known_for": "CEO and co-founder of Shopify", "good_for": ["online stores", "selling online", "ecommerce tools"]},
+  {"name": "Alex Hormozi", "group": "info", "known_for": "Acquisition.com; business monetisation and scaling", "good_for": ["offers", "scaling a business", "posting content daily", "the biggest names in business content"]},
+  {"name": "Russell Brunson", "group": "info", "known_for": "co-founded ClickFunnels; sales funnels", "good_for": ["funnels", "selling online", "info products"]},
+  {"name": "Grant Cardone", "group": "info", "known_for": "real estate; the 10X movement; sales training", "good_for": ["hustle", "aggressive sales", "going all in"]},
+  {"name": "Tai Lopez", "group": "info", "known_for": "early viral YouTube info-marketing; buys legacy retail brands", "good_for": ["YouTube ads", "info marketing", "buying brands"]},
+  {"name": "Sam Ovens", "group": "info", "known_for": "Consulting.com and Skool", "good_for": ["online communities", "courses", "consulting"]},
+  {"name": "Gary Vaynerchuk", "group": "marketing", "known_for": "VaynerMedia; digital marketing and content strategy", "good_for": ["posting content everywhere", "personal brand", "document don't create", "attention"]},
+  {"name": "Tim Ferriss", "group": "marketing", "known_for": "The 4-Hour Workweek; lifestyle design", "good_for": ["working less", "passive income", "podcasting"]},
+  {"name": "Neil Patel", "group": "marketing", "known_for": "NP Digital; SEO", "good_for": ["SEO", "search traffic", "marketing data"]},
+  {"name": "Seth Godin", "group": "marketing", "known_for": "permission marketing; author and blogger", "good_for": ["marketing ideas", "standing out", "writing every day"]},
+  {"name": "Pat Flynn", "group": "marketing", "known_for": "Smart Passive Income; affiliate marketing and digital products", "good_for": ["affiliate income", "digital products", "transparency"]},
+  {"name": "MrBeast", "aka": "Jimmy Donaldson", "group": "creators", "known_for": "the internet's largest solo creator; turned attention into product brands", "good_for": ["posting content", "filming videos", "personal brand into products", "the biggest name in the game"]},
+  {"name": "Iman Gadzhi", "group": "creators", "known_for": "agency owner and creator; the SMMA info-product model", "good_for": ["agencies", "young entrepreneurs", "making money online"]},
+  {"name": "Ali Abdaal", "group": "creators", "known_for": "doctor turned productivity creator; courses", "good_for": ["filming yourself", "YouTube as a business", "productivity", "starting as a creator"]},
+  {"name": "Marie Forleo", "group": "creators", "known_for": "B-School; online business skills", "good_for": ["teaching online", "courses", "women in business"]},
+  {"name": "Amy Porterfield", "group": "creators", "known_for": "digital course strategist; email lists and launches", "good_for": ["email lists", "course launches"]}
+ ]
+}

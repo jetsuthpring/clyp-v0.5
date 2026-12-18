@@ -1,0 +1,304 @@
+{
+ "id": "real-room-popups",
+ "name": "Real Room Pop-ups",
+ "line": "Your own room, full frame. Pop-ups float behind your head, and the camera punches in on your key words.",
+ "feel": "Real, direct, punchy",
+ "for": [
+  "Business, money and AI creators",
+  "Anyone who films in their own room"
+ ],
+ "source": "Course Creator 360 talking-head reels (research/cc360-reelskit-study.md: h03, Lead Magnet Blueprint)",
+ "world": {
+  "bg": "radial-gradient(120% 80% at 30% 18%, #6d5646 0%, #2f2722 55%, #161210 100%)",
+  "room": "radial-gradient(120% 80% at 30% 18%, #6d5646 0%, #2f2722 55%, #161210 100%)",
+  "card": "#141416",
+  "glass": "rgba(20,20,22,.72)",
+  "text": "#ffffff",
+  "muted": "rgba(255,255,255,.62)",
+  "line": "rgba(255,255,255,.16)",
+  "radius": 28,
+  "shadow": "0 30px 70px rgba(0,0,0,.55)",
+  "accent": "brand",
+  "highlight": "#ffd43b"
+ },
+ "captions": {
+  "en": {
+   "chunk": "1 word at a time (2 only for a name like 'Claude Code')",
+   "font": "Geist",
+   "weight": 800,
+   "size": 96,
+   "case": "as said",
+   "color": "#ffffff",
+   "shadow": "0 8px 28px rgba(0,0,0,.55)",
+   "plate": "none",
+   "y": 1480,
+   "anim": "pop 0.12 s, no exit animation (hard swap)"
+  },
+  "my": {
+   "chunk": "a phrase: split at ။ ၊ and the final particles; at most 22 characters a line, 2 lines, held at least 1.2 s",
+   "font": "the Burmese font picked on New edit, else Noto Sans Myanmar",
+   "weight": 700,
+   "size": 68,
+   "color": "#ffffff",
+   "shadow": "0 8px 28px rgba(0,0,0,.55)",
+   "plate": "none",
+   "y": 1450,
+   "anim": "fade-up 0.15 s"
+  },
+  "keyword": "About 6 key words a minute in the highlight colour (a number, a name, the turn of the line): '$25 million', 'funnel'. Burmese: one key phrase per line at most.",
+  "keyBox": "Once or twice a reel, the single biggest word sits in a keyword box (layout keyword + piece keyword-box): highlight-coloured outline, blurred room behind."
+ },
+ "punch": {
+  "style": "hard-stack",
+  "scales": [
+   1.16,
+   1.3,
+   1.45
+  ],
+  "cap1080": 1.2,
+  "origin": "the eyes (transform-origin on the eye line, the eyes stay on the same spot across every punch)",
+  "on": "Stack HARD, held punch-ins on the stressed words of the line that matters (measured on CC360: 'not / touch / at all' 1.16 → 1.30 → 1.45; 'Claude / Code' 1.20 → 1.38). Back to 1.0 on the next hard cut. 2 to 4 stacks a minute.",
+  "push": {
+   "scale": [
+    1.1,
+    1.12
+   ],
+   "seconds": [
+    1,
+    2
+   ],
+   "on": "a calm emphasis line; a SEPARATE slow camera.ts move, never mixed into a punch"
+  },
+  "burmese": "Stack the punches on the sentence-final phrase (…ပါ။ …တယ်။), never inside a word or a particle."
+ },
+ "layouts": [
+  {
+   "id": "full-face",
+   "share": 0.35,
+   "use": "the hook's first second, feelings, promises, story beats; punches carry the energy"
+  },
+  {
+   "id": "behind-head",
+   "share": 0.2,
+   "use": "the big claim or number: pop-ups float BEHIND the cut-out head (big-word, counter, title, growth)"
+  },
+  {
+   "id": "hook-top",
+   "share": 0.05,
+   "use": "the first 0–2.5 s, the promise in a box above the head"
+  },
+  {
+   "id": "stage",
+   "share": 0.15,
+   "use": "a full-screen dark UI page, speaker off, red box or arrow on the thing that matters (notifications, terminal, document, chat); under 3 s"
+  },
+  {
+   "id": "thing-above",
+   "share": 0.1,
+   "use": "real artefacts above the head: their own reel or YouTube thumbnails with views, an app window, a comment thread"
+  },
+  {
+   "id": "keyword",
+   "share": 0.1,
+   "use": "the one word the line hangs on"
+  },
+  {
+   "id": "three-above",
+   "share": 0.05,
+   "use": "two or three things named in one breath"
+  }
+ ],
+ "pieces": [
+  "hook-box",
+  "big-word",
+  "counter",
+  "reel-cards",
+  "notifications",
+  "comments",
+  "terminal",
+  "document",
+  "keyword-box",
+  "pictures",
+  "growth"
+ ],
+ "motion": {
+  "curve": "expo-out, cubic-bezier(.16, 1, .3, 1)",
+  "changeEvery": [
+   2,
+   3
+  ],
+  "weights": {
+   "heavy": "full-screen UI pages: slide in 0.35 s, settle, no bounce",
+   "card": "pop-ups: scale 0.86 → 1.0 in 0.22 s with a small overshoot (1.04), settle",
+   "label": "caption words and the keyword box: 0.12 s pop, no bounce"
+  },
+  "rules": [
+   "Pop-ups never cover the face; they sit in the top third or behind the cut-out head.",
+   "The camera does not move while a pop-up builds; punches land between builds.",
+   "Real artefacts over drawn icons: the creator's own posts, thumbnails, app screens."
+  ]
+ },
+ "grade": {
+  "look": "natural, clean, a touch warm; skin first",
+  "ffmpeg": "eq=contrast=1.04:saturation=1.03,colortemperature=temperature=6200"
+ },
+ "sound": {
+  "bed": "light, modern beat under the voice, ducked about 6 dB more on every graphic",
+  "sfx": "one quiet UI tick or click when a pop-up LANDS and a soft hit on a keyword box; never on a punch-in or a camera move; no whoosh, riser or downlifter (the owner's rule)"
+ },
+ "burmese": "The easiest vibe for Myanmar creators: their own room stays the star. Phrase captions (never word by word), one highlighted key phrase per line, punches on the sentence-final phrase. UI inside pop-ups can stay English.",
+ "formats": [
+  "brand-a/classic-talking-head",
+  "yourbrand/classic-talking-head",
+  "brand-a/talking-head-x-picture",
+  "brand-a/yapping",
+  "kit/yap-and-show",
+  "kit/business-reels",
+  "kit/depth-ui"
+ ],
+ "demo": [
+  {
+   "layout": "full-face",
+   "caption": "Not",
+   "key": "Not",
+   "punch": [
+    {
+     "at": 0.55,
+     "scale": 1.16
+    },
+    {
+     "at": 1.1,
+     "scale": 1.3
+    },
+    {
+     "at": 1.65,
+     "scale": 1.45
+    }
+   ],
+   "captions": [
+    [
+     0,
+     "Not"
+    ],
+    [
+     0.55,
+     "touch"
+    ],
+    [
+     1.1,
+     "it"
+    ],
+    [
+     1.65,
+     "at all"
+    ]
+   ],
+   "L": 2.4,
+   "who": 3,
+   "captions_my": [
+    [
+     0,
+     "ဘာမှ"
+    ],
+    [
+     0.55,
+     "မထိ"
+    ],
+    [
+     1.1,
+     "ပါနဲ့"
+    ],
+    [
+     1.65,
+     "လုံးဝ"
+    ]
+   ],
+   "key_my": "ဘာမှ"
+  },
+  {
+   "layout": "behind-head",
+   "piece": "big-word",
+   "fill": {
+    "words": [
+     "$25",
+     "MILLION"
+    ],
+    "accent": "MILLION"
+   },
+   "captions": [
+    [
+     0.2,
+     "from one"
+    ],
+    [
+     0.9,
+     "funnel"
+    ]
+   ],
+   "key": "funnel",
+   "L": 2.6,
+   "who": 3,
+   "fill_my": {
+    "words": [
+     "ဒေါ်လာ ၂၅",
+     "သန်း"
+    ],
+    "accent": "သန်း"
+   },
+   "captions_my": [
+    [
+     0.2,
+     "funnel တစ်ခုတည်း"
+    ],
+    [
+     0.9,
+     "ကနေ"
+    ]
+   ],
+   "key_my": "funnel"
+  },
+  {
+   "layout": "stage",
+   "piece": "notifications",
+   "fill": {
+    "items": [
+     {
+      "app": "Calendly",
+      "text": "Call booked"
+     },
+     {
+      "app": "Instagram",
+      "text": "New DM"
+     },
+     {
+      "app": "Stripe",
+      "text": "$1,500 paid"
+     }
+    ]
+   },
+   "captions": [
+    [
+     0.3,
+     "every day"
+    ]
+   ],
+   "L": 2.6,
+   "captions_my": [
+    [
+     0.3,
+     "နေ့တိုင်း"
+    ]
+   ]
+  },
+  {
+   "layout": "keyword",
+   "piece": "keyword-box",
+   "fill": {
+    "word": "FUNNEL"
+   },
+   "L": 2.0,
+   "who": 3
+  }
+ ],
+ "plain": "Your real room, full frame: big white one-word captions with a yellow key word, pop-ups behind your head and hard punch-ins that stack on the words that matter."
+}

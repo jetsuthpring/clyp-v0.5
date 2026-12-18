@@ -1,0 +1,1822 @@
+{
+ "version": 1,
+ "styles": [
+  {
+   "id": "business-short-form-reels",
+   "wideFootage": true,
+   "aliases": [],
+   "name": "UI Talking Head",
+   "kind": "reel",
+   "voice": "level",
+   "blurb": "Full screen, split screen and full-screen animation in rotation, with a text hook, step labels and real interfaces.",
+   "layouts": [
+    "full",
+    "split",
+    "anim"
+   ],
+   "caption": "one-word",
+   "hook": "white-block",
+   "cues": "business advice to camera; steps, frameworks, numbers, tools",
+   "lends": {
+    "graphics": "Liquid Glass pills, real Instagram notifications and Google Docs windows",
+    "layout": "full screen / split screen / full-screen animation in rotation",
+    "hook": "the accent-block text hook",
+    "sound": "quiet sound effects on every switch, optional music"
+   },
+   "matte": true,
+   "tags": [
+    "advice",
+    "steps",
+    "numbers",
+    "tools"
+   ],
+   "settings": [
+    {
+     "id": "agendaBox",
+     "label": "Agenda box for steps",
+     "type": "toggle",
+     "default": true,
+     "hint": "A small checklist at the top while you list parts or steps",
+     "to": "K.agenda([(lead, label, t_active), ...], t_in, t_out) in build.py: on = call it while a named framework, 'two ways' or 'three steps' is walked through; off = never call it"
+    },
+    {
+     "id": "pillsOnYou",
+     "label": "Text pills under the caption",
+     "type": "seg",
+     "options": [
+      {
+       "id": "two",
+       "name": "Up to 2"
+      },
+      {
+       "id": "three",
+       "name": "Up to 3"
+      }
+     ],
+     "default": "three",
+     "to": "Number of items passed to K.lps(pre, out, items) in a creator full-screen block: two = at most 2 items, three = at most 3 (the kit maximum)"
+    },
+    {
+     "id": "openingGraphic",
+     "label": "Opening graphic",
+     "type": "seg",
+     "options": [
+      {
+       "id": "best",
+       "name": "Best fit for the video"
+      },
+      {
+       "id": "carousel",
+       "name": "Carousel of reel covers"
+      }
+     ],
+     "default": "best",
+     "to": "best = Claude designs whatever opening graphic suits the topic; carousel = open with K.carousel(ids, dur=3.2, fade=2.9) circling the creator"
+    }
+   ],
+   "pace": [
+    "graphics",
+    "cuts"
+   ],
+   "paceNote": "Blocks of about 3 to 5 s (a full-screen animation about 3 s, 5 s at most; you on full screen about 7 s at most, never without a graphic). Less = 5 to 7 s blocks that follow only the big cuts; more = about 3 s blocks. Graphics = how many blocks carry an animation or pills. Cuts = block length.",
+   "sfxCues": "a soft whoosh on each animation coming in, plus small accents (K.ac and the scene helpers, mixed by mix.py)"
+  }
+ ],
+ "captionStyles": [
+  {
+   "id": "one-word",
+   "name": "One word",
+   "sample": "ONE",
+   "css": "font-weight:800;font-size:46px;letter-spacing:-.02em;text-transform:uppercase",
+   "words": 1,
+   "lines": 1
+  },
+  {
+   "id": "plain",
+   "name": "Plain words",
+   "sample": "keep it simple",
+   "css": "font-weight:700;font-size:30px",
+   "words": 3,
+   "lines": 1
+  },
+  {
+   "id": "karaoke",
+   "name": "Full line, word lit",
+   "sample": "the <b>whole</b> line",
+   "css": "font-weight:800;font-size:30px",
+   "words": 6,
+   "lines": 2
+  },
+  {
+   "id": "serif-emphasis",
+   "name": "Serif emphasis",
+   "sample": "this is the <i>key</i>",
+   "css": "font-weight:700;font-size:30px",
+   "words": 4,
+   "lines": 1
+  },
+  {
+   "id": "fitted-stack",
+   "name": "Fit-to-frame",
+   "sample": "<b>BIG</b> idea",
+   "css": "font-weight:900;font-size:40px;text-transform:uppercase;line-height:.95",
+   "words": 7,
+   "lines": 3
+  },
+  {
+   "id": "bold-stack",
+   "name": "Bold stack",
+   "sample": "the <b>key</b> word",
+   "css": "",
+   "words": 6,
+   "lines": 3,
+   "blurb": "One font in a centred stack of up to three lines. The word you stress goes bold and bigger, the rest stay medium, and the words rise in one at a time as you say them.",
+   "anim": "words"
+  },
+  {
+   "id": "boxed",
+   "name": "Boxed",
+   "sample": "in a box",
+   "css": "font-weight:700;font-size:28px",
+   "words": 3,
+   "lines": 1
+  },
+  {
+   "id": "chest-small",
+   "name": "Small on chest",
+   "sample": "small words",
+   "css": "font-weight:700;font-size:22px",
+   "words": 2,
+   "lines": 1
+  },
+  {
+   "id": "signature",
+   "name": "Signature echo",
+   "sample": "BIG",
+   "css": "",
+   "words": 3,
+   "lines": 1,
+   "blurb": "Plain captions, and on the words you stress (one word, or a phrase of three at most) a big signature moment: the word repeated three times, layered, fading up one after another."
+  },
+  {
+   "id": "outline",
+   "name": "Outline (TikTok)",
+   "sample": "no dead space",
+   "css": "",
+   "words": 8,
+   "lines": 2,
+   "blurb": "Small white words with a thin black outline, two lines of 2-5 words: the TikTok look."
+  },
+  {
+   "id": "highlight",
+   "name": "Highlight box",
+   "sample": "the <b>key</b> word",
+   "css": "",
+   "words": 3,
+   "lines": 1,
+   "blurb": "Bold words with the stressed word on a rounded box in your accent colour, dark text on it: the CapCut / Hormozi highlight."
+  },
+  {
+   "id": "bold-caps",
+   "name": "Bold caps",
+   "sample": "STOP DOING THIS",
+   "css": "",
+   "words": 3,
+   "lines": 1,
+   "blurb": "Heavy capitals with a thin black outline, 2-3 words at a time, the stressed word in your accent colour. Loud and easy to read on mute."
+  },
+  {
+   "id": "minimal",
+   "name": "Minimal lowercase",
+   "sample": "just say it",
+   "css": "",
+   "words": 4,
+   "lines": 1,
+   "blurb": "Small lowercase words, medium weight, a soft shadow: quiet captions for calm or aesthetic videos. One line."
+  },
+  {
+   "id": "neon",
+   "name": "Neon glow",
+   "sample": "glow",
+   "css": "",
+   "words": 3,
+   "lines": 1,
+   "blurb": "White words with a soft glow in your accent colour; the stressed word glows brighter."
+  },
+  {
+   "id": "hard-shadow",
+   "name": "Hard shadow",
+   "sample": "pop out",
+   "css": "",
+   "words": 3,
+   "lines": 1,
+   "blurb": "Heavy white words with a solid offset shadow in your accent colour, like a sticker. The stressed word turns accent with a black shadow."
+  },
+  {
+   "id": "underline",
+   "name": "Underline",
+   "sample": "the <u>one</u> thing",
+   "css": "",
+   "words": 4,
+   "lines": 1,
+   "blurb": "Clean bold words; the stressed word gets an accent underline that draws in under it."
+  },
+  {
+   "id": "ear-to-ear",
+   "name": "Wide-Line",
+   "sample": "left · right",
+   "css": "",
+   "words": 6,
+   "lines": 1,
+   "wide": true,
+   "blurb": "Words either side of the head at eye level, left then right, fading up one at a time. Horizontal (16:9) videos only: made by the Wide-Line Captions skill."
+  },
+  {
+   "id": "clone-box",
+   "name": "Clone boxes",
+   "sample": "in a box",
+   "css": "",
+   "words": 3,
+   "lines": 1,
+   "only": "clone",
+   "blurb": "2-4 words at a time in a square box on the speaker's chest: a white box on the plain side, your brand colour on the better side. Clone only."
+  },
+  {
+   "id": "column",
+   "name": "Philosophy column",
+   "sample": "we're &nbsp; just",
+   "css": "font-weight:500;font-size:30px;letter-spacing:-.05em;text-transform:lowercase",
+   "words": 12,
+   "lines": 4,
+   "blurb": "White lowercase words that build one at a time in a narrow justified column, then wipe at the end of the thought: the philosophy clip look. Beside your face on a horizontal video, under your chin on a vertical one. Made by the Philosophy Captions skill."
+  },
+  {
+   "id": "yellow",
+   "name": "Yellow phrase",
+   "sample": "some people",
+   "css": "font-weight:800;font-size:24px;color:#F2C744;text-transform:lowercase",
+   "words": 4,
+   "lines": 1,
+   "blurb": "One short phrase at a time in small golden-yellow rounded letters, low in the middle and never on your face. Made by the Yellow Captions skill."
+  },
+  {
+   "id": "none",
+   "name": "No captions",
+   "sample": "",
+   "css": ""
+  }
+ ],
+ "hookStyles": [
+  {
+   "id": "white-block",
+   "name": "White block"
+  },
+  {
+   "id": "block-accent",
+   "name": "Accent block"
+  },
+  {
+   "id": "glass-pill",
+   "name": "Glass pill"
+  },
+  {
+   "id": "serif-headline",
+   "name": "Serif headline"
+  },
+  {
+   "id": "stacked-caps",
+   "name": "Stacked caps"
+  },
+  {
+   "id": "lower-box",
+   "name": "Text box (TikTok)"
+  },
+  {
+   "id": "none",
+   "name": "No text hook"
+  }
+ ],
+ "hookVisuals": [
+  {
+   "id": "still",
+   "name": "Already there",
+   "blurb": "The pictures and the text are on screen from the very first frame. Nothing moves.",
+   "steps": [
+    "Pictures and text already on screen"
+   ],
+   "images": {
+    "where": "above",
+    "in": "none",
+    "at": 0,
+    "stagger": 0,
+    "dur": 0
+   },
+   "text": {
+    "where": "chin",
+    "in": "none",
+    "at": 0,
+    "dur": 0
+   }
+  },
+  {
+   "id": "text-fade",
+   "name": "Text fades in",
+   "blurb": "The pictures are already there and the text fades up over them.",
+   "steps": [
+    "Pictures already on screen",
+    "Text fades in"
+   ],
+   "images": {
+    "where": "above",
+    "in": "none",
+    "at": 0,
+    "stagger": 0,
+    "dur": 0
+   },
+   "text": {
+    "where": "chin",
+    "in": "fade",
+    "at": 0.5,
+    "dur": 0.7
+   }
+  },
+  {
+   "id": "images-ease",
+   "name": "Images ease in",
+   "blurb": "The text is there from the start and the pictures slide in one after another, easing to a stop.",
+   "steps": [
+    "Text already on screen",
+    "Pictures slide in"
+   ],
+   "images": {
+    "where": "above",
+    "in": "slide",
+    "at": 0.15,
+    "stagger": 0.2,
+    "dur": 0.8
+   },
+   "text": {
+    "where": "chin",
+    "in": "none",
+    "at": 0,
+    "dur": 0
+   }
+  },
+  {
+   "id": "images-then-text",
+   "name": "Images, then text",
+   "blurb": "The pictures ease in first, and the text only arrives once they've landed.",
+   "steps": [
+    "Pictures slide in",
+    "Then the text fades in"
+   ],
+   "images": {
+    "where": "above",
+    "in": "slide",
+    "at": 0.1,
+    "stagger": 0.18,
+    "dur": 0.8
+   },
+   "text": {
+    "where": "chin",
+    "in": "fade",
+    "at": 1.2,
+    "dur": 0.6
+   }
+  },
+  {
+   "id": "text-then-images",
+   "name": "Text, then images",
+   "blurb": "The words land first so they get read, then the pictures slide in above them.",
+   "steps": [
+    "Text fades in",
+    "Then the pictures slide in"
+   ],
+   "images": {
+    "where": "above",
+    "in": "slide",
+    "at": 0.9,
+    "stagger": 0.18,
+    "dur": 0.8
+   },
+   "text": {
+    "where": "chin",
+    "in": "fade",
+    "at": 0.1,
+    "dur": 0.5
+   }
+  },
+  {
+   "id": "behind-head",
+   "name": "Images behind your head",
+   "blurb": "The pictures spread out from behind your head, with you in front of them.",
+   "steps": [
+    "Pictures spread out behind your head",
+    "Text fades in below your chin"
+   ],
+   "behind": true,
+   "images": {
+    "where": "behind",
+    "in": "spread",
+    "at": 0.15,
+    "stagger": 0.15,
+    "dur": 0.9
+   },
+   "text": {
+    "where": "chin",
+    "in": "fade",
+    "at": 0.9,
+    "dur": 0.5
+   }
+  },
+  {
+   "id": "stack-split",
+   "name": "Text behind your head",
+   "blurb": "The first line sits big behind your head at the top, and the rest stacks up below your chin.",
+   "steps": [
+    "First line rises behind your head",
+    "The rest stacks below your chin"
+   ],
+   "behind": true,
+   "text": {
+    "where": "split",
+    "in": "stack",
+    "at": 0.1,
+    "stagger": 0.3,
+    "dur": 0.6
+   }
+  },
+  {
+   "id": "pile-up",
+   "name": "Images pile up",
+   "blurb": "The pictures drop in one at a time and land on top of each other.",
+   "steps": [
+    "Text already on screen",
+    "Pictures drop in and pile up"
+   ],
+   "images": {
+    "where": "pile",
+    "in": "drop",
+    "at": 0.15,
+    "stagger": 0.3,
+    "dur": 0.6
+   },
+   "text": {
+    "where": "chin",
+    "in": "none",
+    "at": 0,
+    "dur": 0
+   }
+  }
+ ],
+ "filters": [
+  {
+   "id": "none",
+   "name": "Original",
+   "css": "none",
+   "ffmpeg": ""
+  },
+  {
+   "id": "warm",
+   "name": "Warm",
+   "css": "sepia(.18) saturate(1.12) brightness(1.02)",
+   "ffmpeg": "colorbalance=rs=.06:gs=.02:bs=-.06:rm=.04:bm=-.04,eq=saturation=1.1"
+  },
+  {
+   "id": "cool",
+   "name": "Cool",
+   "css": "saturate(.95) hue-rotate(8deg) brightness(1.02)",
+   "ffmpeg": "colorbalance=rs=-.05:bs=.06:rm=-.03:bm=.04"
+  },
+  {
+   "id": "punch",
+   "name": "Punchy",
+   "css": "contrast(1.14) saturate(1.22)",
+   "ffmpeg": "eq=contrast=1.12:saturation=1.22"
+  },
+  {
+   "id": "film",
+   "name": "Film",
+   "css": "contrast(.92) saturate(.88) sepia(.12) brightness(1.03)",
+   "ffmpeg": "eq=contrast=.92:saturation=.88:gamma=1.03,colorbalance=rs=.03:bs=-.03,noise=alls=6:allf=t"
+  },
+  {
+   "id": "soft",
+   "name": "Soft",
+   "css": "contrast(.88) brightness(1.06) saturate(.92)",
+   "ffmpeg": "eq=contrast=.88:brightness=.03:saturation=.92"
+  },
+  {
+   "id": "mono",
+   "name": "Black & white",
+   "css": "grayscale(1) contrast(1.1)",
+   "ffmpeg": "hue=s=0,eq=contrast=1.1"
+  }
+ ],
+ "sfxModes": [
+  {
+   "id": "off",
+   "name": "Off"
+  },
+  {
+   "id": "key",
+   "name": "Key moments",
+   "hint": "the hook, layout switches and graphics landing"
+  },
+  {
+   "id": "captions",
+   "name": "Captions",
+   "hint": "a soft tick as each caption animates in"
+  },
+  {
+   "id": "all",
+   "name": "Everything",
+   "hint": "key moments and captions"
+  }
+ ],
+ "speeds": [
+  {
+   "id": "slow",
+   "name": "Keep pauses",
+   "hint": "natural pauses stay in",
+   "gap": 0.45,
+   "padOut": 0.16,
+   "padIn": 0.12,
+   "breath": 0
+  },
+  {
+   "id": "normal",
+   "name": "Short pauses",
+   "hint": "short pauses between sentences stay",
+   "gap": 0.25,
+   "padOut": 0.08,
+   "padIn": 0.06,
+   "breath": 0.35
+  },
+  {
+   "id": "fast",
+   "name": "Tight",
+   "hint": "the default: no gaps between sentences",
+   "gap": 0.12,
+   "padOut": 0.035,
+   "padIn": 0.025,
+   "breath": 0.18
+  },
+  {
+   "id": "fastest",
+   "name": "Tightest",
+   "hint": "every breath gone",
+   "gap": 0.06,
+   "padOut": 0.02,
+   "padIn": 0.015,
+   "breath": 0.12
+  }
+ ],
+ "layoutNames": {
+  "full": "Full screen",
+  "split": "Split screen",
+  "anim": "Full-screen animation"
+ },
+ "defaultPositions": {
+  "hook": {
+   "x": 0.5,
+   "y": 0.2
+  },
+  "full": {
+   "x": 0.5,
+   "y": 0.66
+  },
+  "split": {
+   "x": 0.5,
+   "y": 0.5
+  },
+  "anim": {
+   "x": 0.5,
+   "y": 0.8
+  }
+ },
+ "carouselStyles": [
+  {
+   "id": "video-caption-carousel",
+   "name": "Video stills + subtitles",
+   "blurb": "Two stills from the video per slide, your words as serif subtitles.",
+   "tags": [
+    "quotes",
+    "carousel"
+   ],
+   "say": "Make a video stills carousel from this video",
+   "cues": "a video with strong quotable lines"
+  },
+  {
+   "id": "interface-carousel",
+   "name": "Interface",
+   "blurb": "A real interface on every slide with a cursor tag; can animate.",
+   "tags": [
+    "tools",
+    "steps",
+    "carousel"
+   ],
+   "say": "Make an interface carousel from this script",
+   "cues": "tips about apps, tools and workflows, shown on real screens"
+  },
+  {
+   "id": "diagram-carousel",
+   "name": "Diagram",
+   "blurb": "Grainy dark slides, bold headline, one simple diagram each.",
+   "tags": [
+    "steps",
+    "explain",
+    "carousel"
+   ],
+   "say": "Make a diagram carousel from this script",
+   "cues": "a framework or idea that fits one simple diagram per slide"
+  },
+  {
+   "id": "photo-carousel",
+   "name": "Photo",
+   "blurb": "One photo of you as the template on every slide, a headline per slide.",
+   "tags": [
+    "advice",
+    "quotes",
+    "carousel"
+   ],
+   "say": "Make a photo carousel from this script",
+   "cues": "a few strong points and one good photo"
+  },
+  {
+   "id": "tweet-carousel",
+   "name": "Tweet cards",
+   "blurb": "Your lines as posts on X, text only: your picture, name, badge and handle, no graphics.",
+   "tags": [
+    "quotes",
+    "advice",
+    "carousel"
+   ],
+   "say": "Make a tweet carousel from this video",
+   "cues": "short punchy lines; a thread, a list of points or a video transcript"
+  }
+ ],
+ "storyTypes": [
+  {
+   "id": "lore",
+   "name": "Lore",
+   "blurb": "Your story or something you went through, tied back to your offer. 6 slides."
+  },
+  {
+   "id": "case-study",
+   "name": "Case study",
+   "blurb": "One result: where they started, what you did, where they are now. 5 slides."
+  },
+  {
+   "id": "shame",
+   "name": "Shame",
+   "blurb": "Call out bad advice or a common habit (never a person) so your way looks better. 5 slides."
+  },
+  {
+   "id": "launch",
+   "name": "Launch",
+   "blurb": "Something new or limited: what drops, when, and why you made it. 5 slides."
+  }
+ ],
+ "exports": [
+  {
+   "id": "mp4-1080",
+   "name": "MP4 1080p",
+   "hint": "ready to post",
+   "kind": "mp4"
+  },
+  {
+   "id": "mp4-4k",
+   "name": "MP4 4K",
+   "hint": "a 4K master",
+   "kind": "mp4"
+  },
+  {
+   "id": "premiere",
+   "name": "Premiere Pro",
+   "hint": "an editable timeline (XML) with your camera, B-roll, graphics layer and captions",
+   "kind": "editor",
+   "app": "Premiere Pro",
+   "open": "File > Import"
+  },
+  {
+   "id": "resolve",
+   "name": "DaVinci Resolve",
+   "hint": "an editable timeline (FCPXML) with your camera, B-roll, graphics layer and captions",
+   "kind": "editor",
+   "app": "DaVinci Resolve",
+   "open": "File > Import > Timeline"
+  },
+  {
+   "id": "capcut",
+   "name": "CapCut",
+   "hint": "the clean cut, a captions file and the graphics layer to drop in",
+   "kind": "editor",
+   "app": "CapCut",
+   "open": "import the files"
+  },
+  {
+   "id": "fcpx",
+   "name": "Final Cut Pro",
+   "hint": "an editable timeline (FCPXML) with your camera, B-roll, graphics layer and captions",
+   "kind": "editor",
+   "app": "Final Cut Pro",
+   "open": "File > Import > XML"
+  }
+ ],
+ "mixParts": {
+  "captions": "Captions",
+  "hook": "Text hook",
+  "graphics": "Graphics & animations",
+  "backgrounds": "Backgrounds",
+  "broll": "B-roll",
+  "layout": "Layout",
+  "sound": "Sound"
+ },
+ "mixConflicts": [
+  {
+   "styles": [
+    "depth-ui-reel",
+    "split-reel"
+   ],
+   "why": "UI Screens keeps you full frame the whole way, and Split Reel puts you in the top half. Pick one layout."
+  },
+  {
+   "styles": [
+    "depth-ui-reel",
+    "explainer-panel-reel"
+   ],
+   "parts": [
+    "layout"
+   ],
+   "why": "UI Screens stays full frame; the Panel Talk layout puts you above a panel. Borrow the panel's animations instead of its layout."
+  },
+  {
+   "styles": [
+    "depth-ui-reel",
+    "glass-explainer-reel"
+   ],
+   "parts": [
+    "layout"
+   ],
+   "why": "UI Screens stays full frame; Glass Effect's layout uses a bottom panel. Borrow its glass graphics instead."
+  },
+  {
+   "styles": [
+    "clone-versus-reel",
+    "split-reel"
+   ],
+   "why": "Clone needs the whole frame for both of you side by side."
+  },
+  {
+   "styles": [
+    "depth-ui-reel",
+    "cutout-backdrop-reel"
+   ],
+   "parts": [
+    "backgrounds"
+   ],
+   "why": "UI Screens's interfaces already sit behind your head; a full-screen backdrop would cover them. Use one or the other."
+  },
+  {
+   "styles": [
+    "depth-ui-reel",
+    "cutout-grid-reel"
+   ],
+   "parts": [
+    "backgrounds"
+   ],
+   "why": "UI Screens's interfaces already sit behind your head; the image grid would cover them. Use one or the other."
+  }
+ ],
+ "captionAnims": [
+  {
+   "id": "cut",
+   "name": "Hard cut",
+   "hint": "appears and disappears, no animation"
+  },
+  {
+   "id": "pop",
+   "name": "Pop",
+   "hint": "each caption pops in"
+  },
+  {
+   "id": "fade",
+   "name": "Fade",
+   "hint": "each caption fades in"
+  },
+  {
+   "id": "words",
+   "name": "Word by word",
+   "hint": "words fade in one at a time as you say them"
+  }
+ ],
+ "emphasisAnims": [
+  {
+   "id": "none",
+   "name": "None"
+  },
+  {
+   "id": "pop",
+   "name": "Pop"
+  },
+  {
+   "id": "fade",
+   "name": "Fade up"
+  },
+  {
+   "id": "flicker",
+   "name": "Flicker in"
+  },
+  {
+   "id": "glow",
+   "name": "Glow"
+  },
+  {
+   "id": "echo",
+   "name": "Signature echo"
+  }
+ ],
+ "zoomIntros": [
+  {
+   "id": "none",
+   "name": "None"
+  },
+  {
+   "id": "in",
+   "name": "Zoom in",
+   "hint": "starts on your shot and eases in about 30% around your eyes, which stay at the same height"
+  },
+  {
+   "id": "out",
+   "name": "Zoom out",
+   "hint": "starts about 30% in on your eyes and eases back out to your shot"
+  }
+ ],
+ "safeZones": {
+  "instagram": {
+   "name": "Instagram",
+   "areas": [
+    {
+     "label": "top bar",
+     "l": 0,
+     "t": 0,
+     "r": 1,
+     "b": 0.08
+    },
+    {
+     "label": "buttons",
+     "l": 0.86,
+     "t": 0.42,
+     "r": 1,
+     "b": 0.8
+    },
+    {
+     "label": "caption area",
+     "l": 0,
+     "t": 0.8,
+     "r": 1,
+     "b": 1
+    }
+   ]
+  },
+  "tiktok": {
+   "name": "TikTok",
+   "areas": [
+    {
+     "label": "top tabs",
+     "l": 0,
+     "t": 0,
+     "r": 1,
+     "b": 0.075
+    },
+    {
+     "label": "buttons",
+     "l": 0.86,
+     "t": 0.36,
+     "r": 1,
+     "b": 0.78
+    },
+    {
+     "label": "caption area",
+     "l": 0,
+     "t": 0.78,
+     "r": 1,
+     "b": 1
+    }
+   ]
+  },
+  "shorts": {
+   "name": "Shorts",
+   "areas": [
+    {
+     "label": "top bar",
+     "l": 0,
+     "t": 0,
+     "r": 1,
+     "b": 0.065
+    },
+    {
+     "label": "buttons",
+     "l": 0.85,
+     "t": 0.46,
+     "r": 1,
+     "b": 0.79
+    },
+    {
+     "label": "title area",
+     "l": 0,
+     "t": 0.79,
+     "r": 1,
+     "b": 1
+    }
+   ]
+  }
+ },
+ "moreSkills": [
+  {
+   "id": "photo-carousel",
+   "name": "Photo Carousel",
+   "kind": "carousel",
+   "blurb": "One photo of you as the template on every slide, a headline per slide.",
+   "cues": "a few strong points and one good photo",
+   "say": "Make a photo carousel from this script",
+   "tags": [
+    "advice",
+    "carousel",
+    "quotes"
+   ]
+  },
+  {
+   "id": "instagram-story-sequences",
+   "name": "Story Sequence",
+   "kind": "carousel",
+   "aliases": [
+    "story-sequences",
+    "client-story-sequences"
+   ],
+   "blurb": "5-6 Instagram story slides from your photos and video frames: lore, case study, shame or launch.",
+   "cues": "a launch, a client result or your backstory",
+   "say": "Make a story sequence about this",
+   "tags": [
+    "story",
+    "launch",
+    "carousel"
+   ]
+  },
+  {
+   "id": "lesson-doc-builder",
+   "name": "Lesson Document",
+   "kind": "long",
+   "wide": true,
+   "blurb": "The clean on-screen document you scroll while you record a YouTube lesson.",
+   "cues": "a script, outline or topic you will teach on camera",
+   "say": "Build the lesson document for this topic",
+   "tags": [
+    "document",
+    "teach"
+   ]
+  },
+  {
+   "id": "video-to-written-content",
+   "name": "Emails and Posts",
+   "kind": "tool",
+   "blurb": "One video becomes emails and community posts written in your voice.",
+   "cues": "any video with ideas worth writing up",
+   "say": "Turn this video into emails and posts",
+   "tags": [
+    "writing"
+   ]
+  },
+  {
+   "id": "personal-broll-library",
+   "name": "B-roll Library",
+   "kind": "tool",
+   "blurb": "Your B-roll indexed once, then found in plain English and matched to any script.",
+   "cues": "a folder of your own B-roll footage",
+   "say": "Index my B-roll folder",
+   "tags": [
+    "broll"
+   ]
+  }
+ ],
+ "comingSoon": [
+  {
+   "id": "raw-vs-edit",
+   "name": "Raw vs Edit",
+   "blurb": "Your raw clip and the finished edit stacked and in sync, or three edits of one clip with \"comment which one\".",
+   "cues": "showing off an edit; letting viewers vote"
+  },
+  {
+   "id": "slash-command",
+   "name": "Slash-Command Demo",
+   "blurb": "A prompt bar types a command, the result fills the screen. Repeat for every command, then \"comment for all of them\".",
+   "cues": "a list of prompts, commands or tools with before and after"
+  },
+  {
+   "id": "filmed-screen",
+   "name": "Filmed-Screen Walkthrough",
+   "blurb": "Lo-fi on purpose: your phone pointed at the screen, a finger on each step, plain captions, quick selfie cut-ins.",
+   "cues": "a quick how-to on a website or app"
+  },
+  {
+   "id": "teardown-react",
+   "name": "Teardown React",
+   "blurb": "A viral clip plays, pauses while you explain it from the corner, with circles and arrows on the freeze-frames.",
+   "cues": "breaking down why someone else's video worked"
+  },
+  {
+   "id": "iq-flashcards",
+   "name": "IQ Flashcards",
+   "blurb": "Hand-drawn flashcards swap every second under a \"Top 70% to Top 1%\" ladder. Made to be saved and rewatched.",
+   "cues": "a dozen terms or ideas from beginner to expert"
+  },
+  {
+   "id": "notes-system",
+   "name": "Notes-App System",
+   "blurb": "You, cut out over a notes page that scrolls one step at a time, ending on \"screenshot this\".",
+   "cues": "a system or acronym people will want to keep"
+  },
+  {
+   "id": "screen-canvas",
+   "name": "Screen-Canvas Tutorial",
+   "wide": true,
+   "blurb": "YouTube tutorial: the screen in a rounded window on your canvas, your camera as a card, a zoom on every click, level tags.",
+   "cues": "teaching software from a screen recording"
+  },
+  {
+   "id": "build-log",
+   "name": "Experiment Build-Log",
+   "wide": true,
+   "blurb": "YouTube \"I tried X for 30 days\": a DAY 4/30 chip, a live results counter, diary clips and a before/after reveal.",
+   "cues": "a challenge or experiment filmed over days"
+  }
+ ],
+ "tagNames": {
+  "advice": "Tips or advice to camera",
+  "steps": "Steps or a framework",
+  "tools": "Apps, software or screens",
+  "numbers": "Numbers and results",
+  "list": "A long list",
+  "rank": "Ranking things best to worst",
+  "buckets": "Sorting into two sides",
+  "chain": "One \"if this, then that\" chain repeated",
+  "story": "A personal story",
+  "images": "Ideas that need pictures",
+  "broll": "My own B-roll",
+  "calm": "Calm and cinematic",
+  "explain": "Explaining how something works",
+  "argument": "An argument with examples",
+  "teach": "A lesson to camera",
+  "document": "A document I scroll on screen",
+  "call": "A call, podcast or long video",
+  "two": "Two characters or two takes",
+  "trip": "Clips from a trip or a day",
+  "writing": "Words, not video",
+  "quotes": "Quotable lines",
+  "launch": "A launch or offer",
+  "growth": "Social platforms and growth",
+  "captions": "Just better captions",
+  "long": "Longer than 4 minutes",
+  "carousel": "Slides, not video"
+ },
+ "lookOptions": {
+  "text": {
+   "anim": [
+    {
+     "id": "type",
+     "name": "Types on",
+     "hint": "letters type on with a blinking cursor"
+    },
+    {
+     "id": "words",
+     "name": "Word by word",
+     "hint": "words fade up one at a time as you say them"
+    },
+    {
+     "id": "pop",
+     "name": "Pop",
+     "hint": "the line pops in"
+    },
+    {
+     "id": "cut",
+     "name": "Hard cut",
+     "hint": "appears and disappears, no animation"
+    },
+    {
+     "id": "fade",
+     "name": "Fade",
+     "hint": "the line fades up"
+    },
+    {
+     "id": "slide",
+     "name": "Slide up",
+     "hint": "the line slides up a little as it fades in"
+    }
+   ],
+   "bg": [
+    {
+     "id": "none",
+     "name": "No background",
+     "hint": "text straight on the video"
+    },
+    {
+     "id": "black",
+     "name": "Black card",
+     "hint": "white text on a black rounded card"
+    },
+    {
+     "id": "white",
+     "name": "White card",
+     "hint": "black text on a white rounded card"
+    },
+    {
+     "id": "blur",
+     "name": "Blurred glass",
+     "hint": "text on a frosted panel"
+    },
+    {
+     "id": "accent",
+     "name": "Your colour",
+     "hint": "on a rounded card in your brand colour"
+    }
+   ],
+   "pos": [
+    {
+     "id": "beside",
+     "name": "Beside you",
+     "hint": "in the empty space next to your head"
+    },
+    {
+     "id": "upper-left",
+     "name": "Upper left",
+     "hint": "the top-left corner"
+    },
+    {
+     "id": "left-middle",
+     "name": "Left middle",
+     "hint": "halfway down, on the left"
+    },
+    {
+     "id": "lower-left",
+     "name": "Lower left",
+     "hint": "the bottom-left corner"
+    },
+    {
+     "id": "center",
+     "name": "Centre",
+     "hint": "the middle of the frame"
+    },
+    {
+     "id": "right-middle",
+     "name": "Right middle",
+     "hint": "halfway down, on the right"
+    },
+    {
+     "id": "lower-right",
+     "name": "Lower right",
+     "hint": "the bottom-right corner"
+    }
+   ],
+   "lines": [
+    {
+     "id": 1,
+     "name": "One"
+    },
+    {
+     "id": 2,
+     "name": "Two"
+    },
+    {
+     "id": 3,
+     "name": "Three"
+    }
+   ],
+   "case": [
+    {
+     "id": "said",
+     "name": "As written"
+    },
+    {
+     "id": "upper",
+     "name": "UPPER"
+    },
+    {
+     "id": "lower",
+     "name": "lower"
+    }
+   ],
+   "align": [
+    {
+     "id": "left",
+     "name": "Left"
+    },
+    {
+     "id": "center",
+     "name": "Centre"
+    },
+    {
+     "id": "right",
+     "name": "Right"
+    }
+   ]
+  },
+  "images": {
+   "place": [
+    {
+     "id": "beside",
+     "name": "Beside you",
+     "hint": "in the empty space next to your head, never over your face"
+    },
+    {
+     "id": "corner",
+     "name": "Corner",
+     "hint": "small, in a top corner"
+    },
+    {
+     "id": "full",
+     "name": "Full screen",
+     "hint": "the picture fills the frame"
+    },
+    {
+     "id": "split",
+     "name": "Split screen",
+     "hint": "the picture takes half the frame, you the other half"
+    }
+   ],
+   "bg": [
+    {
+     "id": "none",
+     "name": "No background",
+     "hint": "the picture as it is"
+    },
+    {
+     "id": "white",
+     "name": "White card",
+     "hint": "on a white card"
+    },
+    {
+     "id": "black",
+     "name": "Black card",
+     "hint": "on a black card"
+    }
+   ],
+   "enter": [
+    {
+     "id": "cut",
+     "name": "Hard cut",
+     "hint": "in and out on a cut, no animation"
+    },
+    {
+     "id": "pop",
+     "name": "Pop",
+     "hint": "pops in"
+    },
+    {
+     "id": "slide",
+     "name": "Slide",
+     "hint": "slides in from the side"
+    }
+   ],
+   "stack": [
+    {
+     "id": "pile",
+     "name": "Pile up",
+     "hint": "each new picture lands on the last, overlapping; they all leave together"
+    },
+    {
+     "id": "single",
+     "name": "One at a time",
+     "hint": "each picture replaces the last"
+    }
+   ],
+   "size": [
+    {
+     "id": "small",
+     "name": "Small"
+    },
+    {
+     "id": "medium",
+     "name": "Medium"
+    },
+    {
+     "id": "large",
+     "name": "Large"
+    }
+   ],
+   "corners": [
+    {
+     "id": "square",
+     "name": "Square"
+    },
+    {
+     "id": "rounded",
+     "name": "Rounded"
+    },
+    {
+     "id": "round",
+     "name": "Very round"
+    }
+   ]
+  },
+  "long": {
+   "agenda": [
+    {
+     "id": "on",
+     "name": "Typed agenda",
+     "hint": "a numbered list of what's coming types on in the intro"
+    },
+    {
+     "id": "off",
+     "name": "No agenda",
+     "hint": "no list"
+    }
+   ],
+   "stay": [
+    {
+     "id": "auto",
+     "name": "When it's true",
+     "hint": "a small 'stay till the end' line, only if the video really has a later moment worth waiting for"
+    },
+    {
+     "id": "off",
+     "name": "Off",
+     "hint": "no line"
+    }
+   ],
+   "chapters": [
+    {
+     "id": "black",
+     "name": "Black card",
+     "hint": "a black rounded card, the chapter title types on"
+    },
+    {
+     "id": "white",
+     "name": "White card",
+     "hint": "a white rounded card, the title types on"
+    },
+    {
+     "id": "full-black",
+     "name": "Full black",
+     "hint": "the whole frame goes black, the title types on"
+    },
+    {
+     "id": "glass",
+     "name": "Frosted glass",
+     "hint": "a frosted card over the darkened video"
+    },
+    {
+     "id": "accent",
+     "name": "Your colour",
+     "hint": "a rounded card in your brand colour"
+    },
+    {
+     "id": "lower-third",
+     "name": "Lower third",
+     "hint": "a small bar over the video, low in the frame: you keep talking and nothing is covered"
+    },
+    {
+     "id": "corner",
+     "name": "Corner tag",
+     "hint": "a small tag in the corner for a few seconds: you keep talking and nothing is covered"
+    },
+    {
+     "id": "none",
+     "name": "No cards",
+     "hint": "chapters just cut"
+    }
+   ],
+   "subscribe": [
+    {
+     "id": "off",
+     "name": "Off",
+     "hint": "no subscribe reminder"
+    },
+    {
+     "id": "once",
+     "name": "Once",
+     "hint": "one subscribe pop early on"
+    },
+    {
+     "id": "three",
+     "name": "About 3 times",
+     "hint": "early, mid-video and near the end, never over the intro"
+    }
+   ],
+   "ending": [
+    {
+     "id": "offer",
+     "name": "Your offer",
+     "hint": "your app, site, lead magnet or product on screen, plus a 'see the description' line"
+    },
+    {
+     "id": "line",
+     "name": "Just a line",
+     "hint": "a 'see the description below' line, nothing else"
+    },
+    {
+     "id": "none",
+     "name": "Nothing",
+     "hint": "no call-to-action graphics"
+    }
+   ],
+   "agendaMarker": [
+    {
+     "id": "number",
+     "name": "1. 2. 3."
+    },
+    {
+     "id": "bullet",
+     "name": "Bullets"
+    },
+    {
+     "id": "none",
+     "name": "No markers"
+    }
+   ]
+  },
+  "screen": {
+   "layouts": [
+    {
+     "id": "card",
+     "name": "Screen + card",
+     "hint": "the screen large, you in a tall rounded card beside it",
+     "scr": [
+      2.9,
+      5.1,
+      71.8,
+      89.8
+     ],
+     "cam": [
+      75.7,
+      15.5,
+      21.7,
+      68.2
+     ],
+     "shape": "rounded",
+     "tella": "Custom favourite (screen left, tall camera card)"
+    },
+    {
+     "id": "overlap-card",
+     "name": "Screen + overlap card",
+     "hint": "the screen almost full width, you in a small portrait card overlapping its edge (the screen fills its frame like Tella: a sliver is cropped)",
+     "scr": [
+      0.86,
+      6.35,
+      87.3,
+      87.3
+     ],
+     "cam": [
+      85.8,
+      28.6,
+      13.5,
+      42.7
+     ],
+     "shape": "rounded",
+     "fill": true,
+     "tella": "Custom: screen almost full width, small portrait camera card overlapping its right edge"
+    },
+    {
+     "id": "split",
+     "name": "Split",
+     "hint": "the screen and you side by side, both in rounded frames",
+     "scr": [
+      3,
+      10,
+      67,
+      80
+     ],
+     "cam": [
+      72.5,
+      16,
+      24,
+      68
+     ],
+     "shape": "rounded",
+     "tella": "Split Left / Split Right"
+    },
+    {
+     "id": "split-overlap",
+     "name": "Split overlap",
+     "hint": "you in a big card overlapping the screen's edge",
+     "scr": [
+      3,
+      7,
+      76,
+      86
+     ],
+     "cam": [
+      72,
+      19,
+      22.5,
+      62
+     ],
+     "shape": "rounded",
+     "tella": "Split Left / Right Overlap"
+    },
+    {
+     "id": "split-small",
+     "name": "Split small",
+     "hint": "the screen almost full, you in a small card on its corner",
+     "scr": [
+      2.5,
+      4.5,
+      84,
+      91
+     ],
+     "cam": [
+      83,
+      52,
+      13.5,
+      42
+     ],
+     "shape": "rounded",
+     "tella": "Split Left / Right Small"
+    },
+    {
+     "id": "split-even",
+     "name": "50 / 50",
+     "hint": "half screen, half you, edge to edge (the screen is cropped: not for dense screens)",
+     "scr": [
+      0,
+      0,
+      50,
+      100
+     ],
+     "cam": [
+      50,
+      0,
+      50,
+      100
+     ],
+     "shape": "square",
+     "fill": true,
+     "tella": "Split Left / Right 50/50"
+    },
+    {
+     "id": "split-perspective",
+     "name": "Perspective",
+     "hint": "the screen tilted in 3D, leaning toward you",
+     "scr": [
+      3,
+      13,
+      64,
+      74
+     ],
+     "cam": [
+      70,
+      14,
+      24,
+      72
+     ],
+     "shape": "rounded",
+     "tilt": 18,
+     "tella": "Side-by-side Perspective"
+    },
+    {
+     "id": "bubble",
+     "name": "Bubble",
+     "hint": "the screen on your background, you in a round bubble on its corner",
+     "scr": [
+      6,
+      6.5,
+      88,
+      87
+     ],
+     "cam": [
+      81.5,
+      67.5,
+      14.6,
+      26
+     ],
+     "shape": "circle",
+     "tella": "Camera Bubble"
+    },
+    {
+     "id": "bubble-full",
+     "name": "Bubble, screen full",
+     "hint": "the screen edge to edge, you in a round bubble in the corner",
+     "scr": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "cam": [
+      83,
+      70,
+      14.6,
+      26
+     ],
+     "shape": "circle",
+     "tella": "Camera Bubble Full"
+    },
+    {
+     "id": "tv",
+     "name": "TV presenter",
+     "hint": "you large, the screen floating beside you",
+     "scr": [
+      4,
+      20,
+      50,
+      60
+     ],
+     "cam": [
+      44,
+      6,
+      52,
+      88
+     ],
+     "shape": "rounded",
+     "scrOnTop": true,
+     "tella": "TV Presenter"
+    },
+    {
+     "id": "tv-full",
+     "name": "TV presenter, full",
+     "hint": "you fill the frame, the screen floats on the empty side",
+     "scr": [
+      4,
+      16,
+      54,
+      68
+     ],
+     "cam": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "shape": "square",
+     "scrOnTop": true,
+     "faceAt": 0.74,
+     "tella": "TV Presenter Full"
+    },
+    {
+     "id": "cutout",
+     "name": "Cut-out",
+     "hint": "you cut out of your room, standing beside the screen",
+     "scr": [
+      3,
+      9,
+      66,
+      82
+     ],
+     "cam": [
+      58,
+      6,
+      44,
+      94
+     ],
+     "shape": "cutout",
+     "matte": true,
+     "tella": "Cut out"
+    },
+    {
+     "id": "popout",
+     "name": "Pop-out",
+     "hint": "you rise out of a rounded frame beside the screen",
+     "scr": [
+      3,
+      9,
+      68,
+      82
+     ],
+     "cam": [
+      75,
+      34,
+      20,
+      58
+     ],
+     "shape": "popout",
+     "matte": true,
+     "tella": "Pop-out"
+    },
+    {
+     "id": "screen-center",
+     "name": "Screen only",
+     "hint": "just the screen on your background, no camera",
+     "scr": [
+      6,
+      6.5,
+      88,
+      87
+     ],
+     "cam": null,
+     "tella": "Screen Center"
+    },
+    {
+     "id": "screen-full",
+     "name": "Screen, edge to edge",
+     "hint": "just the screen, filling the frame, no camera",
+     "scr": [
+      0,
+      0,
+      100,
+      100
+     ],
+     "cam": null,
+     "tella": "Screen Full"
+    }
+   ],
+   "side": [
+    {
+     "id": "right",
+     "name": "You on the right",
+     "hint": "the camera sits on the right, the screen on the left"
+    },
+    {
+     "id": "left",
+     "name": "You on the left",
+     "hint": "the camera sits on the left, the screen on the right"
+    }
+   ],
+   "switch": [
+    {
+     "id": "auto",
+     "name": "Claude picks",
+     "hint": "per screen section from your picks: screen-heavy layouts for small text and code, you bigger when you talk over a still screen"
+    },
+    {
+     "id": "rotate",
+     "name": "Take turns",
+     "hint": "each screen section uses the next layout you picked, in order"
+    }
+   ],
+   "bg": [
+    {
+     "id": "dark",
+     "name": "Dark",
+     "hint": "a soft near-black background behind the frames"
+    },
+    {
+     "id": "light",
+     "name": "Light",
+     "hint": "a soft off-white background"
+    },
+    {
+     "id": "brand",
+     "name": "Brand colour",
+     "hint": "your brand colour, darkened so the frames stand out"
+    }
+   ],
+   "move": [
+    {
+     "id": "smooth",
+     "name": "Smooth",
+     "hint": "Tella's spring: you glide from one layout into the next (half a second)"
+    },
+    {
+     "id": "cut",
+     "name": "Hard cut",
+     "hint": "the layout changes instantly on the switch"
+    }
+   ]
+  },
+  "chapter": {
+   "label": [
+    {
+     "id": "title",
+     "name": "Title only",
+     "hint": "just the chapter's title"
+    },
+    {
+     "id": "number",
+     "name": "02 + title",
+     "hint": "the chapter's number in your colour above the title"
+    },
+    {
+     "id": "word",
+     "name": "Chapter 2 + title",
+     "hint": "the word Chapter and its number above the title"
+    }
+   ],
+   "anim": [
+    {
+     "id": "type",
+     "name": "Types on"
+    },
+    {
+     "id": "words",
+     "name": "Word by word"
+    },
+    {
+     "id": "fade",
+     "name": "Fade"
+    },
+    {
+     "id": "slide",
+     "name": "Slide up"
+    },
+    {
+     "id": "pop",
+     "name": "Pop"
+    },
+    {
+     "id": "cut",
+     "name": "Hard cut"
+    }
+   ]
+  }
+ }
+}

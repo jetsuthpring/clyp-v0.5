@@ -1,0 +1,9 @@
+# The brain's own Python (library/brain/.venv), made on the buyer's Mac by tools/setup-brain.sh. Pinned to the versions the
+# owner's edits run on (2026-11-13), so search scores, the picture judge and hook checks come out the same.
+numpy==2.5.4
+onnxruntime==1.31.1
+tokenizers==0.23.3
+pillow==13.0.0
+huggingface_hub==2.4.0
+fonttools==4.68.0
+brotli==1.2.1

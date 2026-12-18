@@ -1,0 +1,4 @@
+{
+ "frames": 3,
+ "why": "the owner 2026-11-16: captions read as a bit late when they land exactly on the word; 'Yes, 0.1 s early'. Every caption (first word of a group and each word that comes on inside it) shows this many frames BEFORE its word starts. One place to tune it: every template's engine and the picked-caption layer read this file (override for a test: env CLYP_CAPTION_LEAD_FRAMES). caption_sync.py checks the lag against it."
+}

@@ -1,0 +1,21 @@
+{
+ "Download and sort": "Download လုပ်ပြီး စီမယ်",
+ "Screenshot study": "Screenshot နဲ့ပဲ စစ်မယ်",
+ "Most accurate: Claude watches every clip, and you can play each one here. The files are saved in your Clyp library.": "အတိကျဆုံးပါ။ Claude က clip တိုင်းကို ကြည့်ပြီး သင်လည်း ဒီမှာ တစ်ခုချင်း ဖွင့်ကြည့်လို့ ရပါတယ်။ File တွေကို သင့် Clyp library ထဲမှာ သိမ်းထားပါမယ်။",
+ "Nothing is downloaded: Claude studies a picture of each file from Drive, so the cards show pictures only. A clip comes down only when an edit uses it.": "ဘာမှ download မလုပ်ပါဘူး။ Claude က Drive ပေါ်က file တစ်ခုချင်းရဲ့ ပုံကိုပဲ ကြည့်တာမို့ card တွေမှာ ပုံပဲ ပြပါမယ်။ Edit တစ်ခုက သုံးမှပဲ အဲဒီ clip ကို download လုပ်ပါမယ်။",
+ "Watch this clip": "ဒီ clip ကို ကြည့်မယ်",
+ "Previous clip": "အရင် clip",
+ "Next clip": "နောက် clip",
+ "Screenshot study: {n} clips stay on Drive, so their cards show a picture. To watch them here, sort this folder again with Download and sort.": "Screenshot နဲ့ပဲ စစ်ထားတာပါ။ Clip {n} ခုက Drive ပေါ်မှာပဲ ရှိနေလို့ card မှာ ပုံပဲ ပြပါတယ်။ ဒီမှာ ဖွင့်ကြည့်ချင်ရင် ဒီ folder ကို “Download လုပ်ပြီး စီမယ်” နဲ့ ပြန်စီပါ။",
+ "Sorting now": "အခု စီနေတယ်",
+ "Ready to check · {n} not checked yet": "စစ်ဖို့ အသင့်ပါ · {n} ခု မစစ်ရသေး",
+ "Ready to check · not sorted yet": "စစ်ဖို့ အသင့်ပါ · မစီရသေးဘူး",
+ "Didn't finish": "မပြီးခဲ့ဘူး",
+ "Footage not sorted yet": "မစီရသေးတဲ့ footage",
+ "Carry on sorting": "ဆက်စီမယ်",
+ "Carrying on": "ဆက်လုပ်နေပါပြီ",
+ "Continue": "ဆက်လုပ်မယ်",
+ "Checking them again": "ထပ်စစ်နေပါပြီ",
+ "Check and sort": "စစ်ပြီး စီမယ်",
+ "Drive folder": "Drive folder"
+}

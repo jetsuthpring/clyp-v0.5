@@ -1,0 +1,13 @@
+{
+"files": {
+"SKILL.md": "34a5505e598f038881c72c540f425f33f9a5f311",
+"app/public/v2/index.html": "8c4e7d34ad0facefb0f75a7f853ac868bfdd4e3a",
+"app/public/v2/v2.css": "9cd0f90314d5d13f686c7d225447f98039d090a4",
+"app/public/v2/v2.js": "6ab3a524f1420a672b0f149e807b263323fd9b1c",
+"app/server.js": "3703e736b40b3a7d35bc6c10d810b97f6d35f1b2",
+"scripts/register_review.py": "db5f567734d868f5c6f5634db92e0d049fdfda04",
+"scripts/review_wait.py": "f5cc54c989a7f2177d2c0e46084f266b372e6e8e",
+"scripts/start_review.sh": "6567599d9deae46f3978627d5f8c5077e45cf794"
+},
+"pack": "2026.11.01.1303"
+}

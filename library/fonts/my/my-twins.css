@@ -1,0 +1,1640 @@
+/* library/fonts/my, written by .claude/skills/aura-library/scripts/my_fonts.py from AURAi's my-twins.css (read only). */
+
+@font-face {
+  font-family: 'Bebas Neue';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-head-one/MyanmarHeadOne.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Bebas Neue';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-head-one/MyanmarHeadOne.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-head-one/MyanmarHeadOne.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Oswald';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-head-one/MyanmarHeadOne.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Anton';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-head-one/MyanmarHeadOne.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Anton';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-head-one/MyanmarHeadOne.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-head-one/MyanmarHeadOne.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-head-one/MyanmarHeadOne.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Staatliches';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-head-one/MyanmarHeadOne.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Staatliches';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-head-one/MyanmarHeadOne.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Francois One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-kuttar/MyanmarKuttar.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Francois One';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-kuttar/MyanmarKuttar.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Changa One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-thuriya/MyanmarThuriya.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Changa One';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-thuriya/MyanmarThuriya.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Archivo Black';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Archivo Black';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Bowlby One';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Bowlby One';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Black Ops One';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Black Ops One';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Bungee';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Bungee';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Luckiest Guy';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Luckiest Guy';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Lilita One';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Lilita One';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Titan One';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Titan One';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Paytone One';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Paytone One';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Russo One';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Russo One';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Rubik Mono One';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Rubik Mono One';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-black/MyanmarBlack.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Goblin One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-ponenyet/MyanmarPonenyet.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Goblin One';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-ponenyet/MyanmarPonenyet.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Sigmar One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-waso/MyanmarWaso.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Sigmar One';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-waso/MyanmarWaso.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Bangers';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-waso/MyanmarWaso.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Bangers';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-waso/MyanmarWaso.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Comfortaa';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-pauklay/MyanmarPauklay.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Comfortaa';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-pauklay/MyanmarPauklay.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Righteous';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-njaun/MyanmarNjaun.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Righteous';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-njaun/MyanmarNjaun.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Audiowide';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-phetsot/MyanmarPhetsot.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Audiowide';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-phetsot/MyanmarPhetsot.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-phetsot/MyanmarPhetsot.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Orbitron';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-phetsot/MyanmarPhetsot.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Patua One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-tagu/MyanmarTagu.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Patua One';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-tagu/MyanmarTagu.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Bree Serif';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-gantgaw/MyanmarGantgaw.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Bree Serif';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-gantgaw/MyanmarGantgaw.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Limelight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-yinmar/MyanmarYinmar.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Limelight';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./myanmar-yinmar/MyanmarYinmar.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Coda';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-chatu/MyanmarChatu.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Coda';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-chatu/MyanmarChatu.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Fredoka';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Fredoka';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Chewy';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Chewy';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Geist';
+  font-style: italic;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: italic;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: italic;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Figtree';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Figtree';
+  font-style: italic;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: italic;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Arimo';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Arimo';
+  font-style: italic;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Archivo';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Archivo';
+  font-style: italic;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: italic;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: italic;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Rubik';
+  font-style: italic;
+  font-weight: 100 900;
+  font-stretch: 62.5% 100%;
+  font-display: block;
+  src: url('./noto-sans-myanmar/noto-sans-myanmar-100-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 100;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-100-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 100;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-100-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 200;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-200-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 200;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-200-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 300;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-300-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 300;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-300-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-400-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-400-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-500-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 500;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-500-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 600;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-600-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 600;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-600-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-700-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 700;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-700-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-800-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 800;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-800-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 900;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 100;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-100-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 100;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-100-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 200;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-200-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 200;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-200-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 300;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-300-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 300;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-300-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-400-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-400-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-500-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 500;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-500-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 600;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-600-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 600;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-600-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-700-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 700;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-700-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-800-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 800;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-800-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 900;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 100;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-100-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 100;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-100-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 200;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-200-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 200;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-200-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 300;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-300-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 300;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-300-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-400-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-400-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-500-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 500;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-500-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 600;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-600-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 600;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-600-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-700-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 700;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-700-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-800-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 800;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-800-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Newsreader';
+  font-style: italic;
+  font-weight: 900;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: normal;
+  font-weight: 100;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-100-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: italic;
+  font-weight: 100;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-100-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: normal;
+  font-weight: 200;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-200-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: italic;
+  font-weight: 200;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-200-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: normal;
+  font-weight: 300;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-300-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: italic;
+  font-weight: 300;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-300-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-400-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-400-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-500-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: italic;
+  font-weight: 500;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-500-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: normal;
+  font-weight: 600;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-600-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: italic;
+  font-weight: 600;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-600-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-700-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: italic;
+  font-weight: 700;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-700-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-800-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: italic;
+  font-weight: 800;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-800-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'DM Serif Display';
+  font-style: italic;
+  font-weight: 900;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: normal;
+  font-weight: 100;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-100-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: italic;
+  font-weight: 100;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-100-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: normal;
+  font-weight: 200;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-200-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: italic;
+  font-weight: 200;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-200-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: normal;
+  font-weight: 300;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-300-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: italic;
+  font-weight: 300;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-300-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-400-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-400-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-500-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: italic;
+  font-weight: 500;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-500-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: normal;
+  font-weight: 600;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-600-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: italic;
+  font-weight: 600;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-600-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-700-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: italic;
+  font-weight: 700;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-700-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-800-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: italic;
+  font-weight: 800;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-800-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Abril Fatface';
+  font-style: italic;
+  font-weight: 900;
+  font-display: block;
+  src: url('./noto-serif-myanmar/noto-serif-myanmar-900-normal-myanmar.woff2') format('woff2');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Caveat';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Marck Script';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Marck Script';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Covered By Your Grace';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Covered By Your Grace';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Elsie Swash Caps';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Elsie Swash Caps';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Permanent Marker';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Permanent Marker';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Rock Salt';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Rock Salt';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Pacifico';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Pacifico';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Kaushan Script';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Kaushan Script';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Lobster';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Lobster';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-uni-round/MasterpieceUniRound.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Pixelify Sans';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-phiksel/MyanmarPhiksel.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Pixelify Sans';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-phiksel/MyanmarPhiksel.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'VT323';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-phiksel/MyanmarPhiksel.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'VT323';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-phiksel/MyanmarPhiksel.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Press Start 2P';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-phiksel/MyanmarPhiksel.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Press Start 2P';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-phiksel/MyanmarPhiksel.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Silkscreen';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-phiksel/MyanmarPhiksel.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Silkscreen';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-phiksel/MyanmarPhiksel.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-chatu/MyanmarChatu.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-chatu/MyanmarChatu.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-chatu/MyanmarChatu.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url('./myanmar-chatu/MyanmarChatu.ttf') format('truetype');
+  unicode-range: U+1000-109F, U+A9E0-A9FE, U+AA60-AA7F;
+}

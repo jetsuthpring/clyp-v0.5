@@ -1,0 +1,21 @@
+{
+"punch-in: {1}": "punch-in ဝင်တယ်: {1}",
+"held punch-in {1}%: {2}": "punch-in {1}% ကို ကြာကြာ ထားတယ်: {2}",
+"slow zoom in {1}%": "{1}% ဖြည်းဖြည်း zoom ဝင်တယ်",
+"punch in": "punch-in ဝင်တယ်",
+"back out": "ပြန်ချုံ့တယ်",
+"cut to {1}": "{1} ဆီ ဖြတ်ပြောင်းတယ်",
+"chart: {1}": "Chart: {1}",
+"tier table + title '{1}'": "Tier table နဲ့ ခေါင်းစဉ် '{1}'",
+"numbered board 1-{1} + title '{2}'": "နံပါတ် 1-{1} board နဲ့ ခေါင်းစဉ် '{2}'",
+"Chapter card: {1}": "Chapter ကတ်: {1}",
+"Chapter tag: {1}": "Chapter tag: {1}",
+"section (sound)": "အပိုင်းပြောင်းသံ",
+"reveal (sound)": "ဖွင့်ပြတဲ့အသံ",
+"payoff (sound)": "အဖြေပေါ်တဲ့အသံ",
+"count (sound)": "ရေတွက်သံ",
+"line (sound)": "စာကြောင်းပေါ်တဲ့အသံ",
+"Click a song to hear it, then Use to pick it. Until you do, Claude picks.": "သီချင်းကို နှိပ်ပြီး နားထောင်ကြည့်ပါ၊ ကြိုက်ရင် \"သုံးမယ်\" ကို နှိပ်ပါ။ မရွေးခင်ထိ Claude က ရွေးပေးပါမယ်။",
+"from {1}": "{1} ကနေ",
+"Finding ones close to this…": "ဒါနဲ့ ဆင်တူတာတွေ ရှာနေတယ်…"
+}

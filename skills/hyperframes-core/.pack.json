@@ -1,0 +1,16 @@
+{
+"files": {
+"SKILL.md": "d8e060106d9f55cacfff9c4f338e48a44e578f9b",
+"references/composition-patterns.md": "b05c2e026c6f49a70de7e7273b868ea6096ad513",
+"references/creator-editing-recipes.md": "1e4661876b9b8dc98a53914dbecc1a29afa724e5",
+"references/data-attributes.md": "f435596f1b103e38bb745bade7af8d497067fd71",
+"references/determinism-rules.md": "485bc2a414c8725d6dc5eee2e8497dc87958b87e",
+"references/full-screen-motion.md": "8b59784f6160b3fcb4c02a6cafc45ffa69476256",
+"references/minimal-composition.md": "65783521e3e992275d6f313cdaa9afeedf21a14e",
+"references/sub-compositions.md": "aee95d66a46c46cafa824575faef553848f2e202",
+"references/tailwind.md": "c0082321a5867e11b863ba7f3e120318a205bf59",
+"references/tracks-and-clips.md": "0895eb2ed51d5ff9934051730be80fd30a4ec511",
+"references/variables-and-media.md": "73daf7c74849310a9c432fa2aeedf80c51facb1b"
+},
+"pack": "2026.11.01.1303"
+}

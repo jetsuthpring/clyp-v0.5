@@ -1,0 +1,5 @@
+#!/bin/bash
+# clyp-api METHOD /api/PATH ['JSON'] — the chief's door into this Clyp's Studio (aura-ui/chief-api.js puts this folder on
+# its PATH and allows only "Bash(clyp-api:*)"). Every call goes through the front end's guard: deleting a video, changing
+# settings or copying choices to a batch is refused until the owner presses Yes on the chief's CONFIRM question.
+exec "${CLYP_NODE:-node}" "$(dirname "$0")/chief-tool.mjs" api "$@"

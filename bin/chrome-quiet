@@ -1,0 +1,4 @@
+#!/bin/sh
+# Google Chrome for the pack's headless renders, with a fake keychain: the renders run under the private home (.home),
+# which has no macOS keychain, so a plain Chrome makes macOS pop up "A keychain cannot be found to store Chrome".
+exec "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --use-mock-keychain --password-store=basic "$@"

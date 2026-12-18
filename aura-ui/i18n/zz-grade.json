@@ -1,0 +1,18 @@
+{
+"Colour grade": "Colour grade",
+"Colour graded": "Colour grade လုပ်ပြီးပြီ",
+"No grade needed": "Grade လုပ်စရာ မလိုပါဘူး",
+"Grading…": "Grade လုပ်နေတယ်…",
+"Waiting to grade": "Grade လုပ်ဖို့ စောင့်နေတယ်",
+"Didn't grade": "Grade မလုပ်နိုင်ခဲ့ပါဘူး",
+"log original kept in": "log မူရင်း ထားတဲ့နေရာ:",
+"Colour grading…": "Colour grade လုပ်နေတယ်…",
+"{g} colour graded · {n} needed no grade": "{g} ခု colour grade လုပ်ပြီးပြီ · {n} ခု grade လုပ်စရာ မလိုပါဘူး",
+"{f} didn't grade": "{f} ခု grade မလုပ်နိုင်ခဲ့ပါဘူး",
+"Graded copies replace the flat log clips here; the log clips are kept in “Log originals”.": "Grade လုပ်ပြီးတဲ့ clip က ဒီထဲက flat log clip နေရာမှာ အစားဝင်ပါတယ်။ Log clip တွေကိုတော့ “Log originals” ထဲမှာ သိမ်းထားပါတယ်။",
+"Stops after the clip it's on.": "အခု လုပ်နေတဲ့ clip ပြီးရင် ရပ်ပါမယ်။",
+"Claude checks every clip: flat log footage (DJI D-Log M, S-Log3…) that isn't graded yet gets the camera's colour conversion and your look, shot by shot.": "Claude က clip တိုင်းကို စစ်ပါတယ်။ Grade မလုပ်ရသေးတဲ့ flat log footage (DJI D-Log M, S-Log3…) တွေကို ကင်မရာရဲ့ colour conversion နဲ့ သင့် look ကို shot တစ်ခုချင်း ထည့်ပေးပါတယ်။",
+"Colour grading started. You can leave this page.": "Colour grade စလုပ်ပါပြီ။ ဒီ page ကနေ ထွက်လို့ရပါတယ်။",
+"Grade new clips": "Clip အသစ်တွေကို grade လုပ်မယ်",
+"Colour grade log clips": "Log clip တွေကို colour grade လုပ်မယ်"
+}

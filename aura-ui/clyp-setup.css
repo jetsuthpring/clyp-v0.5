@@ -1,0 +1,39 @@
+/* Setup tab (clyp-setup.js, 2026-12-03). Uses Settings' own layout (.sxPage/.sxMenu/.sxBody); only the checklist dots, the
+   client menu and the question list are new. Remove with clyp-setup.js to undo. */
+.suMenu .sxGrp a{gap:10px}
+.suMenu .sxGrp a small{margin-left:auto;font:700 11px/1 var(--round);color:var(--dim)}
+.suDot{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--line2);font:800 11.5px/1 var(--round);font-style:normal;color:var(--muted)}
+.suDot.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.suDot.opt{border-style:dashed}
+.suDot.mem{border-color:transparent;background:var(--raised)}
+.suHead{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:14px;flex-wrap:wrap}
+.suHead .sxH{margin-bottom:4px}
+.suReady{margin:0;color:var(--muted);font-weight:600}
+.suReady.ok{color:var(--ok)}
+.suClient{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--muted)}
+.suClient select{min-width:180px}
+.suRow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.suRow input,.suRow select{flex:1;min-width:180px}
+.suInfo{flex:1;margin:0}
+.suPath{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0}
+.suPath code{font-size:12.5px;word-break:break-all;color:var(--text)}
+.suTag{font:700 11.5px/1 var(--round);padding:5px 8px;border-radius:7px;background:var(--raised);color:var(--muted)}
+.suTag.ok{background:var(--okBg);color:var(--ok)}
+.suQs{display:grid;gap:12px;margin-top:14px}
+.suQ{display:grid;gap:6px}
+.suQ span{font-weight:700}
+.suQ textarea{width:100%;resize:vertical;min-height:44px;font:inherit}
+.suSec{font:800 14px/1.2 var(--round);margin:18px 0 6px}
+.suLines{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.suLines li{display:flex;align-items:flex-start;gap:8px;padding:6px 8px;border-radius:8px}
+.suLines li:hover{background:var(--raised)}
+.suLines li span{flex:1;line-height:1.45}
+.suLines li .btn{padding:2px 8px;line-height:1}
+.suNext{display:flex;justify-content:flex-start;margin-top:14px}
+#railSetup.on{background:var(--selBg,#3a1f19);color:var(--selInk,#ff8a76)}
+/* inside Settings > Clients and setup (once setup is done): the steps as a row of pills */
+.suIn .suHead{margin-bottom:10px}
+.suPills{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.suPills a{display:inline-flex;align-items:center;gap:7px;padding:5px 11px 5px 5px;border:1px solid var(--line2);border-radius:999px;color:var(--muted);font-weight:700;font-size:13px;text-decoration:none}
+.suPills a .suDot{width:20px;height:20px;font-size:10.5px}
+.suPills a[aria-current="page"]{color:var(--text);border-color:var(--text)}

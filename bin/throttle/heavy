@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+# heavy <command...>: run a heavy job (a study run, a check, demucs, a model) under Clyp's machine-wide heavy brake: few math
+# threads, nice 10, one of CLYP_HEAVY_SLOTS (default 2) slots held until the command exits (see _heavy.py next to this file).
+# add-template's sound-transitions/run.sh runs itself through this; anything it starts sees CLYP_HEAVY_HELD=1 and won't wait again.
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.realpath(__file__)))
+import _heavy
+if not sys.argv[1:]: sys.stderr.write("usage: heavy <command...>\n"); sys.exit(2)
+if _heavy._fd is not None: os.set_inheritable(_heavy._fd, True)
+os.execvp(sys.argv[1], sys.argv[1:])

@@ -1,0 +1,11 @@
+{
+  "language": "my",
+  "transcriber": "elevenlabs",
+  "accent": "#c8102e",
+  "accent_name": "Clyp red",
+  "watermark_on": false,
+  "watermark_position": "bottom-right",
+  "watermark": "off",
+  "handle_watermark": "off",
+  "skills": {}
+}

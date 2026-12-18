@@ -1,0 +1,112 @@
+/* Clyp theme for the v2 player (Preview stage): clean and simple, light. Loaded LAST in v2/index.html, after v2.css and
+   edits.css. Colour and feel only. Same tokens as /clyp-theme.css ("Cloud"); <html data-theme="dark"> brings the old dark back. */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --panel:#ffffff; --raised:#f4f5f7; --hover:#eef0f3; --line:#e7e9ed; --line2:#d7dbe1;
+  --text:#111318; --muted:#3d434e; --dim:#4b5260;
+  --aura:#82c8e5; --auraPress:#6dbbdc; --onAura:#0b2230; --selBg:#eaf6fb; --selEdge:#a9d8ec; --selInk:#17607f; --accentInk:#17607f;
+  --ok:#16703f; --okBg:rgba(31,157,87,.1); --warn:#8a5a00; --bad:#b42f24; --blue:#17607f;
+  --shadowPop:0 12px 32px rgba(21,24,33,.12),0 2px 6px rgba(21,24,33,.06); --scrim:rgba(21,24,33,.32);
+  --stage:#151821;
+  --round:"Geist","Noto Sans Myanmar","Myanmar Sangam MN",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+body{--accent:var(--aura);--accent2:var(--auraPress);--accentBg:var(--selBg);--onAccent:var(--onAura);background:var(--bg);color:var(--text)}
+.btn{background:var(--panel);border-color:var(--line2)}
+.btn:hover{background:var(--raised);border-color:var(--line2)}
+.btn.primary,.btn.primary:hover{color:var(--onAura)}
+.btn.primary:hover{background:var(--accent2);border-color:var(--accent2)}
+.pickBtn:hover,.endNow:hover{border-color:var(--line2)}
+.pickMenu{box-shadow:var(--shadowPop)}
+.steps li.cur b,#tabs button.on .count.hot,.count.dHot{color:var(--onAura)} .nAsk button.danger{color:#fff}
+.seg button.on{background:var(--panel);color:var(--text);box-shadow:0 1px 2px rgba(21,24,33,.08)}
+.reply{color:#17643b}
+.syncBar{background:color-mix(in srgb,var(--bad) 8%,transparent);border-color:color-mix(in srgb,var(--bad) 30%,transparent);color:#8f2219}
+.line.s1{color:var(--blue)}
+mark{color:var(--onAura)}
+dialog::backdrop{background:var(--scrim)}
+.warn{background:#fff4d6;color:#6b4c00}
+.toast{background:var(--text);color:#fff;box-shadow:var(--shadowPop)}
+/* the video itself sits on a soft charcoal card: video needs a dark surround, the page around it is light */
+#stage,#stage2{background:var(--stage);box-shadow:none}
+.stageMsg{background:rgba(21,24,33,.72);color:#eef0f3}
+
+/* the timeline: light rows, grey ruler, dark playhead; the coloured clips keep their colours */
+#tl{--tl-bg:#ffffff;--tl-row:#f5f6f8;--tl-line:#e7e9ed;--tl-ink:#111318;--tl-mute:#4b5260;--round:"Geist","Noto Sans Myanmar","Myanmar Sangam MN",-apple-system,sans-serif}
+#tl .tb{font-weight:500}
+#tl .tb:hover:not(:disabled){background:#eef0f3;color:var(--tl-ink)}
+#tl #tlPlay,#tl .tlTc{color:var(--tl-ink)}
+#tl .tlTc{font-weight:600} #tl .tlTc b{font-weight:600}
+#tl #zoomSlider{accent-color:var(--tl-ink)}
+#tlLabels .ln svg{color:#8a909c}
+#tl .mtick{background:#d7dbe1} #tl .mtick.major{background:#c3c8d0}
+#tl .ev{font-weight:600;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+#tl .ev:hover{filter:brightness(1.06);box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+#tl .ev.sel{box-shadow:0 0 0 2px var(--tl-ink)}
+#tl .ev.ctx{background:#eceef1;color:var(--tl-mute)}
+#tl .pin{box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)} #tl .pin.done{background:#d7dbe1}
+#tl .pclip{background:#d7efe9;box-shadow:inset 0 0 0 1px #8fcfc1}
+#tl .pwave path{stroke:#2f8f7f}
+#tl #playhead,#tl #playhead::before{background:var(--tl-ink)}
+#tlLabels .ln:hover .lgrip::after{background:#cdd2d9}
+#tlGrip::after{background:#cdd2d9}
+#tlScroll{scrollbar-color:#cdd2d9 transparent}
+#tlScroll::-webkit-scrollbar-thumb{background:#d3d8df;border-color:var(--tl-bg)} #tlScroll::-webkit-scrollbar-thumb:hover{background:#b8bec7}
+.bigPlay{background:rgba(21,24,33,.5)}
+
+/* Edit panel (edits.css)  -- edits.css loads after this file (v2.js adds it), so these rules carry :root to win */
+:root .dChip:hover{border-color:var(--line2)} :root .dChip.on{color:var(--onAura)}
+:root .dPill.sent{background:color-mix(in srgb,var(--blue) 12%,transparent);color:var(--blue)}
+:root .reply.bad{background:color-mix(in srgb,var(--bad) 8%,transparent);color:#8f2219}
+:root .dLay{color:var(--text)} :root .dLay.base{background:#e6e9ee}
+:root #tl .dLay{color:#fff} :root #tl .dLay.base{background:#7b8798}
+:root #tl .dGhost{border-color:#c3c8d0}
+:root #tl .ev.dNew{box-shadow:0 0 0 2px var(--accent)}
+:root #tl #dBar .icon:hover:not(:disabled){background:#eef0f3;color:var(--tl-ink)}
+:root #dTip{background:var(--text);color:#fff}
+:root .dSlotRow{border-top-color:var(--line)} :root .dSlotRow:hover,:root .dSlotRow.on{background:var(--raised)} :root .dSlotRow.dHas .dSlotName{color:#9a5b00}
+:root .swBox{background:var(--raised);border-color:var(--line)}
+:root .swRow:hover{background:var(--hover)} :root .swRow.on{background:var(--selBg)}
+:root .swPlay.on{color:var(--onAura)}
+:root .sgChip{border-color:var(--line2);color:var(--muted);font-family:var(--round);font-weight:500;border-width:1px}
+:root .sgChip:hover{border-color:#b8bec7;color:var(--text)}
+:root .sgChip.on{background:var(--text);border-color:var(--text);color:#fff}
+:root .sgGroup{font-family:var(--round);font-weight:600;color:var(--dim)}
+:root .sgRow:hover,:root .sgRow.playing{background:var(--raised)} :root .sgRow.on{background:var(--selBg)}
+:root .sgCover{background:#e6e9ee}
+:root .sgText b{color:var(--text);font-family:var(--round);font-weight:600} :root .sgText span{color:var(--dim)}
+:root #tab-direct .btn.sm:hover:not(:disabled){background:var(--hover)}
+:root #tab-direct .btn.dDanger{background:color-mix(in srgb,var(--bad) 8%,transparent)}
+:root #tab-direct .swBox{background:var(--raised)}
+:root #tab-direct .dChip.on{color:var(--onAura)}
+:root #tab-direct .swRow:has(.swPlay.on){background:var(--selBg)}
+:root .lbTile{background:var(--raised)} :root .lbTile:hover{background:var(--hover)}
+:root .lbImg,:root .lbImg.full{background-color:#e6e9ee}
+:root .dCats{background:var(--bg)}
+:root .dCat{border-width:1px;border-color:var(--line2);background:var(--panel);color:var(--muted);font-family:var(--round);font-weight:500;box-shadow:none;transform:none!important}
+:root .dCat:hover{color:var(--text)}
+:root .dCat.on{background:var(--selBg);border-color:var(--selEdge);color:var(--selInk);box-shadow:none;font-weight:600}
+:root #tab-direct .dHint.dLive{color:var(--text)}
+:root .dLiveDot{background:var(--ok)}
+:root .count.dHot{color:var(--onAura)}
+
+/* dark mode, for later: <html data-theme="dark"> puts back the old dark tokens (v2.css + the old timeline) */
+:root[data-theme="dark"]{
+  --bg:#151311; --surface:#151311; --panel:#1f1c19; --raised:#29251f; --hover:#332e29; --line:#2f2a26; --line2:#423b35;
+  --text:#f3eee8; --muted:#a69d93; --dim:#857c72; --aura:#c8102e; --auraPress:#ad0d27; --onAura:#fff; --accentInk:#ff7a8c; --selBg:#2e0d13; --selEdge:#8c1b2e; --selInk:#ff7a8c;
+  --ok:#4cc27a; --okBg:rgba(76,194,122,.13); --warn:#e8b33a; --bad:#ff6a5e; --stage:#000; --scrim:rgba(0,0,0,.65);
+  color-scheme:dark;
+}
+:root[data-theme="dark"] #tl{--tl-bg:#16171a;--tl-row:#1f2125;--tl-line:#2c2f35;--tl-ink:#eceef1;--tl-mute:#8b9099}
+
+/* Sky Blue: the accent as TEXT uses the deeper sky ink (sky blue on white is too faint); fills keep sky blue + dark ink */
+:root .pItem .pc,
+:root .timePill,
+:root .tags button.on,
+:root .dHintI,
+:root .dPill.pending,
+:root .dWait,
+:root #cmpBtn.on{color:var(--accentInk)}
+:root #tab-direct .btn.sm.primary,:root .lbStageTag,:root .dCatN{color:var(--onAura)}
+:root #tl .ev.dNew{box-shadow:0 0 0 2px var(--auraPress)}
+/* caption clips on the timeline were rust red (#8a4636, set inline by v2.js): sky blue with dark ink, no red */
+:root #tl .ev[style*="rgb(138, 70, 54)"],:root #tl .ev[style*="#8a4636" i]{background:var(--aura)!important;color:var(--onAura)}

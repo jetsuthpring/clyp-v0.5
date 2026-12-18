@@ -1,0 +1,305 @@
+{
+ "id": "clean-split-teacher",
+ "name": "Clean Split Teacher",
+ "line": "A clean white board on top, you in a card underneath. Each point builds on the board as you say it.",
+ "feel": "Calm, clear, a teacher",
+ "for": [
+  "Coaches and teachers",
+  "Your Brand football lessons",
+  "Step-by-step tips"
+ ],
+ "source": "Course Creator 360 split frames + the atlas formats Split Screen and Talking Head x Picture (research/talking-head-vibes.md)",
+ "world": {
+  "bg": "#f4f2ed",
+  "card": "#ffffff",
+  "glass": "rgba(255,255,255,.86)",
+  "text": "#141414",
+  "muted": "rgba(20,20,20,.42)",
+  "faint": "rgba(20,20,20,.08)",
+  "line": "rgba(20,20,20,.1)",
+  "radius": 28,
+  "shadow": "0 18px 44px rgba(30,24,16,.10)",
+  "accent": "brand",
+  "highlight": "brand",
+  "chip": "#ebe8e1",
+  "chipText": "#141414"
+ },
+ "captions": {
+  "en": {
+   "chunk": "1 to 2 words",
+   "font": "Geist",
+   "weight": 700,
+   "size": 64,
+   "case": "as said",
+   "color": "#ffffff",
+   "plate": "#141414 pill, radius 999, padding 14 × 30",
+   "y": "on the seam between the board and the speaker card",
+   "anim": "fade-up 0.18 s"
+  },
+  "my": {
+   "chunk": "a phrase: split at ။ ၊ and the final particles; at most 22 characters a line, 2 lines, held at least 1.2 s",
+   "font": "the Burmese font picked on New edit, else Noto Sans Myanmar",
+   "weight": 700,
+   "size": 56,
+   "color": "#ffffff",
+   "plate": "#141414 pill",
+   "y": "on the seam",
+   "anim": "fade-up 0.18 s"
+  },
+  "keyword": "The key words live ON THE BOARD (the step, the number, the rule), in heavy type; the caption pill stays plain. One accent word per board at most."
+ },
+ "punch": {
+  "style": "soft",
+  "scales": [
+   1.08,
+   1.15
+  ],
+  "cap1080": 1.15,
+  "origin": "the eyes",
+  "on": "Only on the speaker card, at list numbers ('first', 'two', 'the last one'). The board never moves.",
+  "push": {
+   "scale": [
+    1.04,
+    1.06
+   ],
+   "seconds": [
+    2,
+    3
+   ],
+   "on": "a slow drift on the speaker card through a long explanation"
+  },
+  "burmese": "Same: at the number word, never inside a phrase."
+ },
+ "layouts": [
+  {
+   "id": "panel-bottom",
+   "share": 0.55,
+   "use": "the workhorse: the board on top carries steps, lists, rules, a before/after; the speaker in a card underneath"
+  },
+  {
+   "id": "split-top",
+   "share": 0.3,
+   "use": "a bigger speaker card when the line is about one number or one thing (counter, pictures, document)"
+  },
+  {
+   "id": "full-face",
+   "share": 0.15,
+   "use": "the hook's first second and the call to action"
+  }
+ ],
+ "pieces": [
+  "steps",
+  "pills",
+  "document",
+  "versus",
+  "counter",
+  "strike",
+  "pictures",
+  "calendar",
+  "rapid-list"
+ ],
+ "motion": {
+  "curve": "decelerate, cubic-bezier(.22, 1, .36, 1)",
+  "changeEvery": [
+   3,
+   5
+  ],
+  "weights": {
+   "heavy": "the board itself: never jumps; it holds for the whole point",
+   "card": "each item rises 24 px in 0.3 s with a 0.05 s stagger; older items fade to the muted grey when the next one lands",
+   "label": "the caption pill: 0.18 s fade-up"
+  },
+  "rules": [
+   "One board per point; items build one per spoken item, on their word.",
+   "Pitch diagrams, arrows and line icons in the board's ink, drawn clean (football: the pitch, the ball, the player).",
+   "Whole board readable in one glance on a phone: at most 4 items."
+  ]
+ },
+ "grade": {
+  "look": "clean and even, true skin, no stylised colour",
+  "ffmpeg": "eq=contrast=1.02:saturation=1.0"
+ },
+ "sound": {
+  "bed": "quiet piano or marimba, steady, about 14 dB under the voice",
+  "sfx": "one soft ding as each board item lands (sfx role 'tick'); nothing else"
+ },
+ "burmese": "The best fit for Your Brand coaches and lessons. Board items are short Burmese phrases (written with /burmese), football words stay in English (touch, press, first touch). Captions are phrases in a dark pill on the seam.",
+ "formats": [
+  "brand-a/split-screen",
+  "yourbrand/split-screen",
+  "brand-a/talking-head-x-picture",
+  "kit/explainer-panel",
+  "kit/split-reel",
+  "kit/tips-breakdown"
+ ],
+ "demo": [
+  {
+   "layout": "full-face",
+   "captions": [
+    [
+     0.1,
+     "Three ways"
+    ],
+    [
+     0.9,
+     "to a better"
+    ],
+    [
+     1.5,
+     "first touch"
+    ]
+   ],
+   "L": 2.3,
+   "who": 2,
+   "captions_my": [
+    [
+     0.1,
+     "ပထမ touch"
+    ],
+    [
+     0.9,
+     "ပိုကောင်းဖို့"
+    ],
+    [
+     1.5,
+     "နည်း ၃ ခု"
+    ]
+   ]
+  },
+  {
+   "layout": "panel-bottom",
+   "piece": "steps",
+   "fill": {
+    "title": "A better first touch",
+    "items": [
+     "Open your body",
+     "Cushion the ball",
+     "Look up first"
+    ]
+   },
+   "punch": [
+    {
+     "at": 0.9,
+     "scale": 1.08
+    },
+    {
+     "at": 2.0,
+     "scale": 1.15
+    }
+   ],
+   "captions": [
+    [
+     0.3,
+     "Open your body"
+    ],
+    [
+     1.3,
+     "cushion it"
+    ],
+    [
+     2.3,
+     "look up"
+    ]
+   ],
+   "L": 3.6,
+   "who": 2,
+   "fill_my": {
+    "title": "ပထမ touch ပိုကောင်းဖို့",
+    "items": [
+     "ကိုယ်ကို ဖွင့်ထား",
+     "ဘောကို ဖမ်းယူ",
+     "အရင် မော့ကြည့်"
+    ]
+   },
+   "captions_my": [
+    [
+     0.3,
+     "ကိုယ်ကို ဖွင့်ထား"
+    ],
+    [
+     1.3,
+     "ဘောကို ဖမ်းယူ"
+    ],
+    [
+     2.3,
+     "မော့ကြည့်"
+    ]
+   ]
+  },
+  {
+   "layout": "panel-bottom",
+   "piece": "versus",
+   "fill": {
+    "left": {
+     "title": "Stiff ankle",
+     "items": [
+      "Ball bounces off"
+     ]
+    },
+    "right": {
+     "title": "Soft ankle",
+     "items": [
+      "Ball sticks"
+     ]
+    }
+   },
+   "captions": [
+    [
+     0.4,
+     "soft, not stiff"
+    ]
+   ],
+   "L": 3.2,
+   "who": 2,
+   "fill_my": {
+    "left": {
+     "title": "ခြေကျင်းဝတ် တောင့်ရင်",
+     "items": [
+      "ပြန်ကန်ထွက်တယ်"
+     ]
+    },
+    "right": {
+     "title": "ခြေကျင်းဝတ် ပျော့ရင်",
+     "items": [
+      "ကပ်နေတယ်"
+     ]
+    }
+   },
+   "captions_my": [
+    [
+     0.4,
+     "ပျော့ပျော့ထား၊ မတောင့်နဲ့"
+    ]
+   ]
+  },
+  {
+   "layout": "split-top",
+   "piece": "counter",
+   "fill": {
+    "from": 0,
+    "to": "21",
+    "label": "days of practice"
+   },
+   "captions": [
+    [
+     0.4,
+     "every day"
+    ]
+   ],
+   "L": 2.6,
+   "who": 2,
+   "fill_my": {
+    "from": 0,
+    "to": "21",
+    "label": "ရက် လေ့ကျင့်"
+   },
+   "captions_my": [
+    [
+     0.4,
+     "နေ့တိုင်း"
+    ]
+   ]
+  }
+ ],
+ "plain": "A calm teacher edit: a clean white board on top that fills in point by point, you in a card underneath, plain captions in a dark pill on the seam."
+}

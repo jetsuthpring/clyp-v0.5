@@ -1,0 +1,614 @@
+{
+  "about": "Talking-head VIBES (research/talking-head-vibes.md). A template decides the structure (which beats, which layouts); a vibe decides the world the same take is dressed in: ground, cards, captions, punch-ins, motion feel, grade and sound. Any vibe × any talking-head template. Built from motion/aura-kit.js layouts and pieces; motion/aura-vibe.js turns a vibe into the kit's world tokens, the captions and the punches. Vibes copied from an uploaded reel live in data/vibes/<id>/vibe.json in this same shape.",
+  "vibes": [
+    {
+      "id": "real-room-popups",
+      "name": "Real Room Pop-ups",
+      "line": "Your own room, full frame. Pop-ups float behind your head, and the camera punches in on your key words.",
+      "feel": "Real, direct, punchy",
+      "for": [
+        "Business, money and AI creators",
+        "Anyone who films in their own room"
+      ],
+      "source": "Course Creator 360 talking-head reels (research/cc360-reelskit-study.md: h03, Lead Magnet Blueprint)",
+      "world": {
+        "bg": "radial-gradient(120% 80% at 30% 18%, #6d5646 0%, #2f2722 55%, #161210 100%)",
+        "room": "radial-gradient(120% 80% at 30% 18%, #6d5646 0%, #2f2722 55%, #161210 100%)",
+        "card": "#141416",
+        "glass": "rgba(20,20,22,.72)",
+        "text": "#ffffff",
+        "muted": "rgba(255,255,255,.62)",
+        "line": "rgba(255,255,255,.16)",
+        "radius": 28,
+        "shadow": "0 30px 70px rgba(0,0,0,.55)",
+        "accent": "brand",
+        "highlight": "#ffd43b"
+      },
+      "captions": {
+        "en": {
+          "chunk": "1 word at a time (2 only for a name like 'Claude Code')",
+          "font": "Geist",
+          "weight": 800,
+          "size": 96,
+          "case": "as said",
+          "color": "#ffffff",
+          "shadow": "0 8px 28px rgba(0,0,0,.55)",
+          "plate": "none",
+          "y": 1480,
+          "anim": "pop 0.12 s, no exit animation (hard swap)"
+        },
+        "my": {
+          "chunk": "a phrase: split at ။ ၊ and the final particles; at most 22 characters a line, 2 lines, held at least 1.2 s",
+          "font": "the Burmese font picked on New edit, else Noto Sans Myanmar",
+          "weight": 700,
+          "size": 68,
+          "color": "#ffffff",
+          "shadow": "0 8px 28px rgba(0,0,0,.55)",
+          "plate": "none",
+          "y": 1450,
+          "anim": "fade-up 0.15 s"
+        },
+        "keyword": "About 6 key words a minute in the highlight colour (a number, a name, the turn of the line): '$25 million', 'funnel'. Burmese: one key phrase per line at most.",
+        "keyBox": "Once or twice a reel, the single biggest word sits in a keyword box (layout keyword + piece keyword-box): highlight-coloured outline, blurred room behind."
+      },
+      "punch": {
+        "style": "hard-stack",
+        "scales": [
+          1.16,
+          1.3,
+          1.45
+        ],
+        "cap1080": 1.2,
+        "origin": "the eyes (transform-origin on the eye line, the eyes stay on the same spot across every punch)",
+        "on": "Stack HARD, held punch-ins on the stressed words of the line that matters (measured on CC360: 'not / touch / at all' 1.16 → 1.30 → 1.45; 'Claude / Code' 1.20 → 1.38). Back to 1.0 on the next hard cut. 2 to 4 stacks a minute.",
+        "push": {
+          "scale": [
+            1.1,
+            1.12
+          ],
+          "seconds": [
+            1,
+            2
+          ],
+          "on": "a calm emphasis line; a SEPARATE slow camera.ts move, never mixed into a punch"
+        },
+        "burmese": "Stack the punches on the sentence-final phrase (…ပါ။ …တယ်။), never inside a word or a particle."
+      },
+      "layouts": [
+        {
+          "id": "full-face",
+          "share": 0.35,
+          "use": "the hook's first second, feelings, promises, story beats; punches carry the energy"
+        },
+        {
+          "id": "behind-head",
+          "share": 0.2,
+          "use": "the big claim or number: pop-ups float BEHIND the cut-out head (big-word, counter, title, growth)"
+        },
+        {
+          "id": "hook-top",
+          "share": 0.05,
+          "use": "the first 0–2.5 s, the promise in a box above the head"
+        },
+        {
+          "id": "stage",
+          "share": 0.15,
+          "use": "a full-screen dark UI page, speaker off, red box or arrow on the thing that matters (notifications, terminal, document, chat); under 3 s"
+        },
+        {
+          "id": "thing-above",
+          "share": 0.1,
+          "use": "real artefacts above the head: their own reel or YouTube thumbnails with views, an app window, a comment thread"
+        },
+        {
+          "id": "keyword",
+          "share": 0.1,
+          "use": "the one word the line hangs on"
+        },
+        {
+          "id": "three-above",
+          "share": 0.05,
+          "use": "two or three things named in one breath"
+        }
+      ],
+      "pieces": [
+        "hook-box",
+        "big-word",
+        "counter",
+        "reel-cards",
+        "notifications",
+        "comments",
+        "terminal",
+        "document",
+        "keyword-box",
+        "pictures",
+        "growth"
+      ],
+      "motion": {
+        "curve": "expo-out, cubic-bezier(.16, 1, .3, 1)",
+        "changeEvery": [
+          2,
+          3
+        ],
+        "weights": {
+          "heavy": "full-screen UI pages: slide in 0.35 s, settle, no bounce",
+          "card": "pop-ups: scale 0.86 → 1.0 in 0.22 s with a small overshoot (1.04), settle",
+          "label": "caption words and the keyword box: 0.12 s pop, no bounce"
+        },
+        "rules": [
+          "Pop-ups never cover the face; they sit in the top third or behind the cut-out head.",
+          "The camera does not move while a pop-up builds; punches land between builds.",
+          "Real artefacts over drawn icons: the creator's own posts, thumbnails, app screens."
+        ]
+      },
+      "grade": {
+        "look": "natural, clean, a touch warm; skin first",
+        "ffmpeg": "eq=contrast=1.04:saturation=1.03,colortemperature=temperature=6200"
+      },
+      "sound": {
+        "bed": "light, modern beat under the voice, ducked about 6 dB more on every graphic",
+        "sfx": "one quiet UI tick or click when a pop-up LANDS and a soft hit on a keyword box; never on a punch-in or a camera move; no whoosh, riser or downlifter (the owner's rule)"
+      },
+      "burmese": "The easiest vibe for Myanmar creators: their own room stays the star. Phrase captions (never word by word), one highlighted key phrase per line, punches on the sentence-final phrase. UI inside pop-ups can stay English.",
+      "formats": [
+        "brand-a/classic-talking-head",
+        "yourbrand/classic-talking-head",
+        "brand-a/talking-head-x-picture",
+        "brand-a/yapping",
+        "kit/yap-and-show",
+        "kit/business-reels",
+        "kit/depth-ui"
+      ],
+      "demo": [
+        {
+          "layout": "full-face",
+          "caption": "Not",
+          "key": "Not",
+          "punch": [
+            {
+              "at": 0.55,
+              "scale": 1.16
+            },
+            {
+              "at": 1.1,
+              "scale": 1.3
+            },
+            {
+              "at": 1.65,
+              "scale": 1.45
+            }
+          ],
+          "captions": [
+            [
+              0,
+              "Not"
+            ],
+            [
+              0.55,
+              "touch"
+            ],
+            [
+              1.1,
+              "it"
+            ],
+            [
+              1.65,
+              "at all"
+            ]
+          ],
+          "L": 2.4,
+          "who": 3,
+          "captions_my": [
+            [
+              0,
+              "ဘာမှ"
+            ],
+            [
+              0.55,
+              "မထိ"
+            ],
+            [
+              1.1,
+              "ပါနဲ့"
+            ],
+            [
+              1.65,
+              "လုံးဝ"
+            ]
+          ],
+          "key_my": "ဘာမှ"
+        },
+        {
+          "layout": "behind-head",
+          "piece": "big-word",
+          "fill": {
+            "words": [
+              "$25",
+              "MILLION"
+            ],
+            "accent": "MILLION"
+          },
+          "captions": [
+            [
+              0.2,
+              "from one"
+            ],
+            [
+              0.9,
+              "funnel"
+            ]
+          ],
+          "key": "funnel",
+          "L": 2.6,
+          "who": 3,
+          "fill_my": {
+            "words": [
+              "ဒေါ်လာ ၂၅",
+              "သန်း"
+            ],
+            "accent": "သန်း"
+          },
+          "captions_my": [
+            [
+              0.2,
+              "funnel တစ်ခုတည်း"
+            ],
+            [
+              0.9,
+              "ကနေ"
+            ]
+          ],
+          "key_my": "funnel"
+        },
+        {
+          "layout": "stage",
+          "piece": "notifications",
+          "fill": {
+            "items": [
+              {
+                "app": "Calendly",
+                "text": "Call booked"
+              },
+              {
+                "app": "Instagram",
+                "text": "New DM"
+              },
+              {
+                "app": "Stripe",
+                "text": "$1,500 paid"
+              }
+            ]
+          },
+          "captions": [
+            [
+              0.3,
+              "every day"
+            ]
+          ],
+          "L": 2.6,
+          "captions_my": [
+            [
+              0.3,
+              "နေ့တိုင်း"
+            ]
+          ]
+        },
+        {
+          "layout": "keyword",
+          "piece": "keyword-box",
+          "fill": {
+            "word": "FUNNEL"
+          },
+          "L": 2.0,
+          "who": 3
+        }
+      ],
+      "plain": "Your real room, full frame: big white one-word captions with a yellow key word, pop-ups behind your head and hard punch-ins that stack on the words that matter."
+    },
+    {
+      "id": "clean-split-teacher",
+      "name": "Clean Split Teacher",
+      "line": "A clean white board on top, you in a card underneath. Each point builds on the board as you say it.",
+      "feel": "Calm, clear, a teacher",
+      "for": [
+        "Coaches and teachers",
+        "Your Brand football lessons",
+        "Step-by-step tips"
+      ],
+      "source": "Course Creator 360 split frames + the atlas formats Split Screen and Talking Head x Picture (research/talking-head-vibes.md)",
+      "world": {
+        "bg": "#f4f2ed",
+        "card": "#ffffff",
+        "glass": "rgba(255,255,255,.86)",
+        "text": "#141414",
+        "muted": "rgba(20,20,20,.42)",
+        "faint": "rgba(20,20,20,.08)",
+        "line": "rgba(20,20,20,.1)",
+        "radius": 28,
+        "shadow": "0 18px 44px rgba(30,24,16,.10)",
+        "accent": "brand",
+        "highlight": "brand",
+        "chip": "#ebe8e1",
+        "chipText": "#141414"
+      },
+      "captions": {
+        "en": {
+          "chunk": "1 to 2 words",
+          "font": "Geist",
+          "weight": 700,
+          "size": 64,
+          "case": "as said",
+          "color": "#ffffff",
+          "plate": "#141414 pill, radius 999, padding 14 × 30",
+          "y": "on the seam between the board and the speaker card",
+          "anim": "fade-up 0.18 s"
+        },
+        "my": {
+          "chunk": "a phrase: split at ။ ၊ and the final particles; at most 22 characters a line, 2 lines, held at least 1.2 s",
+          "font": "the Burmese font picked on New edit, else Noto Sans Myanmar",
+          "weight": 700,
+          "size": 56,
+          "color": "#ffffff",
+          "plate": "#141414 pill",
+          "y": "on the seam",
+          "anim": "fade-up 0.18 s"
+        },
+        "keyword": "The key words live ON THE BOARD (the step, the number, the rule), in heavy type; the caption pill stays plain. One accent word per board at most."
+      },
+      "punch": {
+        "style": "soft",
+        "scales": [
+          1.08,
+          1.15
+        ],
+        "cap1080": 1.15,
+        "origin": "the eyes",
+        "on": "Only on the speaker card, at list numbers ('first', 'two', 'the last one'). The board never moves.",
+        "push": {
+          "scale": [
+            1.04,
+            1.06
+          ],
+          "seconds": [
+            2,
+            3
+          ],
+          "on": "a slow drift on the speaker card through a long explanation"
+        },
+        "burmese": "Same: at the number word, never inside a phrase."
+      },
+      "layouts": [
+        {
+          "id": "panel-bottom",
+          "share": 0.55,
+          "use": "the workhorse: the board on top carries steps, lists, rules, a before/after; the speaker in a card underneath"
+        },
+        {
+          "id": "split-top",
+          "share": 0.3,
+          "use": "a bigger speaker card when the line is about one number or one thing (counter, pictures, document)"
+        },
+        {
+          "id": "full-face",
+          "share": 0.15,
+          "use": "the hook's first second and the call to action"
+        }
+      ],
+      "pieces": [
+        "steps",
+        "pills",
+        "document",
+        "versus",
+        "counter",
+        "strike",
+        "pictures",
+        "calendar",
+        "rapid-list"
+      ],
+      "motion": {
+        "curve": "decelerate, cubic-bezier(.22, 1, .36, 1)",
+        "changeEvery": [
+          3,
+          5
+        ],
+        "weights": {
+          "heavy": "the board itself: never jumps; it holds for the whole point",
+          "card": "each item rises 24 px in 0.3 s with a 0.05 s stagger; older items fade to the muted grey when the next one lands",
+          "label": "the caption pill: 0.18 s fade-up"
+        },
+        "rules": [
+          "One board per point; items build one per spoken item, on their word.",
+          "Pitch diagrams, arrows and line icons in the board's ink, drawn clean (football: the pitch, the ball, the player).",
+          "Whole board readable in one glance on a phone: at most 4 items."
+        ]
+      },
+      "grade": {
+        "look": "clean and even, true skin, no stylised colour",
+        "ffmpeg": "eq=contrast=1.02:saturation=1.0"
+      },
+      "sound": {
+        "bed": "quiet piano or marimba, steady, about 14 dB under the voice",
+        "sfx": "one soft ding as each board item lands (sfx role 'tick'); nothing else"
+      },
+      "burmese": "The best fit for Your Brand coaches and lessons. Board items are short Burmese phrases (written with /burmese), football words stay in English (touch, press, first touch). Captions are phrases in a dark pill on the seam.",
+      "formats": [
+        "brand-a/split-screen",
+        "yourbrand/split-screen",
+        "brand-a/talking-head-x-picture",
+        "kit/explainer-panel",
+        "kit/split-reel",
+        "kit/tips-breakdown"
+      ],
+      "demo": [
+        {
+          "layout": "full-face",
+          "captions": [
+            [
+              0.1,
+              "Three ways"
+            ],
+            [
+              0.9,
+              "to a better"
+            ],
+            [
+              1.5,
+              "first touch"
+            ]
+          ],
+          "L": 2.3,
+          "who": 2,
+          "captions_my": [
+            [
+              0.1,
+              "ပထမ touch"
+            ],
+            [
+              0.9,
+              "ပိုကောင်းဖို့"
+            ],
+            [
+              1.5,
+              "နည်း ၃ ခု"
+            ]
+          ]
+        },
+        {
+          "layout": "panel-bottom",
+          "piece": "steps",
+          "fill": {
+            "title": "A better first touch",
+            "items": [
+              "Open your body",
+              "Cushion the ball",
+              "Look up first"
+            ]
+          },
+          "punch": [
+            {
+              "at": 0.9,
+              "scale": 1.08
+            },
+            {
+              "at": 2.0,
+              "scale": 1.15
+            }
+          ],
+          "captions": [
+            [
+              0.3,
+              "Open your body"
+            ],
+            [
+              1.3,
+              "cushion it"
+            ],
+            [
+              2.3,
+              "look up"
+            ]
+          ],
+          "L": 3.6,
+          "who": 2,
+          "fill_my": {
+            "title": "ပထမ touch ပိုကောင်းဖို့",
+            "items": [
+              "ကိုယ်ကို ဖွင့်ထား",
+              "ဘောကို ဖမ်းယူ",
+              "အရင် မော့ကြည့်"
+            ]
+          },
+          "captions_my": [
+            [
+              0.3,
+              "ကိုယ်ကို ဖွင့်ထား"
+            ],
+            [
+              1.3,
+              "ဘောကို ဖမ်းယူ"
+            ],
+            [
+              2.3,
+              "မော့ကြည့်"
+            ]
+          ]
+        },
+        {
+          "layout": "panel-bottom",
+          "piece": "versus",
+          "fill": {
+            "left": {
+              "title": "Stiff ankle",
+              "items": [
+                "Ball bounces off"
+              ]
+            },
+            "right": {
+              "title": "Soft ankle",
+              "items": [
+                "Ball sticks"
+              ]
+            }
+          },
+          "captions": [
+            [
+              0.4,
+              "soft, not stiff"
+            ]
+          ],
+          "L": 3.2,
+          "who": 2,
+          "fill_my": {
+            "left": {
+              "title": "ခြေကျင်းဝတ် တောင့်ရင်",
+              "items": [
+                "ပြန်ကန်ထွက်တယ်"
+              ]
+            },
+            "right": {
+              "title": "ခြေကျင်းဝတ် ပျော့ရင်",
+              "items": [
+                "ကပ်နေတယ်"
+              ]
+            }
+          },
+          "captions_my": [
+            [
+              0.4,
+              "ပျော့ပျော့ထား၊ မတောင့်နဲ့"
+            ]
+          ]
+        },
+        {
+          "layout": "split-top",
+          "piece": "counter",
+          "fill": {
+            "from": 0,
+            "to": "21",
+            "label": "days of practice"
+          },
+          "captions": [
+            [
+              0.4,
+              "every day"
+            ]
+          ],
+          "L": 2.6,
+          "who": 2,
+          "fill_my": {
+            "from": 0,
+            "to": "21",
+            "label": "ရက် လေ့ကျင့်"
+          },
+          "captions_my": [
+            [
+              0.4,
+              "နေ့တိုင်း"
+            ]
+          ]
+        }
+      ],
+      "plain": "A calm teacher edit: a clean white board on top that fills in point by point, you in a card underneath, plain captions in a dark pill on the seam."
+    }
+  ]
+}

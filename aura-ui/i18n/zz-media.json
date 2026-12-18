@@ -1,0 +1,19 @@
+{
+ "Media": "ဖိုင်တွေ",
+ "Media: your uploads": "သင် တင်ထားတဲ့ ဖိုင်တွေ",
+ "Hide the panel": "ဒီ panel ကို ပိတ်မယ်",
+ "Find a file": "ဖိုင် ရှာမယ်",
+ "Upload a clip or picture": "Clip ဒါမှမဟုတ် ပုံ upload တင်မယ်",
+ "Drop files here, or click": "ဖိုင်တွေကို ဒီမှာ ဆွဲချပါ၊ ဒါမှမဟုတ် နှိပ်ပါ",
+ "Your uploads": "သင် တင်ထားတာတွေ",
+ "Nothing uploaded yet": "ဘာမှ မတင်ရသေးပါဘူး",
+ "Drag a file onto the timeline to use it there.": "သုံးချင်တဲ့ ဖိုင်ကို အချိန်လိုင်းပေါ် ဆွဲတင်လိုက်ပါ။",
+ "Drag onto the timeline, or double-click to add it at the playhead": "အချိန်လိုင်းပေါ် ဆွဲတင်ပါ၊ ဒါမှမဟုတ် နှစ်ချက်နှိပ်ပြီး playhead ရှိတဲ့နေရာမှာ ထည့်ပါ",
+ "Uploading…": "တင်နေပါတယ်…",
+ "That file didn't upload: ": "ဒီဖိုင် တင်လို့ မရခဲ့ပါဘူး: ",
+ "{n} files uploaded. Drag them onto the timeline.": "ဖိုင် {n} ခု တင်ပြီးပါပြီ။ အချိန်လိုင်းပေါ် ဆွဲတင်လို့ ရပါပြီ။",
+ "Uploaded. Drag it onto the timeline.": "တင်ပြီးပါပြီ။ အချိန်လိုင်းပေါ် ဆွဲတင်လိုက်ပါ။",
+ "This style has no place for your own pictures or clips.": "ဒီ style မှာ သင့်ကိုယ်ပိုင် ပုံ ဒါမှမဟုတ် clip ထည့်စရာ နေရာ မရှိပါဘူး။",
+ "Added at {t}. Press Send edits when you're ready.": "{t} မှာ ထည့်ပြီးပါပြီ။ အဆင်သင့်ဖြစ်ရင် ပြင်ချက်တွေ ပို့ပါ။",
+ "Back to your videos": "သင့် ဗီဒီယိုတွေဆီ ပြန်သွားမယ်"
+}

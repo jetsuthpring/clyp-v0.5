@@ -1,0 +1,15 @@
+{
+"files": {
+"SKILL.md": "2e4126ae252e03564d5e3d8aeb4c6a1b397cfccd",
+"WINDOWS.md": "19f07d4e60a4f48332e6f48557a980129e66d919",
+"scripts/add_elevenlabs_key.sh": "18f315ea8877c808cd0abef4ed764259b615bd0e",
+"scripts/apply_all.py": "43958daba0ff8424a15943702b710af7f4fa48ad",
+"scripts/brand_kit.py": "ae4e2c110c6730d41d635a6af49791452b6a2155",
+"scripts/sfx_probe.py": "f265c306a198a5dae4a53ff016a796204c9e4e38",
+"scripts/stt.py": "ceea797fcf12ca7f7b09a2076d701ff3acf16e2a",
+"setup/SHARED-SETUP.md": "9f543481563abbb11dbc389c8757b3467c23e102",
+"setup/apply_profile.py": "43c66524a639d53edfb88b4d73bc1fcca3eecc6c",
+"setup/questions.json": "4afb181a8dcd8a51c9eb55f90bc386f385c42858"
+},
+"pack": "2026.11.01.1303"
+}

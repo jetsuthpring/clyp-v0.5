@@ -1,0 +1,13 @@
+{
+"files": {
+"SKILL.md": "e3309d84510bbd1e1c20b183dff94971a43d5069",
+"references/attributes.md": "22bb9091328ca18e265fd48be5e373343248f11d",
+"references/diagnosis.md": "e929e88c268c9152c5b26f45ef026607966d6c8c",
+"references/fx-registry.md": "8e98daf6931dafbccb0987e2f7ead724faf8b691",
+"references/presets.md": "94fb61eb8bc2c59bdb879ffffc0e83b564cfef8a",
+"scripts/carve.mjs": "fb54cb10ebe58ac10f27ac5464ff2496e8f6d6c6",
+"scripts/carve.test.mjs": "370e3fdd058a53b1849850909dbacbc89d1de2ec",
+"scripts/lib/main-module.mjs": "57e12dace754d1c11bdd38a4550427f405dff60a"
+},
+"pack": "2026.11.01.1303"
+}

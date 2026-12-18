@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clyp</title>
+<link rel="icon" href="/aurai-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<script src="/i18n.my.js"></script><script src="/i18n.js"></script>
+<link rel="stylesheet" href="/studio.css?v=20261213claude">
+<link rel="stylesheet" href="/aurai.css">
+<link rel="stylesheet" href="/aurai-frame.css?v=20261112qa">
+<link rel="stylesheet" href="/aurai-pages.css?v=20261215forget">
+<link rel="stylesheet" href="/clyp-theme.css?v=20261215select">  <!-- Clyp light theme "Cloud" (2026-11-09); remove this line for the old dark look -->
+<link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/clyp-kf.css?v=6">  <!-- Clyp editor look on every step (2026-11-12); remove with clyp-kf.js to undo -->
+<script>/* the Rough cut editor alone, inside Full Visual's Transcript step (clyp-keyframes.js) */ if (/[?&]embed=cut\b/.test(location.search)) document.documentElement.classList.add("embedCut");</script>
+<link rel="stylesheet" href="/clyp-keyframes.css?v=8">  <!-- Clyp: the two Keyframes templates; remove with clyp-keyframes.js to undo -->
+<link rel="stylesheet" href="/clyp-montage.css?v=8">  <!-- Clyp: the Montage template; remove with clyp-montage.js to undo -->
+<link rel="stylesheet" href="/clyp-tpl-filter.css?v=2">  <!-- Clyp: search + Format filter on Style; remove with clyp-tpl-filter.js to undo -->
+<link rel="stylesheet" href="/clyp-anim.css?v=20261217card">  <!-- Clyp: the AI animation tab's Wanted Reel + Motion Studio; remove with clyp-anim.js to undo -->
+<link rel="stylesheet" href="/clyp-tpl-first.css?v=3">  <!-- Clyp: pick a template before the video; remove with clyp-tpl-first.js to undo -->
+<link rel="stylesheet" href="/clyp-steps.css?v=6">  <!-- Clyp step bar as connected dots (2026-11-13); remove this line for the slim tabs -->
+<link rel="stylesheet" href="/clyp-setup.css?v=2"><link rel="stylesheet" href="/clyp-phone.css?v=5">  <!-- Clyp on a phone + the phone remote (2026-11-13); remove with clyp-phone.js / clyp-remote-mac.js to undo -->
+<link rel="stylesheet" href="/clyp-job.css?v=6">  <!-- Clyp: the status line under every progress bar (working / stuck / stopped + retry, time left); remove with clyp-job.js to undo -->
+<link rel="stylesheet" href="/chief.css?v=attach1"></head>
+<body class="aurai">
+<!-- AURAi app shell: the left rail. Everything right of it is the Studio, unchanged (header, stage tabs, view). -->
+<nav class="rail" id="rail" aria-label="Main">
+  <a class="rbrand" href="#/"><span class="logo"><img src="/aurai-icon.svg" alt=""></span><b class="wordmark" aria-label="Clyp">Cly<i>p</i></b></a>
+  <button type="button" class="new" id="railNew" title="New edit: drop in a video"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>New edit</button>
+  <a class="nav" id="railVideos" href="#/"><svg class="ni" viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8.5 7.8v4.4l3.8-2.2z" fill="currentColor"/></svg><span class="t">Videos</span><span class="rbadge hidden" id="railTurn" title="Videos waiting on you"></span></a>
+  <a class="nav" id="railTemplates" href="#/templates"><svg class="ni" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="11" y="3" width="6" height="6" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="3" y="11" width="6" height="6" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="11" y="11" width="6" height="6" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span class="t">Templates</span></a>
+  <a class="nav" id="railGallery" href="#/gallery"><svg class="ni" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span class="t">Gallery</span></a>
+  <a class="nav" id="railSort" href="#/sort"><svg class="ni" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6.5h5l1.5 1.5H17v7.5H3z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span class="t">Sort footage</span></a>
+  <!-- Clyp 2026-11-13: make more from a finished video (clyp-make.js) -->
+  <a class="nav" id="railCarousel" href="#/make/carousel"><svg class="ni" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span class="t">Carousel</span></a>
+  <a class="nav" id="railStory" href="#/make/story"><svg class="ni" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span class="t">Story</span></a>
+  <a class="nav" id="railTrial" href="#/make/trial"><svg class="ni" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span class="t">Trial reels</span></a>
+  <a class="nav" id="railSettings" href="#/settings"><svg class="ni" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M4.7 15.3l1.4-1.4M13.9 6.1l1.4-1.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span class="t">Settings</span></a>
+  <div class="sec"><span>Recent edits</span><a href="#/">See all</a></div>
+  <div class="proj" id="railProj"></div>
+  <span class="sp"></span>
+  <a class="me" id="railMe" href="#/settings" title="Your brand kit and settings"><span class="av">C</span><div><b>You</b><small>Profile</small></div></a>
+</nav>
+<div class="appcol">
+<header id="top">
+  <a class="brand" href="#/"><span class="aurai-word">Cly<i>p</i></span></a>
+  <div class="picker">
+    <button id="pickBtn" class="pickBtn" title="Switch video"><span id="pickDot" class="sdot"></span><span id="pickTitle">All videos</span>
+      <svg width="12" height="12" viewBox="0 0 12 12"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    <div id="pickMenu" class="pickMenu hidden"></div>
+  </div>
+  <span id="claudePill" class="pill" title="Is Claude listening for your changes?"><i></i><span>Checking…</span></span>
+  <div class="spacer"></div>
+  <button id="skipBtn" class="btn quiet hidden" title="Claude uses its own choice for every stage that is left and builds the preview"><span class="long">Build my preview →</span><span class="short">Build my preview</span></button>
+  <button id="nextBtn" class="btn primary hidden">Next</button>
+</header>
+<nav id="stages" class="stages hidden"></nav>
+<main id="view"><div class="wrap"><p class="muted" id="bootMsg">Loading Clyp…</p></div></main>
+</div>
+<div id="toast" class="toast hidden"></div>
+<script>/* if the app's script can't run at all, say so instead of leaving a blank page */
+window.addEventListener("error", function (e) { var m = document.getElementById("bootMsg"); if (m) m.textContent = "Clyp couldn't start (" + (e.message || "a script error") + "). In Claude, say “open Clyp” to restart it, then reload this page."; });
+setTimeout(function () { var m = document.getElementById("bootMsg"); if (m) m.textContent = "Still loading… If this doesn't change, in Claude say “open Clyp” to restart it, then reload this page."; }, 8000);</script>
+<script src="/brandkit.js?v=20261218ed"></script>
+<script src="/clyp-make.js?v=1"></script>
+<script src="/custom.js"></script>
+<script src="/library-panel.js?v=20261214menu"></script>
+<script src="/broll-panel.js?v=bef316c3d3"></script>
+<script src="/clyp-job.js?v=6"></script>  <!-- Clyp: the status line under every progress bar (job-status.js); remove with clyp-job.css to undo -->
+<script src="/studio.js?v=20261218el"></script>
+<script src="/sound-tab.js?v=1"></script>  <!-- Clyp: the Visuals step's Sound tab (sound effects picked before the build) -->
+<script src="/aurai-shell.js?v=20261217anim"></script>
+<script src="/aurai-icons.js"></script>
+<script src="/aurai-frame.js?v=20261217anim"></script>
+<script src="/aurai-pages.js?v=20261217anim"></script>
+<script src="/clyp-look-tabs.js?v=20261109w"></script>  <!-- Clyp: The look in category tabs; remove to undo -->
+<script src="/clyp-kf.js?v=2"></script>  <!-- Clyp editor look on every step; remove with clyp-kf.css to undo -->
+<script src="/clyp-keyframes.js?v=26"></script>  <!-- Clyp: Full Visual + Split Explainer templates; remove with clyp-keyframes.css to undo -->
+<script src="/clyp-montage.js?v=13"></script>  <!-- Clyp: the Montage template (paste a reference link); remove with clyp-montage.css to undo -->
+<script src="/chat-attach.js?v=1"></script><script src="/clyp-anim.js?v=11"></script><script src="/clyp-folder.js?v=2"></script><script src="/clyp-anim-chat.js?v=20261217card"></script>  <!-- Clyp: the AI animation tab's Wanted Reel + Motion Studio (#/ai/<id>); remove with clyp-anim.css to undo -->
+<script src="/clyp-tpl-filter.js?v=3"></script>  <!-- Clyp: search + Format filter on Style; remove with clyp-tpl-filter.css to undo -->
+<script src="/clyp-tpl-first.js?v=12"></script>  <!-- Clyp: pick a template before the video (#/templates) -->
+<script src="/clyp-remote-mac.js?v=1"></script>  <!-- Clyp: the Phone page on the Mac (#/phone) -->
+<script src="/clyp-phone.js?v=5"></script><script src="/clyp-setup.js?v=2"></script>  <!-- Setup tab + client memory (2026-12-03); remove with clyp-setup.css to undo -->  <!-- Clyp on a phone + the phone remote -->
+<script src="/clyp-grade.js?v=9"></script>  <!-- Clyp: the Colour grade tile on The look › Filter; remove to undo -->
+<script src="/chief-hook.js?v=head1"></script><script src="/chief.js?v=attach1"></script></body>
+</html>

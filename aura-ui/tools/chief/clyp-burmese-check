@@ -1,0 +1,9 @@
+#!/bin/bash
+# clyp-burmese-check '<Burmese text>' — the card chats' one way to run the burmese skill's gate (check.py) on a draft before
+# showing it (anim-agents.js allows only "Bash(clyp-burmese-check:*)"). Reads the text from its arguments, never a path.
+G="$HOME/.claude/skills/burmese/scripts/check.py"
+[ -f "$G" ] || { echo "The burmese skill isn't installed on this Mac, so there's no gate to run."; exit 0; }
+T="$(mktemp -t clyp-my.XXXXXX)" || exit 1
+printf '%s\n' "$*" > "$T"
+python3 "$G" "$T"; s=$?
+rm -f "$T"; exit $s

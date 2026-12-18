@@ -1,0 +1,74 @@
+{
+ "kit:hook-box": {
+  "status": "works",
+  "where": "HyperFrames 0.8.140 build (draft render) on the owner's footage, HYPERFRAMES_SKIP_SKILLS=1",
+  "test": "tests/hf-test1-sheet.png",
+  "note": "Hook pill over the head (layout hook-top). Accent word in brand orange."
+ },
+ "kit:counter": {
+  "status": "works",
+  "where": "HyperFrames 0.8.140 build (draft render) on the owner's footage, HYPERFRAMES_SKIP_SKILLS=1",
+  "test": "tests/hf-test1-sheet.png",
+  "note": "Counts up to the number; label under it."
+ },
+ "gfx:callout-box": {
+  "status": "works",
+  "where": "HyperFrames 0.8.140 build (draft render) on the owner's footage, HYPERFRAMES_SKIP_SKILLS=1",
+  "test": "tests/hf-test1-sheet.png",
+  "note": "Built for 16:9 composition px: set --gfx-x/--gfx-y for 9:16 (lib_option.py does it for the Visuals page)."
+ },
+ "kit:checklist": {
+  "status": "works in its own layouts only",
+  "where": "HyperFrames build",
+  "test": "tests/hf-test2-sheet.png",
+  "note": "In full-face (keyword zone) the rows overlap and only the title shows (tests/hf-test1-sheet.png): use split-top, half-split, thing-above or panel-bottom."
+ },
+ "look:p8": {
+  "status": "works",
+  "where": "HyperFrames 0.8.140 build (draft render) on the owner's footage, HYPERFRAMES_SKIP_SKILLS=1",
+  "test": "tests/hf-test1-sheet.png",
+  "note": "Anton, hard drop shadow. Font fetched by HyperFrames from Google Fonts."
+ },
+ "look:g1": {
+  "status": "works",
+  "where": "HyperFrames 0.8.140 build (draft render) on the owner's footage, HYPERFRAMES_SKIP_SKILLS=1",
+  "test": "tests/hf-test1-sheet.png",
+  "note": "Blue neon glow (League Gothic stands in for Bebas Neue / Oswald when HyperFrames resolves the font)."
+ },
+ "kit:notifications": {
+  "status": "works",
+  "where": "HyperFrames 0.8.140 build (draft render) on the owner's footage, HYPERFRAMES_SKIP_SKILLS=1",
+  "test": "tests/hf-test2-sheet.png",
+  "note": "Cards stack in from the top (layout split-top). Live Visuals page checked at 0.3 / 1.2 / 2.6 s: animates."
+ },
+ "gfx:arrow-curved": {
+  "status": "works",
+  "where": "HyperFrames 0.8.140 build (draft render) on the owner's footage, HYPERFRAMES_SKIP_SKILLS=1",
+  "test": "tests/hf-test2-sheet.png",
+  "note": "Draws on; place with --gfx-x/--gfx-y."
+ },
+ "gfx:lower-third": {
+  "status": "works",
+  "where": "HyperFrames 0.8.140 build (draft render) on the owner's footage, HYPERFRAMES_SKIP_SKILLS=1",
+  "test": "tests/hf-test2-sheet.png",
+  "note": "Name + role, accent bar in brand orange."
+ },
+ "kit:big-word": {
+  "status": "works",
+  "where": "HyperFrames 0.8.140 build (draft render) on the owner's footage, HYPERFRAMES_SKIP_SKILLS=1",
+  "test": "tests/hf-test2-sheet.png",
+  "note": "Words stamp in one at a time over the chest (full-face)."
+ },
+ "look:e3": {
+  "status": "works",
+  "where": "HyperFrames 0.8.140 build (draft render) on the owner's footage, HYPERFRAMES_SKIP_SKILLS=1",
+  "test": "tests/hf-test2-sheet.png",
+  "note": "Gold gradient text."
+ },
+ "kit:card-cycle": {
+  "status": "works in the build; Visuals still needs a short loop",
+  "where": "HyperFrames build",
+  "test": "tests/hf-test3-card-cycle.png",
+  "note": "With --len over ~4 s the finished still came out blank (clock-driver jump); the thumb in library/motion/thumbs was made with --len 3. The live page and the build both play."
+ }
+}

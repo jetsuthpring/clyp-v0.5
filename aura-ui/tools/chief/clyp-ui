@@ -1,0 +1,4 @@
+#!/bin/bash
+# clyp-ui read | go '#/p/<id>/<step>' | click <n|"text"> | fill <n|"label"> 'text' | key Enter | back | wait <ms>
+# The chief's hands on the owner's open Clyp page (aura-ui/chief-hook.js). Risky clicks need the owner's yes.
+exec "${CLYP_NODE:-node}" "$(dirname "$0")/chief-tool.mjs" ui "$@"

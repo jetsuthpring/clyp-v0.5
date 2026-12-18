@@ -1,0 +1,14 @@
+#!/bin/sh
+# Clyp: ffmpeg for HyperFrames renders. The installed ffmpeg (~/.local/bin/ffmpeg, 8.1 Intel build running under Rosetta)
+# has a broken SSSE3 swscale path: converting yuv -> planar RGB (gbrp) at any frame width that is not a multiple of 16
+# leaves the last columns black (1080 -> 8 px, 1076 -> 4 px). HyperFrames' MP4 colour chain goes through gbrp, so every
+# 1080-wide render got a black strip on the right. Turning SSSE3 off in ffmpeg's own code fixes it, at no measurable speed
+# cost (x264 keeps its own SIMD). Builds that don't know the flag (a native ARM ffmpeg) run untouched.
+# Used through HyperFrames' own override:  HYPERFRAMES_FFMPEG_PATH=@@CLYP_HOME@@/bin/ffmpeg-edgefix  (found 2026-11-16)
+REAL=${CLYP_REAL_FFMPEG:-@@REAL_HOME@@/.local/bin/ffmpeg}
+[ -x "$REAL" ] || REAL=$(command -v ffmpeg)
+# every render still goes through the throttle (bin/throttle/ffmpeg: nice + a machine-wide slot, 2026-11-21) when it is there
+T="$(cd "$(dirname "$0")" && pwd)/throttle/ffmpeg"; [ -x "$T" ] || T="$REAL"
+export CLYP_FFMPEG_REAL="$REAL"
+if "$REAL" -v quiet -cpuflags -ssse3 -version >/dev/null 2>&1; then exec "$T" -cpuflags -ssse3 "$@"; fi
+exec "$T" "$@"

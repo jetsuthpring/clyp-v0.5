@@ -1,0 +1,746 @@
+[
+  {
+    "family": "Noto Sans Myanmar",
+    "script": "my",
+    "feel": "clean modern sans; variable weight 100-900 + width 62.5-100 (condensed); Black/condensed = punchy captions",
+    "weights": "100-900 (variable), wdth 62.5-100",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Noto+Sans+Myanmar"
+  },
+  {
+    "family": "Noto Serif Myanmar",
+    "script": "my",
+    "feel": "modulated serif; editorial / premium / quotes",
+    "weights": "100-900 (9 statics)",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Noto+Serif+Myanmar"
+  },
+  {
+    "family": "Padauk",
+    "script": "my",
+    "feel": "SIL classic text face; neutral, very legible body/subtitle",
+    "weights": "400, 700",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Padauk"
+  },
+  {
+    "family": "Khyay",
+    "script": "my",
+    "feel": "bold display; harmonised with Montserrat; headlines",
+    "weights": "400",
+    "licence": "OFL-1.1 (repo OFL.txt; embedded name table says Apache-2.0, both allow commercial use)",
+    "source": "https://github.com/google/fonts/tree/main/ofl/khyay"
+  },
+  {
+    "family": "Tharlon",
+    "script": "my",
+    "feel": "traditional-feel text face; covers Burmese, Mon, Shan, Karen; legacy mymr-only shaping tables, test-render before shipping",
+    "weights": "400",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/tharlon"
+  },
+  {
+    "family": "Myanmar Waso",
+    "script": "my",
+    "feel": "fat rounded display for big titles (harmonised with Sigmar One)",
+    "weights": "400",
+    "licence": "OFL-1.1 (repo OFL.txt; embedded name table says Apache-2.0, both allow commercial use)",
+    "source": "https://github.com/khmertype/Waso"
+  },
+  {
+    "family": "Myanmar Ponenyet",
+    "script": "my",
+    "feel": "chunky wide display for big titles (harmonised with Goblin One)",
+    "weights": "400",
+    "licence": "OFL-1.1 (repo OFL.txt; embedded name table says Apache-2.0, both allow commercial use)",
+    "source": "https://github.com/khmertype/Ponenyet"
+  },
+  {
+    "family": "Myanmar Kuttar",
+    "script": "my",
+    "feel": "condensed bold display for big titles (harmonised with Francois One)",
+    "weights": "400",
+    "licence": "OFL-1.1 (repo OFL.txt; embedded name table says Apache-2.0, both allow commercial use)",
+    "source": "https://github.com/khmertype/Kuttar"
+  },
+  {
+    "family": "Myanmar Nayone",
+    "script": "my",
+    "feel": "heavy traditional-form display (harmonised with Anton)",
+    "weights": "400",
+    "licence": "OFL-1.1 (repo OFL.txt; embedded name table says Apache-2.0, both allow commercial use)",
+    "source": "https://github.com/khmertype/Nayone"
+  },
+  {
+    "family": "Myanmar Thuriya",
+    "script": "my",
+    "feel": "narrow heavy display for banners (harmonised with Changa One)",
+    "weights": "400",
+    "licence": "OFL-1.1 (repo OFL.txt; embedded name table says Apache-2.0, both allow commercial use)",
+    "source": "https://github.com/khmertype/Thuriya"
+  },
+  {
+    "family": "Myanmar Tagu",
+    "script": "my",
+    "feel": "slab-style display for titles/subtitles (harmonised with Patua One)",
+    "weights": "400",
+    "licence": "OFL-1.1 (repo OFL.txt; embedded name table says Apache-2.0, both allow commercial use)",
+    "source": "https://github.com/khmertype/Tagu"
+  },
+  {
+    "family": "Myanmar Phetsot",
+    "script": "my",
+    "feel": "techy squared display (harmonised with Audiowide)",
+    "weights": "400",
+    "licence": "OFL-1.1 (repo OFL.txt; embedded name table says Apache-2.0, both allow commercial use)",
+    "source": "https://github.com/khmertype/Phetsot"
+  },
+  {
+    "family": "Myanmar Pauklay",
+    "script": "my",
+    "feel": "rounded soft display, Thai-stroke feel (harmonised with Comfortaa)",
+    "weights": "400",
+    "licence": "OFL-1.1 (repo OFL.txt; embedded name table says Apache-2.0, both allow commercial use)",
+    "source": "https://github.com/khmertype/Pauklay"
+  },
+  {
+    "family": "Myanmar Yinmar",
+    "script": "my",
+    "feel": "art-deco high-contrast display (harmonised with Limelight)",
+    "weights": "400",
+    "licence": "OFL-1.1 (repo OFL.txt; embedded name table says Apache-2.0, both allow commercial use)",
+    "source": "https://github.com/khmertype/Yinmar"
+  },
+  {
+    "family": "Myanmar Sabae",
+    "script": "my",
+    "feel": "light thin display; elegant/minimal (harmonised with Raleway)",
+    "weights": "400",
+    "licence": "OFL-1.1 (repo OFL.txt; embedded name table says Apache-2.0, both allow commercial use)",
+    "source": "https://github.com/khmertype/Sabae"
+  },
+  {
+    "family": "Pyidaungsu",
+    "script": "my",
+    "feel": "official government standard text face; neutral, safest rendering",
+    "weights": "400, 700",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/mcfnlp/Pyidaungsu"
+  },
+  {
+    "family": "Montserrat",
+    "script": "en",
+    "feel": "geometric sans; ExtraBold/Black = The Bold Font / Hormozi-style captions",
+    "weights": "100-900",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Montserrat"
+  },
+  {
+    "family": "Bebas Neue",
+    "script": "en",
+    "feel": "tall condensed all-caps display; hooks, titles",
+    "weights": "400",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Bebas+Neue"
+  },
+  {
+    "family": "Anton",
+    "script": "en",
+    "feel": "heavy condensed grotesque; punchy all-caps captions",
+    "weights": "400",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Anton"
+  },
+  {
+    "family": "Poppins",
+    "script": "en",
+    "feel": "rounded geometric sans; friendly social captions",
+    "weights": "500, 600, 700, 800, 900",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Poppins"
+  },
+  {
+    "family": "Archivo Black",
+    "script": "en",
+    "feel": "wide ultra-bold grotesque; MrBeast-ish bold words",
+    "weights": "400",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Archivo+Black"
+  },
+  {
+    "family": "Inter",
+    "script": "en",
+    "feel": "neutral UI sans; clean minimal subtitles",
+    "weights": "100-900",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Inter"
+  },
+  {
+    "family": "Playfair Display",
+    "script": "en",
+    "feel": "high-contrast serif; editorial / luxury emphasis",
+    "weights": "400-900",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Playfair+Display"
+  },
+  {
+    "family": "Caveat",
+    "script": "en",
+    "feel": "casual handwriting; notes, annotations",
+    "weights": "400-700",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Caveat"
+  },
+  {
+    "family": "Permanent Marker",
+    "script": "en",
+    "feel": "marker-pen handwritten; energetic doodle labels",
+    "weights": "400",
+    "licence": "Apache-2.0",
+    "source": "https://fonts.google.com/specimen/Permanent+Marker"
+  },
+  {
+    "family": "Bangers",
+    "script": "en",
+    "feel": "comic-book display caps; playful / meme",
+    "weights": "400",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Bangers"
+  },
+  {
+    "family": "Oswald",
+    "script": "en",
+    "feel": "condensed gothic; sports / news lower thirds",
+    "weights": "200-700",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Oswald"
+  },
+  {
+    "family": "Sigmar One",
+    "script": "en",
+    "feel": "fat rounded display; pairs with Myanmar Waso",
+    "weights": "400",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Sigmar+One"
+  },
+  {
+    "family": "Francois One",
+    "script": "en",
+    "feel": "condensed bold sans; pairs with Myanmar Kuttar",
+    "weights": "400",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Francois+One"
+  },
+  {
+    "family": "Patua One",
+    "script": "en",
+    "feel": "friendly slab; pairs with Myanmar Tagu",
+    "weights": "400",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Patua+One"
+  },
+  {
+    "family": "Changa One",
+    "script": "en",
+    "feel": "heavy narrow display; pairs with Myanmar Thuriya",
+    "weights": "400",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Changa+One"
+  },
+  {
+    "family": "Comfortaa",
+    "script": "en",
+    "feel": "rounded geometric; pairs with Myanmar Pauklay",
+    "weights": "300-700",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Comfortaa"
+  },
+  {
+    "family": "Myanmar Phiksel",
+    "script": "my",
+    "feel": "pixel / 8-bit blocks; games, tech, retro",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/khmertype/Phiksel"
+  },
+  {
+    "family": "Myanmar Phiksel Smooth",
+    "script": "my",
+    "feel": "pixel with rounded steps; softer retro",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/khmertype/PhikselSmooth"
+  },
+  {
+    "family": "Myanmar Njaun",
+    "script": "my",
+    "feel": "geometric rounded display (partner: Righteous)",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/khmertype/Njaun"
+  },
+  {
+    "family": "Myanmar Gantgaw",
+    "script": "my",
+    "feel": "traditional slab-serif feel (partner: Bree Serif)",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/khmertype/Gantgaw"
+  },
+  {
+    "family": "Myanmar Chatu",
+    "script": "my",
+    "feel": "squared techy bold (partner: Coda)",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/khmertype/Chatu"
+  },
+  {
+    "family": "Myanmar Chatu Light",
+    "script": "my",
+    "feel": "squared techy light",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/khmertype/ChatuLight"
+  },
+  {
+    "family": "Myanmar Square Light",
+    "script": "my",
+    "feel": "boxy square letterforms, light",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/khmertype/MyanmarSquareLight"
+  },
+  {
+    "family": "Righteous",
+    "script": "en",
+    "feel": "geometric rounded display",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/righteous"
+  },
+  {
+    "family": "Bree Serif",
+    "script": "en",
+    "feel": "friendly slab serif",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/breeserif"
+  },
+  {
+    "family": "Coda",
+    "script": "en",
+    "feel": "squared techy extra bold",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/coda"
+  },
+  {
+    "family": "Silkscreen",
+    "script": "en",
+    "feel": "pixel / 8-bit",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/silkscreen"
+  },
+  {
+    "family": "Audiowide",
+    "script": "en",
+    "feel": "futuristic wide (partner of Myanmar Phetsot)",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/audiowide"
+  },
+  {
+    "family": "Limelight",
+    "script": "en",
+    "feel": "art-deco display (partner of Myanmar Yinmar)",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/limelight"
+  },
+  {
+    "family": "Pacifico",
+    "script": "en",
+    "feel": "brush script, retro surf",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/pacifico"
+  },
+  {
+    "family": "Bungee",
+    "script": "en",
+    "feel": "signage block capitals",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/bungee"
+  },
+  {
+    "family": "Bungee Shade",
+    "script": "en",
+    "feel": "block capitals with a 3D shade",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/bungeeshade"
+  },
+  {
+    "family": "Bungee Inline",
+    "script": "en",
+    "feel": "block capitals with an inline stripe",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/bungeeinline"
+  },
+  {
+    "family": "Bungee Spice",
+    "script": "en",
+    "feel": "colour font: block capitals with a built-in orange gradient",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/bungeespice"
+  },
+  {
+    "family": "Monoton",
+    "script": "en",
+    "feel": "neon-tube multi-line retro",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/monoton"
+  },
+  {
+    "family": "Rubik Glitch",
+    "script": "en",
+    "feel": "glitched, torn letters",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/rubikglitch"
+  },
+  {
+    "family": "Rubik Wet Paint",
+    "script": "en",
+    "feel": "dripping paint",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/rubikwetpaint"
+  },
+  {
+    "family": "Rubik Bubbles",
+    "script": "en",
+    "feel": "puffy bubble letters",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/rubikbubbles"
+  },
+  {
+    "family": "Rubik Mono One",
+    "script": "en",
+    "feel": "wide heavy monospace caps",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/rubikmonoone"
+  },
+  {
+    "family": "Rubik Doodle Shadow",
+    "script": "en",
+    "feel": "hand-doodled outline with shadow",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/rubikdoodleshadow"
+  },
+  {
+    "family": "Rubik Vinyl",
+    "script": "en",
+    "feel": "striped retro vinyl",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/rubikvinyl"
+  },
+  {
+    "family": "Bowlby One",
+    "script": "en",
+    "feel": "ultra-heavy poster",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/bowlbyone"
+  },
+  {
+    "family": "Luckiest Guy",
+    "script": "en",
+    "feel": "cartoon / comic headline",
+    "weights": "400 (one file)",
+    "licence": "Apache-2.0",
+    "source": "https://github.com/google/fonts/tree/main/apache/luckiestguy"
+  },
+  {
+    "family": "Titan One",
+    "script": "en",
+    "feel": "round chunky friendly",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/titanone"
+  },
+  {
+    "family": "Lilita One",
+    "script": "en",
+    "feel": "soft bold display (gaming thumbnails)",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/lilitaone"
+  },
+  {
+    "family": "Russo One",
+    "script": "en",
+    "feel": "sporty techno",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/russoone"
+  },
+  {
+    "family": "Black Ops One",
+    "script": "en",
+    "feel": "military stencil",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/blackopsone"
+  },
+  {
+    "family": "Creepster",
+    "script": "en",
+    "feel": "horror drip",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/creepster"
+  },
+  {
+    "family": "Shrikhand",
+    "script": "en",
+    "feel": "bold retro italic script",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/shrikhand"
+  },
+  {
+    "family": "Lobster",
+    "script": "en",
+    "feel": "classic bold script",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/lobster"
+  },
+  {
+    "family": "Kaushan Script",
+    "script": "en",
+    "feel": "brush script",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/kaushanscript"
+  },
+  {
+    "family": "Abril Fatface",
+    "script": "en",
+    "feel": "high-contrast fashion serif",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/abrilfatface"
+  },
+  {
+    "family": "Press Start 2P",
+    "script": "en",
+    "feel": "arcade 8-bit",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/pressstart2p"
+  },
+  {
+    "family": "VT323",
+    "script": "en",
+    "feel": "old terminal",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/vt323"
+  },
+  {
+    "family": "Londrina Solid",
+    "script": "en",
+    "feel": "hand-cut poster",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/londrinasolid"
+  },
+  {
+    "family": "Londrina Sketch",
+    "script": "en",
+    "feel": "sketched outline",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/londrinasketch"
+  },
+  {
+    "family": "Rock Salt",
+    "script": "en",
+    "feel": "rough marker handwriting",
+    "weights": "400 (one file)",
+    "licence": "Apache-2.0",
+    "source": "https://github.com/google/fonts/tree/main/apache/rocksalt"
+  },
+  {
+    "family": "Knewave",
+    "script": "en",
+    "feel": "bold brush graffiti",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/knewave"
+  },
+  {
+    "family": "Staatliches",
+    "script": "en",
+    "feel": "condensed poster caps",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/staatliches"
+  },
+  {
+    "family": "Paytone One",
+    "script": "en",
+    "feel": "round bold sans",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/paytoneone"
+  },
+  {
+    "family": "Chewy",
+    "script": "en",
+    "feel": "chewy cartoon",
+    "weights": "400 (one file)",
+    "licence": "Apache-2.0",
+    "source": "https://github.com/google/fonts/tree/main/apache/chewy"
+  },
+  {
+    "family": "Frijole",
+    "script": "en",
+    "feel": "rough western",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/frijole"
+  },
+  {
+    "family": "Rubik Beastly",
+    "script": "en",
+    "feel": "monster / slime",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/rubikbeastly"
+  },
+  {
+    "family": "Fredoka",
+    "script": "en",
+    "feel": "rounded friendly (variable)",
+    "weights": "300 700",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/fredoka"
+  },
+  {
+    "family": "Orbitron",
+    "script": "en",
+    "feel": "sci-fi geometric (variable)",
+    "weights": "400 900",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/orbitron"
+  },
+  {
+    "family": "Nabla",
+    "script": "en",
+    "feel": "colour font: isometric 3D blocks",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/nabla"
+  },
+  {
+    "family": "Honk",
+    "script": "en",
+    "feel": "colour font: 3D bubbly signage",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/honk"
+  },
+  {
+    "family": "Myanmar Angoun",
+    "script": "my",
+    "feel": "clean text face (partner: Montserrat)",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/khmertype/Angoun"
+  },
+  {
+    "family": "Myanmar Sagar",
+    "script": "my",
+    "feel": "text face (partner: Source Sans)",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/khmertype/Sagar"
+  },
+  {
+    "family": "Myanmar Sanpya",
+    "script": "my",
+    "feel": "text face, softer (partner: Source Sans)",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/khmertype/Sanpya"
+  },
+  {
+    "family": "Myanmar Sans Pro",
+    "script": "my",
+    "feel": "Adobe-style clean sans (partner: Source Sans)",
+    "weights": "400 (one file)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/khmertype/SansPro"
+  },
+  {
+    "family": "Myanmar Black",
+    "script": "my",
+    "feel": "very heavy, tight display sans; the loudest Burmese caption face",
+    "weights": "one weight (Black)",
+    "licence": "Apache-2.0",
+    "source": "https://github.com/kaunghtetsan275/Burmese-Unicode-Font-Collection/tree/master/MyanmarBlack (Google, 2014)"
+  },
+  {
+    "family": "Masterpiece Uni Round",
+    "script": "my",
+    "feel": "round, soft, open spacing; friendly / kids / lifestyle",
+    "weights": "one weight",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/kaunghtetsan275/Burmese-Unicode-Font-Collection/tree/master/MasterpieceUniRound (Prahita Opensource Project)"
+  },
+  {
+    "family": "Myanmar Census",
+    "script": "my",
+    "feel": "thin, wide, airy; calm / premium subtitles",
+    "weights": "one weight (light)",
+    "licence": "OFL-1.1",
+    "source": "https://github.com/kaunghtetsan275/Burmese-Unicode-Font-Collection/tree/master/MyanmarCensus (MCF, 2013)"
+  },
+  {
+    "family": "Myanmar Square",
+    "script": "my",
+    "feel": "bold squared sans; solid, sporty captions",
+    "weights": "one weight (Bold)",
+    "licence": "Apache-2.0",
+    "source": "https://github.com/kaunghtetsan275/Burmese-Unicode-Font-Collection/tree/master/MyanmarSquare (Danh Hong)"
+  },
+  {
+    "family": "Myanmar Head One",
+    "script": "my",
+    "feel": "condensed heavy headline face; fits long hooks on one line",
+    "weights": "one weight",
+    "licence": "Apache-2.0",
+    "source": "Debian fonts-myanmar / Danh Hong (Google 2014)"
+  },
+  {
+    "family": "Rubik",
+    "script": "en",
+    "feel": "rounded-corner geometric sans; Black (900) all-caps with tight tracking = Devin Jatho's caption look",
+    "weights": "800, 900",
+    "licence": "OFL-1.1",
+    "source": "https://fonts.google.com/specimen/Rubik"
+  }
+]

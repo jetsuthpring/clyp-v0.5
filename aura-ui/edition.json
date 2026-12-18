@@ -1,0 +1,87 @@
+{
+  "about": "Clyp v0.5, the mass-audience test build (the owner 2026-12-18: \"another zip file with only one template ... they will that editing skill only ... video, template, gallery, and setting show connector claude and brandkit v1 demo version only like 3 fonts\"; \"no sort out library as well\"; name \"clyp v0.5\"). Build it with: CLYP_EDITION=tools/clyp-v05-edition.json bash tools/build-buyer.sh. onlySkills/onlyStyles are allowlists: every other skill and catalog style stays out. off/settings/fonts are read by the app (aura-ui/clyp-edition.js, studio.js). libraryOffer = the only pieces \"Choose from our library\" offers (the owner: \"just like 7 different style is enough in library\"); brainModels = the only search models shipped (bge-m3 is the default, CLIP judges pictures); connect = the only cards on Connect your apps. Transcription (the owner, later the same day: \"put eleven feature and connect as well ... so its more accurate\"): ElevenLabs when a key is saved, else whisper on the Mac from the bundled runtime, and on-device again whenever ElevenLabs fails (stt.py studio_engine), so a creator with no key still edits with no extra step. An optional config seeds the engine's settings on first start (start-clyp.sh).",
+  "name": "Clyp v0.5",
+  "version": "0.5",
+  "zipName": "Clyp-v0.5-Mac",
+  "onlySkills": [
+    "business-short-form-reels",
+    "edit-studio",
+    "edit-review",
+    "creator-setup",
+    "hyperframes",
+    "hyperframes-animation",
+    "hyperframes-audio",
+    "hyperframes-cli",
+    "hyperframes-core",
+    "hyperframes-creative",
+    "hyperframes-keyframes",
+    "hyperframes-registry",
+    "hyperframes-studio",
+    "aura-library",
+    "asset-search",
+    "aurai-sound",
+    "aurai-hooks",
+    "aurai-burmese"
+  ],
+  "onlyStyles": [
+    "business-short-form-reels"
+  ],
+  "off": [
+    "tab:anim",
+    "tab:caption",
+    "tab:long",
+    "kf",
+    "anim",
+    "montage",
+    "page:carousel",
+    "page:story",
+    "page:trial",
+    "page:sort",
+    "page:phone",
+    "page:setup"
+  ],
+  "settings": [
+    "ai",
+    "connect",
+    "language",
+    "brand"
+  ],
+  "fonts": [
+    "Avenir Next",
+    "Helvetica Neue",
+    "Futura"
+  ],
+  "libraryOffer": [
+    "kit:hook-box",
+    "kit:counter",
+    "kit:notifications",
+    "kit:steps",
+    "kit:versus",
+    "kit:checklist",
+    "kit:offer"
+  ],
+  "brainModels": [
+    "bge-m3",
+    "clip-vit-base-patch32"
+  ],
+  "auditAllow": {
+    "_why": "code that names a skill without shipping it: a fallback path to a page that isn't there, or a module whose feature this edition turns off (it still loads). No file of these skills ships.",
+    "skills/edit-studio/app/server.js": [
+      "editing-styles"
+    ],
+    "aura-ui/montage-api.js": [
+      "montage"
+    ],
+    "aura-ui/keyframes-api.js": [
+      "explainer-studio"
+    ],
+    "skills/edit-studio/stages/kinds.md": [
+      "vlog-editor"
+    ]
+  },
+  "connect": [
+    "claude",
+    "elevenlabs"
+  ],
+  "runtime": "dist/runtime/darwin-arm64"
+}

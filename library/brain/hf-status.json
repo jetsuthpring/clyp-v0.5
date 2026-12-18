@@ -1,0 +1,2350 @@
+{
+ "ai-answer-rank": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 20.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 9.0
+ },
+ "aurora": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 45.5,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "bar-chart-race": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 78.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 12.0
+ },
+ "beat-freeze-cut": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 31.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 6.0
+ },
+ "blob": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 51.6,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "camcorder-hud": {
+  "ok": true,
+  "fits": [
+   "fill",
+   "band"
+  ],
+  "fill": {
+   "opaque": 0.0148,
+   "spread": 106.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0,
+  "band": {
+   "opaque": 0.0047,
+   "spread": 105.0,
+   "frame": "overlay",
+   "thumb": null
+  }
+ },
+ "camera-dolly-zoom": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 74.7,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "canopy-part-title": {
+  "ok": false,
+  "fits": [],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 1.0,
+   "spread": 13.6,
+   "frame": "full",
+   "thumb": null,
+   "why": "paints over the camera below the band"
+  }
+ },
+ "chromatic-radial-split": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 39.6,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "chrome-orb": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 61.9,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "cinemagraph": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 29.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 10.0
+ },
+ "cinematic-zoom": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 48.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "code-3d-extrude": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 27.7,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 8.0
+ },
+ "code-diff": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 13.7,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 6.0
+ },
+ "code-highlight": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 11.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 5.0
+ },
+ "code-morph": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 12.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 7.0
+ },
+ "code-particle-assemble": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 32.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 8.0
+ },
+ "code-scroll": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 13.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 6.0
+ },
+ "code-shader-dissolve": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 30.6,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 7.0
+ },
+ "code-slice-hero": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 59.8,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 8.0
+ },
+ "code-typing": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 11.7,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 5.0
+ },
+ "color-wheel": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 30.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "cross-warp-morph": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 63.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "cuboid-carousel": {
+  "ok": false,
+  "fits": [],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 0.1,
+   "frame": "overlay",
+   "thumb": null,
+   "why": "one flat colour"
+  }
+ },
+ "data-chart": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 41.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 15.0
+ },
+ "domain-warp-dissolve": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 68.5,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "editorial-flash-overlay": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 12.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "exploded-stack": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 21.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 5.0
+ },
+ "extruded-logo": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 7.7,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 5.0
+ },
+ "falling-lines": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 31.6,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "flash-through-white": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 90.9,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "flowchart": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 20.9,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 12.0
+ },
+ "flowchart-vertical": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 18.5,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 12.0
+ },
+ "flowing-gradient": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 48.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "fractal-noise": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 12.6,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "freeze-frame-dressing": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.2642,
+   "spread": 21.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "frost": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 35.6,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "frost-sequence-camera-orbit": {
+  "ok": false,
+  "fits": [],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 5.3,
+   "frame": "overlay",
+   "thumb": null,
+   "why": "one flat colour"
+  }
+ },
+ "gabor-noise": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 49.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "glass-hero": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 67.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 5.0
+ },
+ "glass-shard-title": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 45.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 12.16
+ },
+ "glitch": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 38.8,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "godrays": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 22.9,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "goo": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 68.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "gooey-split": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 16.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.7
+ },
+ "gravitational-lens": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 36.7,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "halftone-field": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 44.8,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 10.0
+ },
+ "heatmap": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 23.6,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "hologram": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 74.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "holographic": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 82.7,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "hw-frame": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 27.6,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 8.0
+ },
+ "hw-path-text": {
+  "ok": false,
+  "fits": [],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.004,
+   "spread": 1.9,
+   "frame": "overlay",
+   "thumb": null,
+   "why": "one flat colour"
+  }
+ },
+ "hw-pipeline": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0061,
+   "spread": 98.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 7.0
+ },
+ "hw-scribble-transition": {
+  "ok": false,
+  "fits": [],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 0.0,
+   "frame": "overlay",
+   "thumb": null,
+   "why": "one flat colour"
+  }
+ },
+ "hw-text-cloud": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0156,
+   "spread": 66.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 6.0
+ },
+ "hw-title": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0117,
+   "spread": 113.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 6.0
+ },
+ "hw-write-title": {
+  "ok": false,
+  "fits": [],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0018,
+   "spread": 1.8,
+   "frame": "overlay",
+   "thumb": null,
+   "why": "blank"
+  }
+ },
+ "instagram-follow": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0264,
+   "spread": 64.5,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.5
+ },
+ "ios26-liquid-glass": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 50.5,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 15.0
+ },
+ "lens-flare": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 17.9,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "light-edge": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 37.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "light-leak": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 69.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "liquid-glass-notification": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 44.9,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 8.0
+ },
+ "liquid-glass-widgets": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 27.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 8.0
+ },
+ "liquid-metal": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 57.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "logo-outro": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 20.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 6.0
+ },
+ "lottie-character-walk": {
+  "ok": false,
+  "fits": [],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 0.5,
+   "frame": "overlay",
+   "thumb": null,
+   "why": "one flat colour"
+  }
+ },
+ "lower-third-bild": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0144,
+   "spread": 98.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 8.0
+ },
+ "lt-accent-underline": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0092,
+   "spread": 116.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.8
+ },
+ "lt-bold-block": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0101,
+   "spread": 87.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.8
+ },
+ "lt-clean-bar": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0092,
+   "spread": 71.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.8
+ },
+ "lt-color-block": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0244,
+   "spread": 48.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.8
+ },
+ "lt-dark-card": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0148,
+   "spread": 59.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.8
+ },
+ "lt-kicker-name": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0059,
+   "spread": 107.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.8
+ },
+ "lt-mask-reveal": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0058,
+   "spread": 118.9,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.8
+ },
+ "lt-neon-border": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0322,
+   "spread": 67.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.8
+ },
+ "lt-side-rule": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.011,
+   "spread": 112.9,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.8
+ },
+ "lt-soft-pill": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0102,
+   "spread": 115.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.8
+ },
+ "lt-stack-bars": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0068,
+   "spread": 94.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.8
+ },
+ "macos-notification": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0093,
+   "spread": 44.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 5.0
+ },
+ "macos-tahoe-liquid-glass": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 44.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 15.0
+ },
+ "marble": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 100.5,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "mesh-gradient": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 38.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "mk-background": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 17.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 10.0
+ },
+ "mk-callout-highlight": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0037,
+   "spread": 74.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 8.0
+ },
+ "mk-clone-wall-transition": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 99.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.4
+ },
+ "mk-line-graph": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0051,
+   "spread": 63.5,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 7.0
+ },
+ "mk-placeholder-grid": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.2329,
+   "spread": 64.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 8.0
+ },
+ "mk-progress-stat": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0042,
+   "spread": 33.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 7.0
+ },
+ "mk-specs-list": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0083,
+   "spread": 35.8,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 8.0
+ },
+ "nebula": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 63.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "news-ticker": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0863,
+   "spread": 52.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 7.0
+ },
+ "obsidian": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 49.5,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "orbit-card": {
+  "ok": false,
+  "fits": [],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0,
+   "spread": 0,
+   "frame": "overlay",
+   "thumb": null,
+   "why": "blank"
+  }
+ },
+ "organic-light-leak-overlay": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 25.8,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "plasma": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 8.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "plastic": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 100.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "prism": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 34.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "product-turntable": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 26.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 6.0
+ },
+ "reddit-post": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.079,
+   "spread": 34.9,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 5.0
+ },
+ "ridged-burn": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 47.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "ripple-waves": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 56.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "ripples": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 127.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "sdf-iris": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 74.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "sine-wave": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 69.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "snow": {
+  "ok": false,
+  "fits": [],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0017,
+   "spread": 0.0,
+   "frame": "overlay",
+   "thumb": null,
+   "why": "blank"
+  }
+ },
+ "spain-map": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 23.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 12.0
+ },
+ "spiral": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 127.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "spiral-galaxy": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 36.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 10.0
+ },
+ "split-flap-board": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 24.7,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 3.5
+ },
+ "spotify-card": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.1327,
+   "spread": 41.8,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 5.0
+ },
+ "starfield": {
+  "ok": false,
+  "fits": [],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0003,
+   "spread": 12.7,
+   "frame": "overlay",
+   "thumb": null,
+   "why": "blank"
+  }
+ },
+ "strands": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 37.6,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "stripes": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 126.7,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "sun-burst": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 77.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "swirl": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 9.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "swirl-vortex": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 41.5,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "thermal-distortion": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 35.9,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "thin-film": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 18.9,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "thread-message-stack": {
+  "ok": false,
+  "fits": [],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0,
+   "spread": 0,
+   "frame": "overlay",
+   "thumb": null,
+   "why": "blank"
+  }
+ },
+ "tiktok-follow": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0249,
+   "spread": 65.7,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.5
+ },
+ "us-map": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 27.7,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 12.0
+ },
+ "us-map-bubble": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 19.9,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 12.0
+ },
+ "us-map-flow": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 19.5,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 12.0
+ },
+ "us-map-hex": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 37.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 10.0
+ },
+ "vfx-iphone-device": {
+  "ok": false,
+  "fits": [],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 0.0,
+   "frame": "overlay",
+   "thumb": null,
+   "why": "one flat colour"
+  }
+ },
+ "vfx-liquid-background": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 20.7,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 12.0
+ },
+ "vfx-liquid-glass": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 47.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 20.0
+ },
+ "vfx-magnetic": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 13.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 15.0
+ },
+ "vfx-portal": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 9.7,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 10.0
+ },
+ "vfx-shatter": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 9.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 12.0
+ },
+ "vfx-text-cursor": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 57.9,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 8.0
+ },
+ "voronoi": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 24.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "water": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 54.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "waveform": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 40.8,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "week-in-merges": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 25.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 16.0
+ },
+ "weight-wave": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 33.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 6.0
+ },
+ "whip-pan": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 58.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.0
+ },
+ "wireframe-portal-title": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 22.9,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 8.0
+ },
+ "world-map": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 26.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 14.0
+ },
+ "worley-noise": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3161,
+   "spread": 66.2,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 2.0
+ },
+ "x-post": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0636,
+   "spread": 42.3,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 5.0
+ },
+ "yt-comment-card": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0109,
+   "spread": 102.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 8.0
+ },
+ "yt-lcd-background": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 28.0,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 10.0
+ },
+ "yt-logo-intro": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 30.1,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 6.0
+ },
+ "yt-lower-third": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0148,
+   "spread": 111.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 4.5
+ },
+ "yt-prism-title": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.0187,
+   "spread": 17.4,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 6.0
+ },
+ "yt-vertical-fill": {
+  "ok": true,
+  "fits": [
+   "band"
+  ],
+  "fill": {
+   "why": "fixed 1920x1080 layout: shown whole as a band instead"
+  },
+  "band": {
+   "opaque": 0.3167,
+   "spread": 30.8,
+   "frame": "overlay",
+   "thumb": null
+  },
+  "duration": 8.0
+ }
+}

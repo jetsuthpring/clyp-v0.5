@@ -1,0 +1,338 @@
+/* Direct editing on the Preview stage: only the Studio loads this (with edits.js). Same tokens as v2.css. */
+#tabs{overflow-x:auto;scrollbar-width:none} #tabs button{white-space:nowrap;padding:9px 7px}
+.count.dHot{background:var(--accent);color:#111}
+#tab-direct{display:flex;flex-direction:column;gap:10px} #tab-direct.hidden{display:none}
+.dCard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 11px;display:flex;flex-direction:column;gap:9px}
+.dCard:empty{display:none}
+.dInfo{background:var(--accentBg);border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);border-radius:10px;padding:9px 11px;font-size:13px}
+.dHead{display:flex;align-items:center;gap:8px;font-size:13px} .dHead .timePill{font-size:12px;margin-left:auto}
+.dHint{font-size:12.5px;color:var(--muted);line-height:1.4} .dHint b{color:var(--text);font-weight:600}
+.dHintI{font-size:12px;color:var(--accent);font-weight:600;margin-left:auto;font-variant-numeric:tabular-nums}
+.dField{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);min-width:0;flex:1}
+.dField small{color:var(--dim);font-size:11px} .dField input{width:100%;padding:5px 8px;font-size:13px;font-variant-numeric:tabular-nums;color:var(--text)} .dField input:disabled,.dField textarea:disabled{opacity:.55}
+.dField textarea{width:100%;resize:vertical;font-size:14px;color:var(--text);min-height:44px}
+.dLine{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end} .dLine.acts{align-items:center} .dLine select{flex:1;min-width:0;font-size:12.5px;padding:5px 6px}
+#dInspect select{width:100%;font-size:12.5px}
+.dChips{display:flex;gap:5px;flex-wrap:wrap}
+.dChip{background:transparent;border:1px solid var(--line2);border-radius:7px;padding:2px 9px;font-size:13px;color:var(--text);cursor:pointer}
+.dChip:hover{border-color:#555} .dChip.on{background:var(--accent);border-color:var(--accent);color:#111;font-weight:650} .dChip:disabled{opacity:.5;cursor:not-allowed}
+.btn.dDanger{color:var(--bad);border-color:rgba(255,122,107,.4);background:transparent} .btn.dDanger:hover{background:rgba(255,122,107,.12)}
+.dListHead{font-size:12px;font-weight:600;color:var(--muted);margin:2px 2px 0}
+#dList details summary{cursor:pointer;font-size:12.5px;color:var(--muted);padding:4px 2px}
+.dItem{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:8px 10px;margin-top:7px}
+.dItem.done{opacity:.72} .dItem.failed{border-color:rgba(255,122,107,.45)}
+.dTop{display:flex;align-items:center;gap:7px} .dTop .timePill{font-size:11.5px;padding:2px 7px} .dSp{flex:1}
+.dTxt{font-size:13px;margin-top:5px;word-break:break-word}
+.dPill{font-size:10.5px;font-weight:700;letter-spacing:.02em;border-radius:6px;padding:2px 7px;background:var(--raised);color:var(--muted);white-space:nowrap}
+.dPill.pending{background:var(--accentBg);color:var(--accent)} .dPill.sent{background:rgba(143,181,255,.14);color:#a9c5ff} .dPill.done{background:var(--okBg);color:var(--ok)} .dPill.failed{background:rgba(255,122,107,.15);color:var(--bad)}
+.dX{background:var(--raised);border:1px solid var(--line2);border-radius:6px;padding:1px 8px;font-size:11.5px;cursor:pointer;color:var(--muted)} .dX:hover{color:var(--text)}
+.reply.bad{background:rgba(255,122,107,.12);color:#ffc2b9} .reply.bad b{color:var(--bad)}
+
+/* the bar above the timeline */
+#dBar{display:flex;align-items:center;gap:6px;margin-right:8px;min-width:0}
+.dWait{font-size:12px;color:var(--accent);font-weight:600;white-space:nowrap} .dSaved{font-size:11.5px;color:var(--muted);white-space:nowrap} .dSaved.bad{color:var(--bad)}
+#dBar .icon{font-size:15px} #dBar .icon:disabled{opacity:.3;cursor:default;background:transparent}
+
+/* the timeline */
+#lanes,#ruler{user-select:none;-webkit-user-select:none} #ruler{position:sticky;top:0;z-index:4;background:var(--surface)}
+.ev.dg{cursor:grab;touch-action:none} .ev.dDragging{cursor:grabbing;opacity:1;z-index:6;box-shadow:0 0 0 2px var(--accent)}
+.ev.sel.dg::before,.ev.sel.dg::after{content:"";position:absolute;top:1px;bottom:1px;width:3px;border-radius:2px;background:rgba(0,0,0,.55)}
+.ev.sel.dg::before{left:1px} .ev.sel.dg::after{right:1px}
+.ev.dPend{outline:1.5px dashed var(--accent);outline-offset:0} .ev.dSentEv{outline:1.5px solid #8fb5ff;outline-offset:0}
+.ev.dGone{opacity:.45;text-decoration:line-through;background-image:repeating-linear-gradient(45deg,rgba(0,0,0,.35) 0 4px,transparent 4px 8px)!important}
+.ev.dMuted{opacity:.5;background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.45) 0 3px,transparent 3px 6px)!important}
+.dGhost{position:absolute;top:4px;height:16px;border-radius:4px;border:1px dashed var(--line2);pointer-events:none}
+.dLay{position:absolute;top:4px;height:16px;border-radius:4px;font-size:10.5px;line-height:16px;color:#111;padding:0 5px;overflow:hidden;white-space:nowrap;pointer-events:none}
+.dLay.base{background:#242424} .dLay.pending{outline:1.5px dashed var(--accent)} .dLay.sent{outline:1.5px solid #8fb5ff} .dLay.keep{background:#f0b43c}
+.lane[data-lane="layout"]{cursor:crosshair}
+#dSel{position:absolute;top:2px;bottom:2px;border-radius:4px;background:var(--accentBg);border:1.5px solid var(--accent);pointer-events:none;z-index:2}
+#dGuide{position:absolute;top:0;bottom:0;width:1px;background:var(--accent);pointer-events:none;z-index:6}
+#dTip{position:absolute;top:1px;background:#f2f2f2;color:#111;font-size:11px;font-weight:600;border-radius:5px;padding:1px 6px;pointer-events:none;z-index:7;white-space:nowrap;font-variant-numeric:tabular-nums}
+.capW{border-radius:4px;padding:0 2px;cursor:text} .capW:hover{background:var(--accentBg);color:var(--text)}
+
+/* Compare versions */
+#cmpBtn{margin-left:6px} #cmpBtn.on{border-color:var(--accent);color:var(--accent)}
+#cmpBar{display:flex;align-items:center;gap:8px;padding:10px 18px 0;flex-wrap:wrap} #cmpBar select{font-size:12.5px;padding:4px 6px} #cmpBar .seg{margin-left:4px} #cmpBar .seg button{padding:3px 9px;font-size:12px}
+.cmpWarn{font-size:12px;color:var(--warn)}
+.cmpOn #stageWrap{gap:12px} .cmpOn #versionToggle{display:none}
+#stage2{position:relative;background:#000;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px var(--line);flex:none}
+#twin{width:100%;height:100%;display:block;background:#000;cursor:pointer}
+.cmpTag{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;font-weight:650;padding:2px 8px;border-radius:7px;pointer-events:none;backdrop-filter:blur(6px)}
+@media (max-width:860px){ .legend{display:none} #cmpBar{padding:8px 16px 0} }
+
+/* Visuals and the sound mix on the Edit tab */
+.dSlotRow{display:flex;align-items:center;gap:8px;width:100%;background:transparent;border:0;border-top:1px solid rgba(255,255,255,.07);padding:6px 2px;color:inherit;text-align:left;cursor:pointer;font:inherit}
+.dSlotRow:hover,.dSlotRow.on{background:rgba(255,255,255,.05)} .dSlotRow.dHas .dSlotName{color:#ffd28a} .dSlotRow.dGoneRow .dSlotName{text-decoration:line-through;opacity:.6}
+.dSlotName{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12.5px}
+.dFieldsBox{display:flex;flex-direction:column;gap:6px;margin:6px 0}
+#dMix input[type=range]{width:100%}
+#dNewNote{flex:1;min-width:0}
+
+/* AURAi: change a sound effect or the song from our library */
+.swBox{display:flex;flex-direction:column;gap:7px;margin:8px 0 4px;padding:10px;border:1px solid var(--line,rgba(255,255,255,.1));border-radius:12px;background:rgba(255,255,255,.025)}
+.swHead{display:flex;align-items:baseline;gap:8px} .swHead b{font-size:13.5px}
+.swNow{margin-left:auto;font-size:12px;color:var(--muted);max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.swSearch{width:100%;box-sizing:border-box}
+.swList{max-height:260px;overflow:auto;display:flex;flex-direction:column;gap:2px;margin:0 -4px;padding:0 4px}
+.swGroup{font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:6px 2px 2px}
+.swRow{display:grid;grid-template-columns:28px 1fr auto;align-items:center;gap:8px;padding:4px 6px;border-radius:8px;cursor:pointer}
+.swRow:hover{background:rgba(255,255,255,.05)} .swRow.on{background:rgba(255,122,26,.12)}
+.swPlay{width:26px;height:26px;border-radius:50%;border:1px solid var(--line,rgba(255,255,255,.18));background:transparent;color:var(--text);font-size:10px;cursor:pointer;padding:0}
+.swPlay.on{background:var(--accent,#ff7a1a);border-color:transparent;color:#111}
+.swName{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12.5px}
+.swRow .btn.sm{padding:3px 10px}
+
+/* AURAi timeline look (v2.css): the Edit tab's blocks match the taller rounded clips */
+#tl .dGhost{top:2px;height:var(--ch,30px);border-radius:6px;border:1px dashed #555a63}
+#tl .dLay{top:2px;height:var(--ch,30px);border-radius:6px;padding:0 8px;color:#fff;font:700 11.5px/var(--ch,30px) var(--round);box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)}
+#tl .dLay.base{background:#3b4657} #tl .dLay.keep{background:#b8861f}
+#tl #dSel{top:2px;bottom:2px;border-radius:6px}
+#tl .ev.dPend{outline-offset:-1px} #tl .ev.dSentEv{outline-offset:-1px}
+#tl .ev.dNew{box-shadow:0 0 0 1px #ff6a55,0 0 14px rgba(255,59,36,.55)}
+#tl #dBar .icon{color:var(--tl-mute);border:0;border-radius:7px} #tl #dBar .icon:hover:not(:disabled){background:#2a2d33;color:#fff} #tl .dSaved{color:var(--tl-mute);font-family:var(--round);font-weight:700} #tl .dWait{font-family:var(--round);font-weight:800}
+
+/* the song picker, AURAi style (the owner 2026-11-09): mood chips, then cover + title + artist rows, Use on the row you're on */
+.sgChips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:none}
+.sgChips::-webkit-scrollbar{display:none}
+.sgChip{flex:none;border:1.5px solid #3a3d44;background:transparent;color:#b7bcc4;border-radius:99px;padding:5px 11px;font:700 12px/1 "Nunito",ui-rounded,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.sgChip i{font-style:normal;opacity:.55;margin-left:3px}
+.sgChip:hover{border-color:#555a63;color:#fff}
+.sgChip.on{background:#fff;border-color:#fff;color:#16171a}
+.swList.sgList{max-height:430px;gap:4px}
+.sgGroup{font:800 12px/1 "Nunito",ui-rounded,system-ui,sans-serif;color:#8b9099;margin:12px 4px 4px} .sgGroup:first-child{margin-top:4px} .sgGroup i{font-style:normal;opacity:.6;margin-left:3px}
+.sgRow{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:12px;padding:6px;border-radius:12px;cursor:pointer;transition:background-color .12s}
+.sgRow:hover,.sgRow.playing{background:rgba(255,255,255,.06)}
+.sgRow.on{background:rgba(255,59,36,.12)}
+.sgCover{position:relative;width:52px;height:52px;border-radius:8px;overflow:hidden;background:#2a2d33}
+.sgCover img{width:100%;height:100%;object-fit:cover;display:block}
+.sgPlay{position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.38);color:#fff;opacity:0;transition:opacity .12s}
+.sgPlay path{fill:currentColor} .sgPlay .pa{display:none}
+.sgRow:hover .sgPlay,.sgRow.playing .sgPlay{opacity:1}
+.sgRow.playing .sgPlay .pl{display:none} .sgRow.playing .sgPlay .pa{display:block}
+.sgText{min-width:0;display:flex;flex-direction:column;gap:3px}
+.sgText b{font:700 14px/1.2 "Nunito",ui-rounded,system-ui,sans-serif;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sgText span{font-size:12.5px;color:#8b9099;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sgRow .sgUse{opacity:0;pointer-events:none;transition:opacity .12s;border-radius:10px;padding:6px 14px;font-weight:800}
+.sgRow:hover .sgUse,.sgRow.playing .sgUse,.sgRow.on .sgUse{opacity:1;pointer-events:auto}
+
+/* the Edit panel, cleaner (the owner 2026-11-09: "desgin this side panel more clean and neat"): borderless soft cards, one type scale,
+   even buttons, calm inputs, the mix values on the right */
+#tab-direct{gap:12px}
+#tab-direct .dCard{background:var(--panel);border:0;border-radius:16px;padding:14px 16px;gap:10px}
+#tab-direct .dInfo{border-radius:14px;padding:11px 14px}
+#tab-direct .dHead{gap:9px;min-height:24px}
+#tab-direct .dHead b{font:800 14px/1.2 "Nunito",ui-rounded,system-ui,sans-serif;letter-spacing:.005em}
+#tab-direct .dHead .dot{width:9px;height:9px;border-radius:3px}
+#tab-direct .dHint{font-size:12.5px;line-height:1.5;color:var(--muted)}
+#tab-direct .dHint b{font-weight:700}
+#tab-direct .dLine{gap:8px}
+#tab-direct .dLine > .btn{flex:1 1 0;min-width:0}
+#tab-direct .btn.sm{height:36px;padding:0 14px;border:0;border-radius:11px;background:var(--raised);color:var(--text);font:700 13px/1 "Nunito",ui-rounded,system-ui,sans-serif;overflow:hidden;text-overflow:ellipsis}
+#tab-direct .btn.sm:hover:not(:disabled){background:#353029}
+#tab-direct .btn.sm.primary{background:var(--accent);color:#fff} #tab-direct .btn.sm.primary:hover:not(:disabled){background:var(--accent2)}
+#tab-direct .btn.sm.ghost{background:transparent;color:var(--muted)} #tab-direct .btn.sm.ghost:hover:not(:disabled){background:var(--raised);color:var(--text)}
+#tab-direct .btn.dDanger{background:rgba(255,122,107,.1);color:var(--bad)} #tab-direct .btn.dDanger:hover:not(:disabled){background:rgba(255,122,107,.18)}
+#tab-direct .btn.sm:disabled{opacity:.45}
+#tab-direct .dField{gap:6px;font-size:12px;font-weight:600;color:var(--muted)}
+#tab-direct .dField small{font-weight:500}
+#tab-direct input:not([type=range]):not([type=checkbox]),#tab-direct select,#tab-direct textarea{background:var(--bg);border:1px solid var(--line2);border-radius:11px;color:var(--text);font-size:13.5px;box-sizing:border-box;transition:border-color .12s,box-shadow .12s}
+#tab-direct input:not([type=range]):not([type=checkbox]),#tab-direct select{height:36px;padding:0 12px}
+#tab-direct textarea{padding:9px 12px;line-height:1.45}
+#tab-direct input:focus,#tab-direct select:focus,#tab-direct textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accentBg)}
+#tab-direct .dLine select{font-size:13.5px;padding:0 12px}
+#tab-direct input[type=range]{accent-color:var(--accent);height:18px;margin:0}
+#dMix .dField > span{display:flex;justify-content:space-between;align-items:baseline;color:var(--text);font-size:12.5px}
+#dMix .dField > span small{color:var(--muted);font-variant-numeric:tabular-nums}
+#tab-direct .dSlotRow{border-top:0;border-radius:11px;padding:8px 8px;gap:10px}
+#tab-direct .dSlotName{font-size:13px}
+#tab-direct .dListHead{font:800 14px/1.2 "Nunito",ui-rounded,system-ui,sans-serif;color:var(--text);margin:6px 4px 2px}
+#tab-direct .dItem{border:0;border-radius:14px;padding:11px 13px;margin-top:8px}
+#tab-direct .dItem.failed{box-shadow:inset 0 0 0 1px rgba(255,122,107,.45)}
+#tab-direct .dPill{border-radius:99px;padding:3px 9px}
+#tab-direct .dX{border:0;border-radius:8px;padding:3px 9px;background:var(--raised)}
+#tab-direct #dList details summary{padding:8px 4px 2px;font-weight:600}
+#tab-direct .swBox{border:0;background:rgba(255,255,255,.03);border-radius:14px;padding:12px}
+#tab-direct .swRow .btn.sm{height:28px;padding:0 11px;border-radius:9px;font-size:12px;flex:none}
+#tab-direct .sgRow .btn.sm{height:32px;padding:0 15px;border-radius:10px;flex:none}
+#tab-direct .swBox .btn.sm.ghost{align-self:flex-start}
+#tab-direct input:not([type=range]):not([type=checkbox]),#tab-direct select,#tab-direct textarea{font-weight:500}
+#tab-direct .dChips{gap:6px}
+#tab-direct .dChip{border-radius:99px;padding:5px 12px;font-size:13px;border:1.5px solid var(--line2)}
+#tab-direct .dChip.on{color:#fff;font-weight:700}
+/* sound rows: the Use button shows on the row you point at (it was a red button on every row) */
+#tab-direct .swRow{padding:6px 8px;border-radius:10px}
+#tab-direct .swRow .btn.sm{opacity:0;pointer-events:none;transition:opacity .12s}
+#tab-direct .swRow:hover .btn.sm,#tab-direct .swRow.on .btn.sm,#tab-direct .swRow:has(.swPlay.on) .btn.sm{opacity:1;pointer-events:auto}
+#tab-direct .swRow:has(.swPlay.on){background:rgba(255,255,255,.06)}
+#tab-direct .swPlay{border:0;background:var(--raised)}
+/* our library inside Pictures, clips and graphics (the same library as Visuals → Add yours) */
+.lbGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:360px;overflow:auto;padding:2px;margin:0 -2px}
+.lbTile{display:flex;flex-direction:column;gap:6px;padding:6px;border:0;border-radius:12px;background:rgba(255,255,255,.03);color:inherit;text-align:left;cursor:pointer;font:inherit;transition:background-color .12s,box-shadow .12s}
+.lbTile:hover{background:rgba(255,255,255,.07)}
+.lbTile.on{box-shadow:inset 0 0 0 2px var(--accent);background:var(--accentBg)}
+.lbImg{display:block;aspect-ratio:16/10;border-radius:8px;overflow:hidden;background:#0d0c0b}
+.lbImg img{width:100%;height:100%;object-fit:contain;display:block}
+.lbName{font:700 12px/1.25 "Nunito",ui-rounded,system-ui,sans-serif;color:var(--text);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:30px}
+.lbFoot:empty{display:none} .lbFoot{display:flex;flex-direction:column;gap:8px;padding-top:4px}
+.lbAbout{display:flex;flex-direction:column;gap:3px} .lbAbout b{font:800 13px/1.25 "Nunito",ui-rounded,system-ui,sans-serif} .lbAbout span{font-size:12px;line-height:1.45;color:var(--muted)}
+#tab-direct .btn:focus-visible{outline:none;box-shadow:0 0 0 3px var(--accentBg)}
+/* library cards in the edit's own frame: 9:16 three across, 16:9 two across; the full-screen preview plays inside on hover */
+.lbGrid{grid-template-columns:repeat(3,minmax(0,1fr));max-height:420px} .lbGrid.wide{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lbImg{position:relative;aspect-ratio:9/16} .lbGrid.wide .lbImg{aspect-ratio:16/9}
+.lbImg.full img{object-fit:cover}
+.lbLive{position:absolute;left:0;top:0;border:0;transform-origin:0 0;pointer-events:none;opacity:0;transition:opacity .2s} .lbLive.on{opacity:1}
+/* AURAi 2026-11-09: library cards play live over a frame of this video; the picked one carries its own Use button and previews on the video */
+.lbImg.full{background:#0d0c0b center/cover no-repeat}
+.lbImg.isLive img{opacity:0}
+.lbImg .lbUse{position:absolute;left:6px;right:6px;bottom:6px;z-index:2;justify-content:center;min-height:30px;font-size:12px;box-shadow:0 4px 14px rgba(0,0,0,.45)}
+#lbStage{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden}
+#lbStage iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;opacity:0;transition:opacity .2s}
+#lbStage iframe.on{opacity:1}
+.lbStageTag{position:absolute;right:8px;bottom:8px;z-index:2;padding:3px 8px;border-radius:999px;background:var(--accent,#ff3b24);color:#fff;font-size:10px;font-weight:700;letter-spacing:.02em}
+
+/* ---------- the Edit tab in categories (one at a time, no long scroll) and the live mixer's marker ---------- */
+#tab-direct .dOff{display:none!important}
+.dCats{position:sticky;top:0;z-index:3;display:flex;flex-wrap:wrap;gap:5px;padding:2px 0 8px;background:var(--bg,#0c0b0a)}
+.dCat{display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 10px;border:2px solid var(--line2,#3a332d);border-radius:12px;
+  background:var(--panel,#171412);color:var(--muted,#b0a69b);font:800 12.5px/1 "Nunito",ui-rounded,system-ui,sans-serif;cursor:pointer;
+  box-shadow:0 3px 0 var(--line2,#3a332d);margin-bottom:3px;transition:transform .08s,box-shadow .08s,background .15s,color .15s}
+.dCat:hover{color:var(--text,#fbf7f2)}
+.dCat:active{transform:translateY(3px);box-shadow:0 0 0 var(--line2,#3a332d)}
+.dCat.on{background:#2e0d13;border-color:#8c1b2e;color:#ff7a8c;box-shadow:0 3px 0 #8c1b2e}
+.dCatN{font-style:normal;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--accent,#c8102e);color:#fff;font-size:11px;line-height:18px;text-align:center}
+#tab-direct .dHint.dLive{display:flex;align-items:center;gap:8px;color:var(--text,#fbf7f2)}
+.dLiveDot{flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:#58cc02;box-shadow:0 0 0 0 rgba(88,204,2,.6);animation:dLivePulse 1.6s ease-out infinite}
+@keyframes dLivePulse{70%{box-shadow:0 0 0 7px rgba(88,204,2,0)}100%{box-shadow:0 0 0 0 rgba(88,204,2,0)}}
+@media (prefers-reduced-motion:reduce){.dLiveDot{animation:none}.dCat{transition:none}}
+
+/* Live sound (2026-11-10, the owner: "can we make the timeline live?"): sound changes are heard at once and saved for the export,
+   never sent. A live change gets a solid brand ring on the timeline (waiting edits keep their dashed one). Tokens only. */
+#tl .ev.dLiveEv{outline:1.5px solid var(--selInk,#17607f);outline-offset:-1px}
+#tl .ev.dNew.dLiveEv{box-shadow:0 0 0 2px var(--accent)}
+#tl .ev.dLiveEv.dGone{outline-style:solid}
+.dPill.live{background:var(--okBg);color:var(--ok)}
+.dLiveSum{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 4px;padding:9px 11px;border-radius:10px;background:var(--selBg);color:var(--text);font-size:12.5px;line-height:1.4}
+.dLiveSum span{flex:1 1 180px;min-width:0}
+.dLiveSum b{color:var(--selInk)}
+
+/* Simple timeline (the owner 2026-11-10): Layout blocks are named and clickable; a clicked edit says what it is */
+#tl .dLay.dSec { pointer-events: auto; cursor: pointer; text-overflow: ellipsis; }
+#tl .dLay.dSec:hover { filter: brightness(1.15); }
+#tl .dLay.dSec.sel { box-shadow: 0 0 0 2px var(--panel, #fff), 0 0 0 4px var(--selInk, #1f6f92); }
+.dWhat { font-size: 14px; line-height: 1.45; color: var(--text); margin: 2px 0 8px; }
+.dWhen { font-size: 12.5px; color: var(--muted); margin: -4px 0 10px; font-variant-numeric: tabular-nums; }
+
+/* live graphic sizes: the composition itself over the video while a size differs from the preview (edits.js LG) */
+/* no fade: a fade shows the rendered video and the live page at once, two heads for 0.15 s (the owner 2026-12-05) */
+#lgStage{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden;opacity:0;visibility:hidden}
+#lgStage.on{opacity:1;visibility:visible}
+#lgStage iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:#000}
+
+/* the video is the canvas: click a graphic to pick it, drag to move, drag a corner to resize (edits.js lgHitLayer) */
+#lgStage iframe.lgGhost{background:transparent;opacity:0}
+#lgStage iframe.lgGhost.on{opacity:1}
+#dHit{position:absolute;inset:0;z-index:4}
+#dPick{position:absolute;z-index:5;pointer-events:none;border:1.5px solid #82C8E5;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+#dPick.hidden{display:none}
+#dPick i{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;background:#fff;border:1.5px solid #82C8E5;border-radius:2px}
+#dPick i[data-c=nw]{left:0;top:0}#dPick i[data-c=ne]{left:100%;top:0}#dPick i[data-c=sw]{left:0;top:100%}#dPick i[data-c=se]{left:100%;top:100%}
+#tl .ev.tlFlash{animation:tlFlash .9s ease-out}
+@keyframes tlFlash{0%,40%{box-shadow:0 0 0 3px #82C8E5,0 0 12px 2px rgba(130,200,229,.9)}100%{box-shadow:0 0 0 2px var(--tl-ink,#1f6f92)}}
+#dPick i[data-c=n],#dPick i[data-c=s],#dPick i[data-c=e],#dPick i[data-c=w]{display:none}
+#dPick.crop{border-width:2px}
+#dPick.crop i{background:#82C8E5;border-color:#fff}
+#dPick.crop i[data-c=n],#dPick.crop i[data-c=s]{display:block;left:50%;width:22px;height:6px;margin:-3px 0 0 -11px;border-radius:3px}
+#dPick.crop i[data-c=n]{top:0}#dPick.crop i[data-c=s]{top:100%}
+#dPick.crop i[data-c=e],#dPick.crop i[data-c=w]{display:block;top:50%;width:6px;height:22px;margin:-11px 0 0 -3px;border-radius:3px}
+#dPick.crop i[data-c=w]{left:0}#dPick.crop i[data-c=e]{left:100%}
+.dCropOn{background:#82C8E5 !important;color:#0d2a36 !important;border-color:#82C8E5 !important}
+#tl .ev.dLiveCut{background:repeating-linear-gradient(135deg,#1f6f92 0 5px,#82C8E5 5px 10px) !important;opacity:.9;cursor:pointer}
+/* the timeline bar's undo / redo / send (the owner 2026-11-10: "i dont like this design", "more neat and simple clean") */
+#tl #dBar{gap:2px}
+#tl #dBar .tb:disabled{opacity:.35;cursor:default;background:transparent}
+#tl #dBar .dSend{display:inline-flex;align-items:center;gap:7px;height:28px;margin-left:6px;padding:0 5px 0 12px;border-radius:8px;font:700 12.5px/1 var(--round);box-shadow:none;transform:none}
+#tl #dBar .dSend .dCount{display:inline-flex;align-items:center;justify-content:center;min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:#fff;color:#1f6f92;font-size:11.5px;font-weight:800}
+#tl #dBar .dSend:disabled .dCount{background:rgba(255,255,255,.6)}
+
+/* splits on the Cuts row (⌘B / S) and the piece picked between them */
+#tl .dSplit{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:#1f6f92;pointer-events:none;z-index:3}
+#tl #dSelC{position:absolute;top:2px;bottom:2px;border-radius:6px;background:var(--accentBg);border:1.5px solid var(--accent);pointer-events:none;z-index:2}
+
+/* the outline of a picked item that is burnt into the video (selOutline, 2026-11-12) */
+#dSelOut{position:absolute;z-index:6;pointer-events:none;border:2px solid #38bdf8;border-radius:8px;box-shadow:0 0 0 1px rgba(0,0,0,.35),0 0 14px rgba(56,189,248,.55);transition:left .12s,top .12s,width .12s,height .12s}
+#dSelOut.hidden{display:none}
+#dSelOut b{position:absolute;left:-2px;top:-22px;background:#38bdf8;color:#04202c;font:600 11px/1 system-ui,sans-serif;padding:4px 7px;border-radius:5px;white-space:nowrap}
+#dSelOut.low b{top:auto;bottom:-22px}
+/* the Music row as a sound clip (2026-11-16): its waveform, shaped as you hear it, and a volume line to drag (edits.js mwDraw) */
+#tl .lane[data-lane="music"] .ev{padding-top:0}
+#tl .lane[data-lane="music"] .ev .evL{position:relative;z-index:2;text-shadow:0 1px 2px rgba(0,0,0,.45)}
+#tl .ev .mwave{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:1}
+#tl .ev .mwave .mwBars{fill:rgba(255,255,255,.34);stroke:rgba(255,255,255,.55);stroke-width:.6;stroke-linejoin:round}
+#tl .ev .mwave .mwLine{stroke:#fff;stroke-width:1.6;fill:none;opacity:.95;filter:drop-shadow(0 0 1px rgba(0,0,0,.5))}
+#tl .ev .mwave .mwHit{stroke:transparent;stroke-width:14;fill:none;pointer-events:stroke;cursor:ns-resize}
+#tl .ev.mwDragging .mwLine,#tl .ev .mwave .mwHit:hover+.mwLine{stroke:#ffd84d}
+#tl .ev .mwTip{position:absolute;z-index:3;padding:1px 6px;border-radius:5px;background:rgba(0,0,0,.78);color:#fff;font:600 11px/16px var(--kf-sans,system-ui);pointer-events:none;white-space:nowrap}
+/* colours for the picked piece (2026-11-16): Text and Accent swatches, any colour, every caption */
+.dColRow{display:flex;flex-direction:column;gap:6px}
+.dColRow>span{font-size:12px;opacity:.75}
+.dSws{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.dSw{width:22px;height:22px;border-radius:50%;border:1px solid rgba(127,127,127,.45);padding:0;cursor:pointer;box-shadow:inset 0 0 0 2px rgba(0,0,0,.08)}
+.dSw.on{outline:2px solid var(--accent,#ff3b30);outline-offset:2px}
+.dSwPick{width:26px;height:24px;padding:0;border:1px solid rgba(127,127,127,.45);border-radius:6px;background:none;cursor:pointer}
+.dColAll{display:flex;align-items:center;gap:6px;font-size:12px;opacity:.85;cursor:pointer}
+.dColSeg{display:flex;gap:6px}
+.dColF{display:flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;border:1px solid rgba(127,127,127,.35);background:none;color:inherit;font-size:12px;cursor:pointer}
+.dColF.on{border-color:var(--accent,#ff3b30);background:rgba(127,127,127,.12)}
+.dColF i{width:12px;height:12px;border-radius:50%;border:1px solid rgba(127,127,127,.5);display:inline-block}
+.dColAny{display:flex;align-items:center;gap:8px;font-size:12px;opacity:.85;cursor:pointer}
+
+/* "From the footage": four colours by job, read from the video (the owner 2026-11-16) */
+.dFootSws { gap: 8px; }
+.dFootSw { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 0; border: 0; background: none; cursor: pointer; color: inherit; font: inherit; }
+.dFootSw i { display: block; width: 28px; height: 28px; border-radius: 8px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.18); }
+.dFootSw.on i { box-shadow: 0 0 0 2px var(--accent, #fff); }
+.dFootSw small { font-size: 10px; opacity: .7; line-height: 1; }
+.dFootWait { font-size: 11px; opacity: .6; font-style: normal; }
+.dFootSrc { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.dFootChip { font: inherit; font-size: 10.5px; padding: 3px 8px; border-radius: 999px; border: 1px solid rgba(255,255,255,.16); background: none; color: inherit; opacity: .75; cursor: pointer; }
+.dFootChip.on { opacity: 1; border-color: currentColor; }
+
+/* Suggested for this moment (2026-11-27): Claude's pick + 2-3 other sounds above the library list */
+.swSug{display:flex;flex-direction:column;gap:2px;margin:0 -4px 6px;padding:0 4px}
+.swSugRow{align-items:start}
+.swSugText{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px;white-space:normal}
+.swSugText b{font-weight:600}
+.swSugText small{flex-basis:100%;font-size:11.5px;color:var(--muted);line-height:1.35;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.swTag{font-style:normal;font-size:10.5px;padding:1px 6px;border-radius:999px;background:rgba(255,122,26,.14);color:var(--accent,#ff7a1a)}
+#tab-direct .swSugRow .btn.sm{opacity:1;pointer-events:auto}   /* only 3-4 suggestions: their Use shows without hovering */
+
+/* Split at the playhead (2026-11-27): the pieces of a block, a deleted piece struck through, the picked piece outlined */
+#lanes .ev .dPc{position:absolute;top:0;bottom:0;pointer-events:none;box-sizing:border-box;border-radius:inherit}
+#lanes .ev .dPc.cutL{border-left:2px solid rgba(255,255,255,.92);border-radius:0}
+#lanes .ev .dPc.off{background:repeating-linear-gradient(135deg,rgba(0,0,0,.6) 0 4px,rgba(0,0,0,.28) 4px 8px)}
+#lanes .ev .dPc.sel{box-shadow:inset 0 0 0 2px #fff}
+
+/* ---------- CapCut timeline (2026-12-03): Video row clips, trim handles, transitions */
+.lane[data-lane="picture"] .vseg{position:absolute;top:0;bottom:0;box-sizing:border-box;border:1.5px solid rgba(255,255,255,.0);border-left:2px solid rgba(255,255,255,.9);border-radius:6px;cursor:pointer;z-index:2;touch-action:none}
+.lane[data-lane="picture"] .vseg:first-of-type{border-left-color:transparent}
+.lane[data-lane="picture"] .vseg:hover{background:rgba(255,255,255,.10)}
+.lane[data-lane="picture"] .vseg.sel{border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.35),inset 0 0 0 1px rgba(0,0,0,.25);z-index:3}
+.lane[data-lane="picture"] .vseg.vcut{background:repeating-linear-gradient(135deg,rgba(17,19,24,.72) 0 5px,rgba(17,19,24,.45) 5px 10px)}
+.lane[data-lane="picture"] .vseg.vcut::after{content:"Cut";position:absolute;left:6px;top:50%;transform:translateY(-50%);font:600 10px/1 var(--round,sans-serif);color:#fff;opacity:.85}
+.lane[data-lane="picture"] .vseg.vDrag{z-index:5;border-color:#fff}
+#lanes .dHdl{position:absolute;top:0;bottom:0;width:9px;z-index:7;background:#fff;border:1px solid rgba(0,0,0,.28);box-sizing:border-box;cursor:ew-resize;touch-action:none;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+#lanes .dHdl.l{border-radius:5px 0 0 5px} #lanes .dHdl.r{border-radius:0 5px 5px 0}
+#lanes .dHdl::after{content:"";position:absolute;left:3px;top:30%;bottom:30%;width:1.5px;background:rgba(0,0,0,.45);border-radius:1px}
+#lanes .dHdl:hover{background:#f1f3f6}
+#lanes:has(.dDragging) .dHdl.eH,#lanes:has(.vDrag) .dHdl.vH{display:none}
+.lane[data-lane="trans"]{position:relative}
+.lane[data-lane="trans"][data-empty]::before{content:attr(data-empty);position:absolute;left:10px;top:50%;transform:translateY(-50%);font-size:11px;color:var(--tl-mute,#888)}
+.lane[data-lane="trans"] .trPlus{position:absolute;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;border:1px solid rgba(0,0,0,.18);background:#fff;color:#4b5260;font:600 13px/15px var(--round,sans-serif);padding:0;cursor:pointer;opacity:.55;z-index:2;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.lane[data-lane="trans"]:hover .trPlus{opacity:1} .lane[data-lane="trans"] .trPlus:hover{background:#c2410c;color:#fff;border-color:#c2410c;transform:scale(1.12)}
+.lane[data-lane="trans"] .trx{position:absolute;top:3px;bottom:3px;border-radius:6px;background:linear-gradient(90deg,#f97316,#c2410c 50%,#f97316);color:#fff;font:600 10.5px/1 var(--round,sans-serif);display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap;cursor:grab;z-index:3;touch-action:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.lane[data-lane="trans"] .trx.sel{box-shadow:0 0 0 2px #fff,0 0 0 3px rgba(0,0,0,.3);z-index:4}
+.trKinds{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}
+.trKinds button.on{background:#c2410c;color:#fff;border-color:#c2410c}
+.dField.trLen{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px}
+.dField.trLen input{width:100%;accent-color:#c2410c}
+#tab-direct .dLine.trActs > .btn{flex:1 1 auto;min-width:max-content}   /* each button as wide as its words; the row wraps instead of cutting a label off */

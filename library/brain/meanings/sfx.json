@@ -1,0 +1,2267 @@
+{
+ "sfx:alert-soft": {
+  "sound": "soft gentle alert tone",
+  "use_for": [
+   "a soft heads-up",
+   "a gentle warning",
+   "an important note appears",
+   "a notification moment"
+  ]
+ },
+ "sfx:amb_city_traffic_walla": {
+  "sound": "city traffic with crowd chatter",
+  "use_for": [
+   "outdoor b-roll bed",
+   "a street scene",
+   "establishing a place",
+   "a busy city b-roll"
+  ]
+ },
+ "sfx:amb_park_birds_wind_traffic": {
+  "sound": "park birds and wind with distant traffic",
+  "use_for": [
+   "a park b-roll bed",
+   "a calm outdoor scene",
+   "establishing a place",
+   "a walk-and-talk outdoors"
+  ]
+ },
+ "sfx:ambience-office-busy-45s": {
+  "sound": "busy office ambience with chatter and keyboards",
+  "use_for": [
+   "office or work b-roll",
+   "a corporate scene bed",
+   "a hustle or job topic",
+   "a workplace story"
+  ]
+ },
+ "sfx:ambience-office-hvac-45s": {
+  "sound": "quiet office air-con hum",
+  "use_for": [
+   "a bed under graphics",
+   "a green-screen insert",
+   "a quiet full-graphic insert",
+   "filling dead silence"
+  ]
+ },
+ "sfx:ambience-room-tone-30s": {
+  "sound": "neutral quiet room tone",
+  "use_for": [
+   "a bed under graphics",
+   "a green-screen insert",
+   "a quiet full-graphic insert",
+   "filling dead silence"
+  ]
+ },
+ "sfx:appear": {
+  "sound": "short soft pop-in blip",
+  "use_for": [
+   "something appears on screen",
+   "a text pop-in",
+   "an icon appears",
+   "a picture card lands"
+  ]
+ },
+ "sfx:back-nav": {
+  "sound": "tiny ui back click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a ui back step"
+  ]
+ },
+ "sfx:beep-short": {
+  "sound": "short electronic beep",
+  "use_for": [
+   "a censor or bleep",
+   "a timer beep",
+   "a ui confirmation",
+   "a quick alert"
+  ]
+ },
+ "sfx:bell-ding": {
+  "sound": "single bell ding",
+  "use_for": [
+   "a new section opens",
+   "a chart state changes",
+   "an idea lands",
+   "a lightbulb moment"
+  ]
+ },
+ "sfx:bell_chime_soft": {
+  "sound": "soft ringing bell chime with long tail",
+  "use_for": [
+   "a new section opens",
+   "a chart state changes",
+   "a chapter title",
+   "a calm ending"
+  ]
+ },
+ "sfx:bells_reverse_riser": {
+  "sound": "reversed bells swelling up",
+  "use_for": [
+   "build-up before a reveal",
+   "a dreamy transition",
+   "a magical moment",
+   "a flashback"
+  ]
+ },
+ "sfx:birds_morning": {
+  "sound": "morning birdsong ambience",
+  "use_for": [
+   "morning routine b-roll",
+   "a sunrise scene",
+   "a calm nature bed",
+   "a fresh start moment"
+  ]
+ },
+ "sfx:body_on_mat_thud": {
+  "sound": "body landing on a mat thud",
+  "use_for": [
+   "a fall or knockdown",
+   "a workout or gym moment",
+   "a hard landing",
+   "a takedown or fail"
+  ]
+ },
+ "sfx:book-close": {
+  "sound": "book snapping shut",
+  "use_for": [
+   "a photo settles into place",
+   "a card lands",
+   "ending a topic",
+   "a case closed moment"
+  ]
+ },
+ "sfx:book-open": {
+  "sound": "book cover opening",
+  "use_for": [
+   "a note or page appears",
+   "a document comes in",
+   "starting a story",
+   "a lesson begins"
+  ]
+ },
+ "sfx:breath_exhale_effort": {
+  "sound": "effortful exhale breath",
+  "use_for": [
+   "a tough moment",
+   "relief after effort",
+   "a workout rep",
+   "a tired sigh"
+  ]
+ },
+ "sfx:calculator-keys": {
+  "sound": "calculator buttons tapped",
+  "use_for": [
+   "doing the math",
+   "a cost breakdown",
+   "numbers being added",
+   "a budget moment"
+  ]
+ },
+ "sfx:camera_shutter": {
+  "sound": "camera shutter click",
+  "use_for": [
+   "a photo snapshot",
+   "a freeze frame",
+   "a screenshot moment",
+   "a picture appears"
+  ]
+ },
+ "sfx:cash-register-cha-ching": {
+  "sound": "cash register cha-ching",
+  "use_for": [
+   "money earned",
+   "a sale made",
+   "a price reveal",
+   "a profit moment"
+  ]
+ },
+ "sfx:check-mark": {
+  "sound": "short positive check blip",
+  "use_for": [
+   "the right answer",
+   "a tick on screen",
+   "a small win",
+   "a goal achieved"
+  ]
+ },
+ "sfx:click-mouse": {
+  "sound": "mouse click",
+  "use_for": [
+   "a cursor clicks",
+   "a button pressed",
+   "a word lands on screen",
+   "a screen recording click"
+  ]
+ },
+ "sfx:click-sharp": {
+  "sound": "very short sharp click",
+  "use_for": [
+   "each list item appears",
+   "a checklist step ticks",
+   "a bullet point lands",
+   "a quick item count"
+  ]
+ },
+ "sfx:click-soft-2": {
+  "sound": "tiny soft click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a number pops in"
+  ]
+ },
+ "sfx:click-soft": {
+  "sound": "soft click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a number pops in"
+  ]
+ },
+ "sfx:clock-tick": {
+  "sound": "single clock tick",
+  "use_for": [
+   "a clock graphic",
+   "a deadline",
+   "time passing",
+   "a countdown step"
+  ]
+ },
+ "sfx:clock_ticking": {
+  "sound": "steady clock ticking loop",
+  "use_for": [
+   "a deadline countdown",
+   "time running out",
+   "waiting tension",
+   "a clock graphic"
+  ]
+ },
+ "sfx:coin-clink": {
+  "sound": "single coin clink",
+  "use_for": [
+   "coins on screen",
+   "a price or cost",
+   "money saved or earned",
+   "a payment moment"
+  ]
+ },
+ "sfx:coin-drop": {
+  "sound": "coin dropping on a surface",
+  "use_for": [
+   "coins on screen",
+   "a price or cost",
+   "money saved or earned",
+   "a small saving"
+  ]
+ },
+ "sfx:coins-clink-sequence": {
+  "sound": "several coins clinking",
+  "use_for": [
+   "coins on screen",
+   "a price or cost",
+   "money saved or earned",
+   "a payment moment"
+  ]
+ },
+ "sfx:coins-handful-1": {
+  "sound": "handful of coins jingling",
+  "use_for": [
+   "coins on screen",
+   "a price or cost",
+   "money saved or earned",
+   "a payment moment"
+  ]
+ },
+ "sfx:coins-handful-2": {
+  "sound": "short handful of coins",
+  "use_for": [
+   "coins on screen",
+   "a price or cost",
+   "money saved or earned",
+   "a payment moment"
+  ]
+ },
+ "sfx:copy-pluck": {
+  "sound": "short plucky blip",
+  "use_for": [
+   "copy or paste on screen",
+   "a text pop-in",
+   "a small ui action",
+   "a light playful beat"
+  ]
+ },
+ "sfx:countdown-beeps-3-2-1": {
+  "sound": "3-2-1 countdown beeps",
+  "use_for": [
+   "a countdown",
+   "a race start",
+   "a launch moment",
+   "before a reveal"
+  ]
+ },
+ "sfx:cp-backspace": {
+  "sound": "keyboard backspace taps",
+  "use_for": [
+   "text being deleted",
+   "a correction on screen",
+   "rewriting a word",
+   "typing on screen"
+  ]
+ },
+ "sfx:cp-break-drop": {
+  "sound": "unclear: break-down drop hit",
+  "use_for": [
+   "a beat drop",
+   "a hard transition",
+   "a dramatic shift",
+   "a reveal impact"
+  ]
+ },
+ "sfx:cp-camera-flash": {
+  "sound": "camera flash pop",
+  "use_for": [
+   "a photo snapshot",
+   "a flash transition",
+   "a freeze frame",
+   "a picture appears"
+  ]
+ },
+ "sfx:cp-click-1": {
+  "sound": "ui click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a number pops in",
+   "a button pressed"
+  ]
+ },
+ "sfx:cp-click-10": {
+  "sound": "ui click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a number pops in",
+   "a button pressed"
+  ]
+ },
+ "sfx:cp-click-2": {
+  "sound": "ui click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a number pops in",
+   "a button pressed"
+  ]
+ },
+ "sfx:cp-click-3": {
+  "sound": "ui click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a number pops in",
+   "a button pressed"
+  ]
+ },
+ "sfx:cp-click-4": {
+  "sound": "ui click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a number pops in",
+   "a button pressed"
+  ]
+ },
+ "sfx:cp-click-5": {
+  "sound": "ui click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a number pops in",
+   "a button pressed"
+  ]
+ },
+ "sfx:cp-click-6": {
+  "sound": "slightly longer ui click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a number pops in",
+   "a button pressed"
+  ]
+ },
+ "sfx:cp-click-7": {
+  "sound": "ui click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a number pops in",
+   "a button pressed"
+  ]
+ },
+ "sfx:cp-click-8": {
+  "sound": "slightly longer ui click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a number pops in",
+   "a button pressed"
+  ]
+ },
+ "sfx:cp-click-9": {
+  "sound": "slightly longer ui click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a number pops in",
+   "a button pressed"
+  ]
+ },
+ "sfx:cp-coin-click": {
+  "sound": "coin click",
+  "use_for": [
+   "coins on screen",
+   "a price or cost",
+   "money saved or earned",
+   "a payment moment"
+  ]
+ },
+ "sfx:cp-coins": {
+  "sound": "short coins jingle",
+  "use_for": [
+   "coins on screen",
+   "a price or cost",
+   "money saved or earned",
+   "a payment moment"
+  ]
+ },
+ "sfx:cp-correct-1": {
+  "sound": "quiet correct ding",
+  "use_for": [
+   "the right answer",
+   "a tick on screen",
+   "a small win",
+   "a goal achieved",
+   "a checkmark appears"
+  ]
+ },
+ "sfx:cp-correct-2": {
+  "sound": "quiet correct ding",
+  "use_for": [
+   "the right answer",
+   "a tick on screen",
+   "a small win",
+   "a goal achieved",
+   "a checkmark appears"
+  ]
+ },
+ "sfx:cp-correct-3": {
+  "sound": "quiet correct ding",
+  "use_for": [
+   "the right answer",
+   "a tick on screen",
+   "a small win",
+   "a goal achieved",
+   "a checkmark appears"
+  ]
+ },
+ "sfx:cp-correct-4": {
+  "sound": "quiet correct ding",
+  "use_for": [
+   "the right answer",
+   "a tick on screen",
+   "a small win",
+   "a goal achieved",
+   "a checkmark appears"
+  ]
+ },
+ "sfx:cp-correct-5": {
+  "sound": "quiet correct ding",
+  "use_for": [
+   "the right answer",
+   "a tick on screen",
+   "a small win",
+   "a goal achieved",
+   "a checkmark appears"
+  ]
+ },
+ "sfx:cp-counter-1": {
+  "sound": "ticking number counter",
+  "use_for": [
+   "a number counts up",
+   "a big number lands",
+   "a graph grows",
+   "a stat reveal"
+  ]
+ },
+ "sfx:cp-counter-2": {
+  "sound": "short number counter tick",
+  "use_for": [
+   "a number counts up",
+   "a big number lands",
+   "a graph grows",
+   "a stat reveal"
+  ]
+ },
+ "sfx:cp-decline-1": {
+  "sound": "declined error tone",
+  "use_for": [
+   "a wrong answer",
+   "a red x appears",
+   "a mistake or fail",
+   "a declined card",
+   "a bad example"
+  ]
+ },
+ "sfx:cp-deep-whoosh-1": {
+  "sound": "deep whoosh",
+  "use_for": [
+   "a transition between beats",
+   "a layout switch",
+   "a card slides in",
+   "a heavy scene change"
+  ]
+ },
+ "sfx:cp-deep-whoosh-2": {
+  "sound": "short deep whoosh",
+  "use_for": [
+   "a transition between beats",
+   "a layout switch",
+   "a card slides in",
+   "a quick cut"
+  ]
+ },
+ "sfx:cp-digital-typing": {
+  "sound": "digital keyboard typing",
+  "use_for": [
+   "words typed on screen",
+   "a search bar typing",
+   "a message being written",
+   "a prompt typed out"
+  ]
+ },
+ "sfx:cp-dull-thump": {
+  "sound": "very short dull thump",
+  "use_for": [
+   "the biggest claim lands",
+   "a snap zoom",
+   "a word lands hard",
+   "a beat hit"
+  ]
+ },
+ "sfx:cp-enter": {
+  "sound": "enter key press",
+  "use_for": [
+   "hitting send",
+   "a prompt submitted",
+   "end of typing",
+   "a search runs"
+  ]
+ },
+ "sfx:cp-fill": {
+  "sound": "unclear: quick fill swoosh",
+  "use_for": [
+   "a progress bar fills",
+   "a shape fills in",
+   "a highlight builds",
+   "a text pop-in"
+  ]
+ },
+ "sfx:cp-gears": {
+  "sound": "small mechanical gears turning",
+  "use_for": [
+   "a process starts",
+   "a system working",
+   "a setting changes",
+   "a machine or tool"
+  ]
+ },
+ "sfx:cp-glitch-1": {
+  "sound": "digital glitch burst",
+  "use_for": [
+   "a glitch transition",
+   "a digital error",
+   "tech or ai topic",
+   "a screen distortion"
+  ]
+ },
+ "sfx:cp-glitch-whoosh": {
+  "sound": "glitchy whoosh",
+  "use_for": [
+   "a glitch transition",
+   "a tech scene change",
+   "a digital cut",
+   "a distorted reveal"
+  ]
+ },
+ "sfx:cp-highlight": {
+  "sound": "highlight swipe sound",
+  "use_for": [
+   "a key word highlights",
+   "a marker swipe",
+   "a stressed phrase",
+   "a text pop-in"
+  ]
+ },
+ "sfx:cp-hover-1": {
+  "sound": "soft ui hover swish",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a cursor hovers"
+  ]
+ },
+ "sfx:cp-hover-2": {
+  "sound": "soft ui hover swish",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a cursor hovers"
+  ]
+ },
+ "sfx:cp-ignition": {
+  "sound": "unclear: short power-on ignition",
+  "use_for": [
+   "something turns on",
+   "a tool starts",
+   "a launch moment",
+   "a phone ui changes"
+  ]
+ },
+ "sfx:cp-info": {
+  "sound": "info pop-up chime",
+  "use_for": [
+   "an info card appears",
+   "a tip pops up",
+   "a fact box",
+   "a ui card pops up"
+  ]
+ },
+ "sfx:cp-ios-charging": {
+  "sound": "phone charging chime",
+  "use_for": [
+   "a phone plugged in",
+   "a recharge or reset",
+   "a phone ui changes",
+   "energy restored"
+  ]
+ },
+ "sfx:cp-ios-key": {
+  "sound": "phone keyboard tap",
+  "use_for": [
+   "each list item appears",
+   "a checklist step ticks",
+   "typing on a phone",
+   "a tiny ui tap"
+  ]
+ },
+ "sfx:cp-ios-lock": {
+  "sound": "phone lock click",
+  "use_for": [
+   "a switch flips",
+   "a phone ui changes",
+   "phone locked",
+   "ending screen time"
+  ]
+ },
+ "sfx:cp-ios-pay-failed": {
+  "sound": "phone payment failed tone",
+  "use_for": [
+   "a declined payment",
+   "a mistake or fail",
+   "a red x appears",
+   "a wrong answer"
+  ]
+ },
+ "sfx:cp-ios-pay-processing": {
+  "sound": "phone payment processing tone",
+  "use_for": [
+   "a payment going through",
+   "a purchase on screen",
+   "a phone ui changes",
+   "a checkout moment"
+  ]
+ },
+ "sfx:cp-ios-record-start": {
+  "sound": "phone record start beep",
+  "use_for": [
+   "recording starts",
+   "a camera turns on",
+   "a phone ui changes",
+   "going live"
+  ]
+ },
+ "sfx:cp-ios-record-stop": {
+  "sound": "phone record stop beep",
+  "use_for": [
+   "recording stops",
+   "a camera turns off",
+   "a phone ui changes",
+   "end of a take"
+  ]
+ },
+ "sfx:cp-ios-shutter": {
+  "sound": "phone camera shutter",
+  "use_for": [
+   "a photo snapshot",
+   "a screenshot moment",
+   "a freeze frame",
+   "a picture appears"
+  ]
+ },
+ "sfx:cp-ios-siri-end": {
+  "sound": "voice assistant end tone",
+  "use_for": [
+   "an ai answer ends",
+   "a voice assistant closes",
+   "a tech moment",
+   "a digital cue"
+  ]
+ },
+ "sfx:cp-ios-siri-start": {
+  "sound": "voice assistant start tone",
+  "use_for": [
+   "asking an ai",
+   "a voice assistant opens",
+   "a tech moment",
+   "a question to a phone"
+  ]
+ },
+ "sfx:cp-ios-toggle": {
+  "sound": "phone toggle switch click",
+  "use_for": [
+   "a switch flips",
+   "a phone ui changes",
+   "a setting turns on",
+   "a lock opens"
+  ]
+ },
+ "sfx:cp-key-type": {
+  "sound": "single key tap",
+  "use_for": [
+   "each list item appears",
+   "a checklist step ticks",
+   "a bullet point lands",
+   "typing on screen"
+  ]
+ },
+ "sfx:cp-keyboard-click": {
+  "sound": "keyboard key click",
+  "use_for": [
+   "each list item appears",
+   "a checklist step ticks",
+   "a bullet point lands",
+   "typing on screen"
+  ]
+ },
+ "sfx:cp-knock": {
+  "sound": "knock on wood",
+  "use_for": [
+   "a photo settles into place",
+   "a card lands",
+   "a panel drops in",
+   "knocking on a door"
+  ]
+ },
+ "sfx:cp-mechanical-click": {
+  "sound": "mechanical click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a button pressed"
+  ]
+ },
+ "sfx:cp-mouse-click": {
+  "sound": "mouse click",
+  "use_for": [
+   "a cursor clicks",
+   "a button pressed",
+   "a word lands on screen",
+   "a screen recording click"
+  ]
+ },
+ "sfx:cp-negative-1": {
+  "sound": "negative error tone",
+  "use_for": [
+   "a wrong answer",
+   "a red x appears",
+   "a mistake or fail",
+   "a declined card",
+   "a bad example"
+  ]
+ },
+ "sfx:cp-negative-2": {
+  "sound": "longer negative fail tone",
+  "use_for": [
+   "a wrong answer",
+   "a red x appears",
+   "a mistake or fail",
+   "a declined card",
+   "a bad example"
+  ]
+ },
+ "sfx:cp-negative-3": {
+  "sound": "negative wrong-answer tone",
+  "use_for": [
+   "a wrong answer",
+   "a red x appears",
+   "a mistake or fail",
+   "a declined card",
+   "a bad example"
+  ]
+ },
+ "sfx:cp-negative-4": {
+  "sound": "negative buzz tone",
+  "use_for": [
+   "a wrong answer",
+   "a red x appears",
+   "a mistake or fail",
+   "a declined card",
+   "a bad example"
+  ]
+ },
+ "sfx:cp-negative-5": {
+  "sound": "short negative tone",
+  "use_for": [
+   "a wrong answer",
+   "a red x appears",
+   "a mistake or fail",
+   "a declined card",
+   "a bad example"
+  ]
+ },
+ "sfx:cp-number-count": {
+  "sound": "rapid number counter ticks",
+  "use_for": [
+   "a number counts up",
+   "a big number lands",
+   "a graph grows",
+   "a stat reveal"
+  ]
+ },
+ "sfx:cp-positive": {
+  "sound": "positive confirm chime",
+  "use_for": [
+   "the right answer",
+   "a tick on screen",
+   "a small win",
+   "a goal achieved",
+   "a checkmark appears"
+  ]
+ },
+ "sfx:cp-riser-1": {
+  "sound": "short riser",
+  "use_for": [
+   "build-up before a reveal",
+   "tension before a punchline",
+   "a transition into a reveal",
+   "a hook build"
+  ]
+ },
+ "sfx:cp-riser-2": {
+  "sound": "short quick riser",
+  "use_for": [
+   "build-up before a reveal",
+   "tension before a punchline",
+   "a transition into a reveal",
+   "a hook build"
+  ]
+ },
+ "sfx:cp-select": {
+  "sound": "ui select click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "an option selected"
+  ]
+ },
+ "sfx:cp-signal": {
+  "sound": "digital signal interference",
+  "use_for": [
+   "a glitch transition",
+   "a digital error",
+   "tech or ai topic",
+   "a broadcast or signal"
+  ]
+ },
+ "sfx:cp-stretch": {
+  "sound": "unclear: stretching warp swoosh",
+  "use_for": [
+   "a stretch transition",
+   "a zoom warp",
+   "a slow reveal",
+   "a scene morph"
+  ]
+ },
+ "sfx:cp-suction": {
+  "sound": "suction whoosh pulling in",
+  "use_for": [
+   "something pulled away",
+   "a zoom into a point",
+   "a vanish transition",
+   "a shrink-out"
+  ]
+ },
+ "sfx:cp-sweep": {
+  "sound": "short air sweep",
+  "use_for": [
+   "a transition between beats",
+   "a layout switch",
+   "a card slides in",
+   "a quick cut"
+  ]
+ },
+ "sfx:cp-tap-1": {
+  "sound": "soft tap",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a number pops in",
+   "a light text pop-in"
+  ]
+ },
+ "sfx:cp-tick-1": {
+  "sound": "tick",
+  "use_for": [
+   "each list item appears",
+   "a checklist step ticks",
+   "a bullet point lands",
+   "a quick item count"
+  ]
+ },
+ "sfx:cp-tick-2": {
+  "sound": "short tick",
+  "use_for": [
+   "each list item appears",
+   "a checklist step ticks",
+   "a bullet point lands",
+   "a quick item count"
+  ]
+ },
+ "sfx:cp-tick-3": {
+  "sound": "tiny tick",
+  "use_for": [
+   "each list item appears",
+   "a checklist step ticks",
+   "a bullet point lands",
+   "a quick item count"
+  ]
+ },
+ "sfx:cp-title-appear": {
+  "sound": "title appear shimmer",
+  "use_for": [
+   "a title builds on",
+   "a key word highlights",
+   "a headline reveal",
+   "a text pop-in"
+  ]
+ },
+ "sfx:cp-title-count": {
+  "sound": "title counting up ticks",
+  "use_for": [
+   "a number counts up",
+   "a big number lands",
+   "a stat title",
+   "a ranking number"
+  ]
+ },
+ "sfx:cp-title-flicker": {
+  "sound": "flickering title zap",
+  "use_for": [
+   "a title flickers on",
+   "a neon text reveal",
+   "a glitchy headline",
+   "a key word highlights"
+  ]
+ },
+ "sfx:cp-title-fly-by": {
+  "sound": "title fly-by whoosh",
+  "use_for": [
+   "a title flies past",
+   "a transition between beats",
+   "a text swipe in",
+   "a quick cut"
+  ]
+ },
+ "sfx:cp-title-grow-in": {
+  "sound": "title grow-in swell",
+  "use_for": [
+   "a title grows in",
+   "a big word lands",
+   "a headline reveal",
+   "a key word highlights"
+  ]
+ },
+ "sfx:cp-title-shrink-out": {
+  "sound": "title shrink-out swoosh",
+  "use_for": [
+   "a title leaves",
+   "a section ends",
+   "a transition out",
+   "text disappears"
+  ]
+ },
+ "sfx:cp-title-slide": {
+  "sound": "title slide swoosh",
+  "use_for": [
+   "a title slides in",
+   "a text swipe",
+   "a lower third",
+   "a transition between beats"
+  ]
+ },
+ "sfx:cp-title-turn": {
+  "sound": "quick title flip",
+  "use_for": [
+   "a title flips over",
+   "a word swap",
+   "a card turns",
+   "a text pop-in"
+  ]
+ },
+ "sfx:cp-title-typewriter": {
+  "sound": "typewriter keys",
+  "use_for": [
+   "a title typed out",
+   "a typewriter headline",
+   "a quote appears",
+   "words typed on screen"
+  ]
+ },
+ "sfx:cp-title-zoom": {
+  "sound": "title zoom whoosh",
+  "use_for": [
+   "a title zooms in",
+   "a snap zoom",
+   "a headline reveal",
+   "a transition between beats"
+  ]
+ },
+ "sfx:cp-ui-load": {
+  "sound": "ui loading blip",
+  "use_for": [
+   "something loading",
+   "an app opens",
+   "a ui card pops up",
+   "a page loads"
+  ]
+ },
+ "sfx:cp-ui-popup-1": {
+  "sound": "clean ui pop-up blip",
+  "use_for": [
+   "a ui card pops up",
+   "a notification box appears",
+   "an app window opens",
+   "a screenshot pops in"
+  ]
+ },
+ "sfx:cp-ui-popup-2": {
+  "sound": "clean ui pop-up blip",
+  "use_for": [
+   "a ui card pops up",
+   "a notification box appears",
+   "an app window opens",
+   "a screenshot pops in"
+  ]
+ },
+ "sfx:cp-ui-popup-3": {
+  "sound": "clean ui pop-up blip",
+  "use_for": [
+   "a ui card pops up",
+   "a notification box appears",
+   "an app window opens",
+   "a screenshot pops in"
+  ]
+ },
+ "sfx:cp-ui-popup-4": {
+  "sound": "clean ui pop-up blip",
+  "use_for": [
+   "a ui card pops up",
+   "a notification box appears",
+   "an app window opens",
+   "a screenshot pops in"
+  ]
+ },
+ "sfx:cp-ui-popup-6": {
+  "sound": "clean ui pop-up blip",
+  "use_for": [
+   "a ui card pops up",
+   "a notification box appears",
+   "an app window opens",
+   "a screenshot pops in"
+  ]
+ },
+ "sfx:cp-ui-popup-7": {
+  "sound": "clean ui pop-up blip",
+  "use_for": [
+   "a ui card pops up",
+   "a notification box appears",
+   "an app window opens",
+   "a screenshot pops in"
+  ]
+ },
+ "sfx:cp-ui-popup-8": {
+  "sound": "clean ui pop-up blip",
+  "use_for": [
+   "a ui card pops up",
+   "a notification box appears",
+   "an app window opens",
+   "a screenshot pops in"
+  ]
+ },
+ "sfx:cp-up-riser": {
+  "sound": "upward riser",
+  "use_for": [
+   "build-up before a reveal",
+   "tension before a punchline",
+   "a transition into a reveal",
+   "a hook build"
+  ]
+ },
+ "sfx:cp-whoosh-1": {
+  "sound": "long whoosh",
+  "use_for": [
+   "a transition between beats",
+   "a layout switch",
+   "a big scene change",
+   "a time skip"
+  ]
+ },
+ "sfx:cp-whoosh-up": {
+  "sound": "upward whoosh",
+  "use_for": [
+   "a text flies up",
+   "a transition between beats",
+   "a rise or growth",
+   "a lift into a reveal"
+  ]
+ },
+ "sfx:crickets_night": {
+  "sound": "night crickets ambience",
+  "use_for": [
+   "a night scene",
+   "awkward silence joke",
+   "nobody responds",
+   "a quiet evening bed"
+  ]
+ },
+ "sfx:cymbal_reverb_swell": {
+  "sound": "cymbal swell with reverb",
+  "use_for": [
+   "build-up before a reveal",
+   "a dramatic swell",
+   "a transition into a reveal",
+   "an epic moment"
+  ]
+ },
+ "sfx:disappear": {
+  "sound": "short soft pop-out blip",
+  "use_for": [
+   "something disappears",
+   "text leaves the screen",
+   "an icon vanishes",
+   "removing an item"
+  ]
+ },
+ "sfx:distant_impact_boom": {
+  "sound": "distant cinematic boom",
+  "use_for": [
+   "a dramatic reveal",
+   "an ominous moment",
+   "a big claim lands",
+   "a dark turn"
+  ]
+ },
+ "sfx:door_open_close": {
+  "sound": "door opening and closing",
+  "use_for": [
+   "entering a room",
+   "an opportunity opens",
+   "leaving or quitting",
+   "a scene change"
+  ]
+ },
+ "sfx:downlifter-2s": {
+  "sound": "falling downlifter sweep",
+  "use_for": [
+   "after a big reveal",
+   "a drop or decline",
+   "a mood comes down",
+   "a transition out"
+  ]
+ },
+ "sfx:drag-item": {
+  "sound": "ui item being dragged",
+  "use_for": [
+   "dragging on screen",
+   "a card moves",
+   "rearranging items",
+   "a screen recording"
+  ]
+ },
+ "sfx:drop-item": {
+  "sound": "item dropped into place",
+  "use_for": [
+   "a photo settles into place",
+   "a card lands",
+   "a panel drops in",
+   "an object placed down"
+  ]
+ },
+ "sfx:dry-thud": {
+  "sound": "short dry thud",
+  "use_for": [
+   "the biggest claim lands",
+   "a snap zoom",
+   "a word lands hard",
+   "a verdict lands"
+  ]
+ },
+ "sfx:error-1": {
+  "sound": "short error blip",
+  "use_for": [
+   "a wrong answer",
+   "a red x appears",
+   "a mistake or fail",
+   "a ui error"
+  ]
+ },
+ "sfx:error-2": {
+  "sound": "short error blip",
+  "use_for": [
+   "a wrong answer",
+   "a red x appears",
+   "a mistake or fail",
+   "a ui error"
+  ]
+ },
+ "sfx:error-3": {
+  "sound": "error tone",
+  "use_for": [
+   "a wrong answer",
+   "a red x appears",
+   "a mistake or fail",
+   "a ui error"
+  ]
+ },
+ "sfx:error-4": {
+  "sound": "short error blip",
+  "use_for": [
+   "a wrong answer",
+   "a red x appears",
+   "a mistake or fail",
+   "a ui error"
+  ]
+ },
+ "sfx:error-buzz-soft": {
+  "sound": "soft error buzz",
+  "use_for": [
+   "a wrong answer",
+   "a red x appears",
+   "a mistake or fail",
+   "a declined card",
+   "a bad example"
+  ]
+ },
+ "sfx:film_projector": {
+  "sound": "old film projector whirring",
+  "use_for": [
+   "vintage footage",
+   "a flashback",
+   "an old memory",
+   "a retro intro"
+  ]
+ },
+ "sfx:footsteps_concrete": {
+  "sound": "footsteps on concrete",
+  "use_for": [
+   "someone walking",
+   "a walk-in shot",
+   "arriving somewhere",
+   "a journey begins"
+  ]
+ },
+ "sfx:glitch-soft-1": {
+  "sound": "soft digital glitch",
+  "use_for": [
+   "a glitch transition",
+   "a digital error",
+   "tech or ai topic",
+   "a screen distortion"
+  ]
+ },
+ "sfx:glitch-soft-2": {
+  "sound": "soft digital glitch",
+  "use_for": [
+   "a glitch transition",
+   "a digital error",
+   "tech or ai topic",
+   "a screen distortion"
+  ]
+ },
+ "sfx:heartbeat": {
+  "sound": "heartbeat thumps",
+  "use_for": [
+   "tension or nerves",
+   "a suspense pause",
+   "a scary moment",
+   "before a big decision"
+  ]
+ },
+ "sfx:heat_shimmer_tone": {
+  "sound": "airy shimmering tone bed",
+  "use_for": [
+   "a glow write-on",
+   "a dreamy moment",
+   "a soft reveal",
+   "a calm bed"
+  ]
+ },
+ "sfx:hover-1": {
+  "sound": "tiny ui hover tick",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a cursor hovers"
+  ]
+ },
+ "sfx:hover-2": {
+  "sound": "tiny ui hover tick",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a cursor hovers"
+  ]
+ },
+ "sfx:impact-soft-1": {
+  "sound": "soft impact hit",
+  "use_for": [
+   "a word lands",
+   "a soft reveal",
+   "a card lands",
+   "a beat hit"
+  ]
+ },
+ "sfx:impact-soft-2": {
+  "sound": "soft impact hit",
+  "use_for": [
+   "a word lands",
+   "a soft reveal",
+   "a card lands",
+   "a beat hit"
+  ]
+ },
+ "sfx:impact-soft-3": {
+  "sound": "short soft thump",
+  "use_for": [
+   "the biggest claim lands",
+   "a snap zoom",
+   "a word lands hard",
+   "a beat hit"
+  ]
+ },
+ "sfx:impact-wood-light": {
+  "sound": "light wooden knock",
+  "use_for": [
+   "a photo settles into place",
+   "a card lands",
+   "a panel drops in",
+   "an object placed down"
+  ]
+ },
+ "sfx:impact_deep_cinematic": {
+  "sound": "deep cinematic impact",
+  "use_for": [
+   "the biggest claim lands",
+   "a snap zoom",
+   "a dramatic reveal",
+   "a hard cut to black"
+  ]
+ },
+ "sfx:key-press": {
+  "sound": "tiny key press",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a button pressed"
+  ]
+ },
+ "sfx:keyboard-key-1": {
+  "sound": "keyboard key press",
+  "use_for": [
+   "each list item appears",
+   "a checklist step ticks",
+   "a bullet point lands",
+   "typing on screen"
+  ]
+ },
+ "sfx:keyboard-key-2": {
+  "sound": "keyboard key press",
+  "use_for": [
+   "each list item appears",
+   "a checklist step ticks",
+   "a bullet point lands",
+   "typing on screen"
+  ]
+ },
+ "sfx:keyboard-typing-1s": {
+  "sound": "short keyboard typing burst",
+  "use_for": [
+   "words typed on screen",
+   "a search bar typing",
+   "a message being written",
+   "a prompt typed out"
+  ]
+ },
+ "sfx:keyboard-typing-3s": {
+  "sound": "keyboard typing",
+  "use_for": [
+   "words typed on screen",
+   "a search bar typing",
+   "a message being written",
+   "a prompt typed out"
+  ]
+ },
+ "sfx:keyboard-typing-6s": {
+  "sound": "long keyboard typing",
+  "use_for": [
+   "words typed on screen",
+   "a search bar typing",
+   "a message being written",
+   "working at a computer"
+  ]
+ },
+ "sfx:keyboard-typing-fast-4s": {
+  "sound": "fast keyboard typing",
+  "use_for": [
+   "words typed on screen",
+   "a search bar typing",
+   "a message being written",
+   "a hacker or hustle moment"
+  ]
+ },
+ "sfx:keyboard_typing": {
+  "sound": "keyboard typing",
+  "use_for": [
+   "words typed on screen",
+   "a search bar typing",
+   "a message being written",
+   "working at a computer"
+  ]
+ },
+ "sfx:keys_jingle": {
+  "sound": "keys jingling",
+  "use_for": [
+   "leaving the house",
+   "a new car or home",
+   "grabbing keys b-roll",
+   "a fresh start"
+  ]
+ },
+ "sfx:low_boom_cinematic": {
+  "sound": "low cinematic boom",
+  "use_for": [
+   "the biggest claim lands",
+   "a snap zoom",
+   "a dramatic reveal",
+   "an ominous moment"
+  ]
+ },
+ "sfx:modal-close": {
+  "sound": "tiny ui close click",
+  "use_for": [
+   "a window closes",
+   "a popup goes away",
+   "ending a ui step",
+   "text disappears"
+  ]
+ },
+ "sfx:modal-open": {
+  "sound": "tiny ui open click",
+  "use_for": [
+   "a window opens",
+   "a ui card pops up",
+   "a menu appears",
+   "a text pop-in"
+  ]
+ },
+ "sfx:mouse-release": {
+  "sound": "tiny mouse release click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a cursor clicks"
+  ]
+ },
+ "sfx:notification-1": {
+  "sound": "short notification blip",
+  "use_for": [
+   "a dm or comment bubble",
+   "a call to action",
+   "a phone notification on screen",
+   "an alert pops up"
+  ]
+ },
+ "sfx:notification-2": {
+  "sound": "short notification blip",
+  "use_for": [
+   "a dm or comment bubble",
+   "a call to action",
+   "a phone notification on screen",
+   "an alert pops up"
+  ]
+ },
+ "sfx:notification-3": {
+  "sound": "short notification blip",
+  "use_for": [
+   "a dm or comment bubble",
+   "a call to action",
+   "a phone notification on screen",
+   "an alert pops up"
+  ]
+ },
+ "sfx:notification-4": {
+  "sound": "short notification blip",
+  "use_for": [
+   "a dm or comment bubble",
+   "a call to action",
+   "a phone notification on screen",
+   "an alert pops up"
+  ]
+ },
+ "sfx:page-turn": {
+  "sound": "page turning",
+  "use_for": [
+   "a note or page appears",
+   "a document comes in",
+   "the next chapter",
+   "flipping through notes"
+  ]
+ },
+ "sfx:page_turn_bible": {
+  "sound": "thin page turning",
+  "use_for": [
+   "a note or page appears",
+   "a document comes in",
+   "a scripture or quote",
+   "the next chapter"
+  ]
+ },
+ "sfx:panel-collapse": {
+  "sound": "ui panel collapse swish",
+  "use_for": [
+   "a panel closes",
+   "a card shrinks",
+   "a section ends",
+   "text disappears"
+  ]
+ },
+ "sfx:panel-expand": {
+  "sound": "ui panel expand swish",
+  "use_for": [
+   "a panel opens",
+   "a card expands",
+   "a detail reveal",
+   "a ui card pops up"
+  ]
+ },
+ "sfx:paper-crumple": {
+  "sound": "paper crumpling",
+  "use_for": [
+   "a bad idea thrown away",
+   "a mistake or fail",
+   "starting over",
+   "rejecting a plan"
+  ]
+ },
+ "sfx:paper-handle-1": {
+  "sound": "paper handling rustle",
+  "use_for": [
+   "a note or page appears",
+   "a document comes in",
+   "a paper panel slides in",
+   "a list on paper"
+  ]
+ },
+ "sfx:paper-handle-2": {
+  "sound": "paper handling rustle",
+  "use_for": [
+   "a note or page appears",
+   "a document comes in",
+   "a paper panel slides in",
+   "a list on paper"
+  ]
+ },
+ "sfx:paper-rip": {
+  "sound": "paper ripping",
+  "use_for": [
+   "tearing up a plan",
+   "a reveal underneath",
+   "breaking a rule",
+   "a dramatic change"
+  ]
+ },
+ "sfx:paper-shuffle": {
+  "sound": "papers shuffling",
+  "use_for": [
+   "sorting documents",
+   "paperwork or admin",
+   "a study session",
+   "a pile of notes"
+  ]
+ },
+ "sfx:pencil-write": {
+  "sound": "pencil writing on paper",
+  "use_for": [
+   "an underline draws on",
+   "a circle or arrow draws",
+   "handwriting on screen",
+   "taking notes"
+  ]
+ },
+ "sfx:phone_notification": {
+  "sound": "phone notification ding",
+  "use_for": [
+   "a dm or comment bubble",
+   "a call to action",
+   "a phone notification on screen",
+   "a new message appears"
+  ]
+ },
+ "sfx:phone_scroll_swipe": {
+  "sound": "phone screen scrolling swipes",
+  "use_for": [
+   "scrolling a phone",
+   "a social feed",
+   "doomscrolling topic",
+   "a screen recording"
+  ]
+ },
+ "sfx:pop-1": {
+  "sound": "short pop",
+  "use_for": [
+   "a text pop-in",
+   "a word lands",
+   "an icon appears",
+   "a bubble pops"
+  ]
+ },
+ "sfx:pop-2": {
+  "sound": "tiny pop",
+  "use_for": [
+   "a text pop-in",
+   "a word lands",
+   "an icon appears",
+   "a bubble pops"
+  ]
+ },
+ "sfx:punch_hit_cinematic": {
+  "sound": "cinematic punch hit with tail",
+  "use_for": [
+   "the biggest claim lands",
+   "a snap zoom",
+   "a dramatic reveal",
+   "a fight or knockout"
+  ]
+ },
+ "sfx:purchase-coins": {
+  "sound": "coins purchase jingle",
+  "use_for": [
+   "a purchase",
+   "money spent",
+   "a reward earned",
+   "a price reveal"
+  ]
+ },
+ "sfx:question": {
+  "sound": "questioning blip",
+  "use_for": [
+   "a question on screen",
+   "a curious moment",
+   "a quiz question",
+   "a confused reaction"
+  ]
+ },
+ "sfx:reverse-cymbal-2s": {
+  "sound": "reverse cymbal swell",
+  "use_for": [
+   "build-up before a reveal",
+   "tension before a punchline",
+   "a transition into a reveal",
+   "a hook build"
+  ]
+ },
+ "sfx:reverse_cymbal": {
+  "sound": "reverse cymbal swell",
+  "use_for": [
+   "build-up before a reveal",
+   "tension before a punchline",
+   "a transition into a reveal",
+   "a hook build"
+  ]
+ },
+ "sfx:riser-long-8s": {
+  "sound": "long tension riser",
+  "use_for": [
+   "a long build-up",
+   "suspense before a reveal",
+   "a hook build",
+   "an intro build"
+  ]
+ },
+ "sfx:riser-medium-4s": {
+  "sound": "medium riser",
+  "use_for": [
+   "build-up before a reveal",
+   "tension before a punchline",
+   "a transition into a reveal",
+   "a hook build"
+  ]
+ },
+ "sfx:riser-short-2s": {
+  "sound": "short rising sweep",
+  "use_for": [
+   "the one big reveal",
+   "build-up before a reveal",
+   "a transition into a reveal",
+   "a hook build"
+  ]
+ },
+ "sfx:riser_short_cinematic": {
+  "sound": "short cinematic riser",
+  "use_for": [
+   "build-up before a reveal",
+   "tension before a punchline",
+   "a transition into a reveal",
+   "a hook build"
+  ]
+ },
+ "sfx:room_fan_hum": {
+  "sound": "room fan hum",
+  "use_for": [
+   "a bed under graphics",
+   "a green-screen insert",
+   "a quiet full-graphic insert",
+   "filling dead silence"
+  ]
+ },
+ "sfx:scroll": {
+  "sound": "scroll wheel ticks",
+  "use_for": [
+   "scrolling on screen",
+   "a list scrolls",
+   "a screen recording",
+   "browsing a page"
+  ]
+ },
+ "sfx:select-1": {
+  "sound": "ui select click",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "an option selected"
+  ]
+ },
+ "sfx:select-2": {
+  "sound": "ui select click",
+  "use_for": [
+   "an option selected",
+   "a button pressed",
+   "a word lands on screen",
+   "a screen recording click"
+  ]
+ },
+ "sfx:send-whoosh-up": {
+  "sound": "message sent whoosh",
+  "use_for": [
+   "a message sent",
+   "sending an email",
+   "text flies away",
+   "a dm sent"
+  ]
+ },
+ "sfx:sizzle_frying": {
+  "sound": "food sizzling in a pan",
+  "use_for": [
+   "cooking b-roll",
+   "something heating up",
+   "a hot take",
+   "a food scene"
+  ]
+ },
+ "sfx:slide-1": {
+  "sound": "soft slide swoosh",
+  "use_for": [
+   "a card slides in",
+   "a slide changes",
+   "a transition between beats",
+   "a panel moves"
+  ]
+ },
+ "sfx:slide-2": {
+  "sound": "soft slide swoosh",
+  "use_for": [
+   "a card slides in",
+   "a slide changes",
+   "a transition between beats",
+   "a panel moves"
+  ]
+ },
+ "sfx:soft_chime_cymbal_swell": {
+  "sound": "soft chime and cymbal swell",
+  "use_for": [
+   "a glow write-on",
+   "a dreamy reveal",
+   "a calm build-up",
+   "an inspiring moment"
+  ]
+ },
+ "sfx:soft_impact_01": {
+  "sound": "soft impact with long tail",
+  "use_for": [
+   "a soft reveal",
+   "a word lands",
+   "a gentle emphasis",
+   "a scene change"
+  ]
+ },
+ "sfx:stamp-thud": {
+  "sound": "rubber stamp thud",
+  "use_for": [
+   "a stamped verdict word",
+   "approved or rejected",
+   "a final decision",
+   "a label slams on"
+  ]
+ },
+ "sfx:stinger-calm-pad": {
+  "sound": "calm pad stinger",
+  "use_for": [
+   "a calm intro",
+   "a soft ending",
+   "a reflective pause",
+   "a topic shift"
+  ]
+ },
+ "sfx:stinger-energetic-hit": {
+  "sound": "energetic musical hit",
+  "use_for": [
+   "a hype moment",
+   "a big reveal",
+   "an intro punch",
+   "a punchline"
+  ]
+ },
+ "sfx:stinger-fanfare-short": {
+  "sound": "short fanfare",
+  "use_for": [
+   "a big win",
+   "a result reveal",
+   "a celebration",
+   "an announcement"
+  ]
+ },
+ "sfx:stinger-hit-short": {
+  "sound": "short musical hit",
+  "use_for": [
+   "a punchline",
+   "a reveal",
+   "a title card",
+   "a beat hit"
+  ]
+ },
+ "sfx:stinger-intro-bells": {
+  "sound": "bells intro stinger",
+  "use_for": [
+   "an intro",
+   "a title card",
+   "a new section opens",
+   "a festive moment"
+  ]
+ },
+ "sfx:stinger-outro-soft": {
+  "sound": "soft outro stinger",
+  "use_for": [
+   "an ending",
+   "a sign-off",
+   "a calm conclusion",
+   "a final message"
+  ]
+ },
+ "sfx:stinger-pizzicato-short": {
+  "sound": "playful pizzicato strings",
+  "use_for": [
+   "a playful joke",
+   "a sneaky moment",
+   "a light punchline",
+   "a funny fail"
+  ]
+ },
+ "sfx:stinger-sax-short": {
+  "sound": "short sax lick",
+  "use_for": [
+   "a smooth punchline",
+   "a cheeky moment",
+   "a cool reveal",
+   "a funny beat"
+  ]
+ },
+ "sfx:stinger-serious-low": {
+  "sound": "serious low stinger",
+  "use_for": [
+   "a serious turn",
+   "a dramatic pause",
+   "bad news",
+   "a warning"
+  ]
+ },
+ "sfx:stinger-steel-drums-short": {
+  "sound": "short steel drums lick",
+  "use_for": [
+   "a fun tropical moment",
+   "a light punchline",
+   "a playful reveal",
+   "a vacation topic"
+  ]
+ },
+ "sfx:stinger-win-brass": {
+  "sound": "brass win fanfare",
+  "use_for": [
+   "a big win",
+   "a result reveal",
+   "a celebration",
+   "a milestone hit",
+   "an ending payoff"
+  ]
+ },
+ "sfx:stinger-win-piano": {
+  "sound": "piano win flourish",
+  "use_for": [
+   "a big win",
+   "a result reveal",
+   "a celebration",
+   "a milestone hit",
+   "an ending payoff"
+  ]
+ },
+ "sfx:stinger-win-strings": {
+  "sound": "strings win flourish",
+  "use_for": [
+   "a big win",
+   "a result reveal",
+   "a celebration",
+   "a milestone hit",
+   "an ending payoff"
+  ]
+ },
+ "sfx:stinger-win-vibraphone": {
+  "sound": "vibraphone win flourish",
+  "use_for": [
+   "a big win",
+   "a result reveal",
+   "a celebration",
+   "a milestone hit",
+   "an ending payoff"
+  ]
+ },
+ "sfx:sub_drop": {
+  "sound": "deep sub bass drop",
+  "use_for": [
+   "the biggest claim lands",
+   "a snap zoom",
+   "a dramatic reveal",
+   "a beat drop"
+  ]
+ },
+ "sfx:success-1": {
+  "sound": "short success chime",
+  "use_for": [
+   "the right answer",
+   "a tick on screen",
+   "a small win",
+   "a goal achieved",
+   "a checkmark appears"
+  ]
+ },
+ "sfx:success-2": {
+  "sound": "success chime",
+  "use_for": [
+   "the right answer",
+   "a tick on screen",
+   "a small win",
+   "a goal achieved",
+   "a checkmark appears"
+  ]
+ },
+ "sfx:success-3": {
+  "sound": "short success chime",
+  "use_for": [
+   "the right answer",
+   "a tick on screen",
+   "a small win",
+   "a goal achieved",
+   "a checkmark appears"
+  ]
+ },
+ "sfx:success-4": {
+  "sound": "tonal success chime",
+  "use_for": [
+   "the right answer",
+   "a tick on screen",
+   "a small win",
+   "a goal achieved",
+   "a checkmark appears"
+  ]
+ },
+ "sfx:success-bell": {
+  "sound": "success bell",
+  "use_for": [
+   "the right answer",
+   "a tick on screen",
+   "a small win",
+   "a level up"
+  ]
+ },
+ "sfx:success-chime": {
+  "sound": "success chime with tail",
+  "use_for": [
+   "a new section opens",
+   "a small win",
+   "a chart state changes",
+   "a goal achieved"
+  ]
+ },
+ "sfx:sweep-long": {
+  "sound": "long air sweep",
+  "use_for": [
+   "a transition between beats",
+   "a layout switch",
+   "a card slides in",
+   "a slow reveal"
+  ]
+ },
+ "sfx:swell-soft-3s": {
+  "sound": "soft swell",
+  "use_for": [
+   "a gentle build-up",
+   "a soft reveal",
+   "an emotional moment",
+   "a transition into a reveal"
+  ]
+ },
+ "sfx:swish_fast_short": {
+  "sound": "fast short swishes",
+  "use_for": [
+   "a transition between beats",
+   "a layout switch",
+   "a card slides in",
+   "a quick cut"
+  ]
+ },
+ "sfx:switch-1": {
+  "sound": "switch click",
+  "use_for": [
+   "each list item appears",
+   "a checklist step ticks",
+   "a bullet point lands",
+   "a switch flips"
+  ]
+ },
+ "sfx:tap": {
+  "sound": "tiny tap",
+  "use_for": [
+   "a word lands on screen",
+   "a picture card lands",
+   "a logo appears",
+   "a number pops in",
+   "a light text pop-in"
+  ]
+ },
+ "sfx:tape_stop": {
+  "sound": "tape stop slowdown",
+  "use_for": [
+   "a record scratch moment",
+   "wait, stop",
+   "a sudden halt",
+   "a mistake or fail"
+  ]
+ },
+ "sfx:tick-soft": {
+  "sound": "soft tiny tick",
+  "use_for": [
+   "each list item appears",
+   "a checklist step ticks",
+   "a bullet point lands",
+   "a quick item count"
+  ]
+ },
+ "sfx:toggle": {
+  "sound": "toggle click",
+  "use_for": [
+   "each list item appears",
+   "a checklist step ticks",
+   "a bullet point lands",
+   "a switch flips"
+  ]
+ },
+ "sfx:towel_swish": {
+  "sound": "cloth towel swish",
+  "use_for": [
+   "a fast swipe transition",
+   "a gym or workout moment",
+   "a cloth moving",
+   "a quick cut"
+  ]
+ },
+ "sfx:tuk_tuk_traffic": {
+  "sound": "tuk-tuk and street traffic ambience",
+  "use_for": [
+   "asian street b-roll",
+   "a travel vlog bed",
+   "a busy street scene",
+   "establishing a place"
+  ]
+ },
+ "sfx:typing-clicks-3s": {
+  "sound": "typing clicks",
+  "use_for": [
+   "words typed on screen",
+   "a search bar typing",
+   "a message being written",
+   "a prompt typed out"
+  ]
+ },
+ "sfx:water_splash": {
+  "sound": "water splash",
+  "use_for": [
+   "jumping in water",
+   "a splash or spill",
+   "a refreshing moment",
+   "a dive into a topic"
+  ]
+ },
+ "sfx:whoosh-long-2s": {
+  "sound": "long whoosh",
+  "use_for": [
+   "a transition between beats",
+   "a layout switch",
+   "a big scene change",
+   "a time skip"
+  ]
+ },
+ "sfx:whoosh-medium-1s": {
+  "sound": "medium whoosh",
+  "use_for": [
+   "a transition between beats",
+   "a layout switch",
+   "a card slides in",
+   "a quick cut"
+  ]
+ },
+ "sfx:whoosh-reverse-1s": {
+  "sound": "reverse whoosh building in",
+  "use_for": [
+   "into a reveal",
+   "a transition between beats",
+   "something rushing in",
+   "a hook build"
+  ]
+ },
+ "sfx:whoosh-short": {
+  "sound": "short whoosh",
+  "use_for": [
+   "a transition between beats",
+   "a layout switch",
+   "a card slides in",
+   "a quick cut"
+  ]
+ },
+ "sfx:whoosh-soft": {
+  "sound": "soft whoosh",
+  "use_for": [
+   "a transition between beats",
+   "a layout switch",
+   "a card slides in",
+   "a quick cut"
+  ]
+ },
+ "sfx:whoosh_airy_variations": {
+  "sound": "several airy whooshes",
+  "use_for": [
+   "a transition between beats",
+   "a layout switch",
+   "a card slides in",
+   "a quick cut"
+  ]
+ },
+ "sfx:whoosh_deep_cinematic": {
+  "sound": "deep cinematic whoosh",
+  "use_for": [
+   "a transition between beats",
+   "a layout switch",
+   "a dramatic scene change",
+   "into a reveal"
+  ]
+ },
+ "sfx:whoosh_pass_by": {
+  "sound": "pass-by whoosh",
+  "use_for": [
+   "something flies past",
+   "a transition between beats",
+   "a fast move",
+   "a quick cut"
+  ]
+ },
+ "sfx:whoosh_soft_airy": {
+  "sound": "short soft airy whoosh",
+  "use_for": [
+   "a card slides in",
+   "a card morphs",
+   "a layout switch",
+   "a transition between beats"
+  ]
+ },
+ "sfx:whoosh_soft_clean": {
+  "sound": "soft clean whoosh",
+  "use_for": [
+   "a transition between beats",
+   "a layout switch",
+   "a card slides in",
+   "a quick cut"
+  ]
+ },
+ "sfx:wind_gust_soft": {
+  "sound": "soft wind gusts ambience",
+  "use_for": [
+   "an outdoor bed",
+   "an empty or lonely moment",
+   "a mountain or open scene",
+   "a calm reflective bed"
+  ]
+ }
+}

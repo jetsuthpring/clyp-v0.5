@@ -1,0 +1,37 @@
+#!/bin/sh
+# npx, with the SAFE ZONE guard put into the page before any `hyperframes render` (the owner 2026-11-27: "make sure all is fix ...
+# it still causing error after i let it make the edit"). Every template renders through `npx hyperframes@<v> render <dir>`,
+# so this is the one place that covers them all: edit-studio/scripts/safe_guard_inject.py adds safe_guard.js to <dir>'s
+# index.html, which keeps every word out of the app zones on every frame. Everything else passes straight to the real npx.
+# CLYP_SAFE_GUARD=0 turns it off for one command.
+self_dir=$(cd "$(dirname "$0")" && pwd)
+real=""
+IFS=:
+for d in $PATH; do
+  [ "$d" = "$self_dir" ] && continue
+  [ -x "$d/npx" ] && { real="$d/npx"; break; }
+done
+unset IFS
+[ -z "$real" ] && { echo "npx: not found on PATH" >&2; exit 127; }
+
+if [ "${CLYP_SAFE_GUARD:-1}" != "0" ]; then
+  hf=0; rend=0; dir=""
+  for a in "$@"; do
+    case "$a" in
+      hyperframes@*|hyperframes) hf=1 ;;
+      render) [ $hf = 1 ] && rend=1 ;;
+      -*) ;;
+      *) if [ $rend = 1 ] && [ -z "$dir" ] && [ -d "$a" ]; then dir="$a"; fi ;;
+    esac
+  done
+  if [ $rend = 1 ]; then
+    [ -z "$dir" ] && dir=$(pwd)
+    root=$(cd "$self_dir/../.." && pwd)
+    inj=""
+    for c in "$root/.claude/skills/edit-studio/scripts/safe_guard_inject.py" "$root/skills/edit-studio/scripts/safe_guard_inject.py" "$HOME/.claude/skills/edit-studio/scripts/safe_guard_inject.py"; do
+      [ -f "$c" ] && { inj="$c"; break; }
+    done
+    [ -n "$inj" ] && python3 "$inj" "$dir" >&2 || true
+  fi
+fi
+exec "$real" "$@"

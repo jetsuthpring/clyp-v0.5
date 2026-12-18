@@ -1,0 +1,164 @@
+/* Clyp editor look (2026-11-12, the owner: "change our look to keyframe style"). A full-window editor: a slim top bar with the
+   title, a status dot and the export buttons, a slim step strip, then the player filling the rest. Scoped to body.kf-proj
+   body.kf-proj (set by clyp-kf.js) = every step of a video; body.kf-pv = Preview & export on top of that.
+   Remove the <link> to this file and the clyp-kf.js <script> in index.html to go back. No handler, text or step is touched. */
+body.kf-proj{
+  /* Clyp's own colours ("Cloud"); only the layout follows the editor reference (the owner 2026-11-12: "keep clyp front end color") */
+  --kf-ground:var(--raised,#f4f5f7); --kf-panel:var(--bg,#ffffff); --kf-panel2:var(--side,#f7f8fa); --kf-raise:var(--raised,#f4f5f7); --kf-raise2:var(--hover,#eef0f3);
+  --kf-line:var(--line,#e7e9ed); --kf-line2:var(--line2,#d7dbe1); --kf-text:var(--text,#111318); --kf-text2:var(--muted,#3d434e); --kf-text3:var(--dim,#4b5260);
+  --kf-cut:var(--aura,#82c8e5); --kf-cutHi:var(--auraPress,#6dbbdc); --kf-onCut:var(--onAura,#0b2230); --kf-ink:var(--selInk,#17607f); --kf-good:var(--ok,#16703f);
+  --kf-sans:var(--round);
+  --kf-mono:"Martian Mono","Noto Sans Myanmar",ui-monospace,Menlo,Consolas,monospace;
+  background:var(--kf-ground); color:var(--kf-text);
+}
+/* the app's nav rail steps aside: the editor gets the whole window (the back arrow returns to Videos) */
+body.kf-proj #rail{display:none}
+body.kf-proj .appcol{background:var(--kf-ground)}
+
+/* top bar */
+body.kf-proj header#top{height:52px;min-height:52px;flex-wrap:nowrap;padding:0 12px 0 8px;gap:12px;background:var(--kf-panel);border-bottom:1px solid var(--kf-line);font-family:var(--kf-sans)}
+body.kf-proj .kfBack{display:grid;place-items:center;width:34px;height:34px;flex:none;color:var(--kf-text2);border-radius:8px;text-decoration:none}
+body.kf-proj .kfBack:hover{color:var(--kf-text);background:var(--kf-raise)}
+.kfBack{display:none}
+body.kf-proj #pickBtn{background:transparent;border:0;box-shadow:none;padding:6px 8px;border-radius:8px;color:var(--kf-text);font:600 15px/1.2 var(--kf-sans);gap:8px}
+body.kf-proj #pickBtn:hover{background:var(--kf-raise)}
+body.kf-proj #pickBtn #pickDot{display:none}
+body.kf-proj #pickBtn svg{color:var(--kf-text3)}
+body.kf-proj .pickMenu{background:var(--kf-panel2);border:1px solid var(--kf-line2);box-shadow:var(--shadowPop);color:var(--kf-text)}
+/* "Saved"-style status: Claude listening or not, as a mono line with a square dot */
+body.kf-proj header#top .pill{background:transparent;border:0;box-shadow:none;padding:0;color:var(--kf-text3);font:500 11px/1 var(--kf-mono);gap:7px}
+body.kf-proj header#top .pill i{width:6px;height:6px;border-radius:50%}
+
+/* the step strip: Style, Rough cut, Hook ... as slim tabs, the current one underlined */
+body.kf-proj #stages{height:40px;padding:0 12px;gap:2px;background:var(--kf-panel);border-bottom:1px solid var(--kf-line)}
+body.kf-proj #stages a{height:40px;padding:0 10px;gap:7px;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:var(--kf-text3);font:600 12.5px/1 var(--kf-sans)}
+body.kf-proj #stages a:hover{color:var(--kf-text)}
+body.kf-proj #stages a b{width:18px!important;height:18px!important;min-width:18px;font:500 10px/18px var(--kf-mono)!important;border-radius:50%!important;background:var(--kf-raise2)!important;color:var(--kf-text2)!important;border:0!important;box-shadow:none!important}
+body.kf-proj #stages a b svg{width:11px;height:11px}
+body.kf-proj #stages a.s-done b{background:var(--okBg)!important;color:var(--kf-good)!important}
+body.kf-proj #stages a.cur{color:var(--kf-text);box-shadow:inset 0 -2px 0 var(--kf-cut)!important}
+body.kf-proj #stages a.cur b{background:var(--kf-cut)!important;color:var(--kf-onCut)!important}
+
+/* the Preview page: no frame around the player, it fills the window under the bars */
+body.kf-pv #view{background:var(--kf-ground)}
+body.kf-pv .rvWrap{padding:0!important;gap:0}
+body.kf-pv .rvFrame{border:0;border-radius:0;min-height:0;background:var(--kf-panel)}
+/* the export buttons sit on the right of the top bar (Export in vermilion) */
+body.kf-pv .rvBar{position:fixed;top:0;right:12px;height:52px;z-index:40;flex-wrap:nowrap;gap:6px;padding:0;align-items:center;font-family:var(--kf-sans)}
+body.kf-pv .rvBar > .small.muted:first-child{font:500 11px/1 var(--kf-mono);color:var(--kf-text3);margin-right:2px}
+body.kf-pv .rvBar > .spacer{display:none}
+body.kf-pv .rvBar .btn,body.kf-pv .rvBar summary.btn{height:34px;min-height:34px;padding:0 12px;border-radius:8px;border:1px solid var(--kf-line2);background:var(--kf-panel);color:var(--kf-text);font:600 13px/1 var(--kf-sans);box-shadow:none;transform:none}
+body.kf-pv .rvBar .btn:hover:not(:disabled),body.kf-pv .rvBar summary.btn:hover{background:var(--kf-raise2)}
+body.kf-pv .rvBar .btn.quiet,body.kf-pv .rvBar summary.btn.quiet{background:transparent;border-color:transparent;color:var(--kf-text2)}
+body.kf-pv .rvBar .btn.quiet:hover,body.kf-pv .rvBar summary.btn.quiet:hover{background:var(--kf-raise);color:var(--kf-text)}
+body.kf-pv .rvBar .btn.primary{background:var(--kf-cut);border-color:var(--kf-cut);color:var(--kf-onCut)}
+body.kf-pv .rvBar .btn.primary:hover:not(:disabled){background:var(--kf-cutHi);border-color:var(--kf-cutHi)}
+body.kf-pv .rvBar .btn:disabled{opacity:.45}
+body.kf-pv .rvBar .expList{background:var(--kf-panel2);border:1px solid var(--kf-line2);border-radius:10px;box-shadow:var(--shadowPop);color:var(--kf-text)}
+body.kf-pv .rvBar .expList .muted,body.kf-pv .rvBar .expList .dim{color:var(--kf-text3)}
+body.kf-pv .rvBar .edApp{background:var(--kf-raise);border-color:var(--kf-line2);color:var(--kf-text)}
+body.kf-pv .rvBar .edApp:hover{background:var(--kf-raise2)}
+/* when the buttons don't fit beside the title, they go back to their own slim row under the steps. clyp-kf.js measures it and sets
+   body.kf-pvRow (2026-11-21: this was a fixed 1360px window width, which also dropped them to a row of their own in a narrower window
+   or an embedded editor where they fit, and took that row from the video. the owner: "too tight and messy i cant even look at the video") */
+body.kf-pv.kf-pvRow .rvBar{position:static;height:44px;padding:0 12px;background:var(--kf-panel);border-bottom:1px solid var(--kf-line);overflow-x:auto;scrollbar-width:none}
+body.kf-pv.kf-pvRow .rvBar > .spacer{display:block}
+/* one row: a long title shortens (…) before the buttons have to move down */
+body.kf-pv:not(.kf-pvRow) #pickBtn{max-width:min(380px,var(--kfTitleMax,380px))}
+body.kf-proj #toast{font-family:var(--kf-sans)}
+html[data-lang="my"] body.kf-proj header#top .pill,html[data-lang="my"] body.kf-proj #stages a{line-height:1.5}
+
+/* the "is Claude listening" status sits at the right end of the step strip, so the export buttons have the top bar */
+body.kf-pv:not(.kf-pvRow) header#top #claudePill,body.kf-pv:not(.kf-pvRow) header#top #progPill,body.kf-pv:not(.kf-pvRow) header#top #footPill{position:fixed;top:52px;right:16px;height:40px;z-index:41;display:inline-flex;align-items:center}
+/* the three pills share that one spot: show one at a time, or they draw over each other (the owner 2026-11-21 "fix those design
+   error"): the build's progress first, else the footage job, else Claude's light (the title's dot shows Claude too) */
+body.kf-pv:not(.kf-pvRow) header#top:has(#progPill:not(.hidden)) #footPill,body.kf-pv:not(.kf-pvRow) header#top:has(#progPill:not(.hidden)) #claudePill,body.kf-pv:not(.kf-pvRow) header#top:has(#footPill:not(.hidden)) #claudePill{display:none!important}
+body.kf-pv:not(.kf-pvRow) header#top #claudePill.hidden,body.kf-pv:not(.kf-pvRow) header#top #progPill.hidden,body.kf-pv:not(.kf-pvRow) header#top #footPill.hidden{display:none!important}
+/* and that spot is the empty right end of the row under the steps, not on the last step's label */
+body.kf-pv:not(.kf-pvRow) header#top #claudePill,body.kf-pv:not(.kf-pvRow) header#top #progPill,body.kf-pv:not(.kf-pvRow) header#top #footPill{top:106px}
+body.kf-pv:not(.kf-pvRow) header#top .pill.hidden{display:none!important}
+body.kf-pv:not(.kf-pvRow) .rvBar > .small.muted:first-child{display:none}
+
+/* ===== every step (2026-11-12, the owner: "Yes, all steps"): the editor layout, Clyp's colours ===== */
+/* the bottom bar: a slim 52px strip like the editor's, thin progress line, 34px buttons */
+body.kf-proj{--hdr:52px}
+body.kf-proj.fr-bar:has(#stages:not(.hidden)){--nav:92px}      /* step strip 40 + bottom bar 52 */
+body.kf-proj .frBar{min-height:52px;padding:0 16px;gap:10px;border-top:1px solid var(--kf-line);background:var(--kf-panel);font-family:var(--kf-sans)}
+body.kf-proj .frProg{max-width:360px;gap:10px}
+body.kf-proj .frProg .frTrack{height:4px;background:var(--kf-raise2)}
+body.kf-proj .frProg .frTrack i{background:var(--kf-good);min-width:4px}
+body.kf-proj .frProg .frTrack i::after{display:none}
+body.kf-proj .frProg b{font:500 11px/1 var(--kf-mono);color:var(--kf-text3)}
+body.kf-proj .frBar #nextBtn,body.kf-proj .frBar #skipBtn{height:34px;min-width:0;margin:0;padding:0 16px;border-radius:8px;font:600 13px/1 var(--kf-sans);box-shadow:none!important;transform:none!important}
+body.kf-proj .frBar #skipBtn{border:1px solid var(--kf-line2);background:var(--kf-panel);color:var(--kf-text)}
+body.kf-proj .frBar #skipBtn:hover{background:var(--kf-raise2)}
+
+/* document steps (Style, Hook, Visuals, More): a white sheet, a smaller title, mono section labels */
+body.kf-proj #view{background:var(--kf-panel)}
+body.kf-proj #view > .wrap{max-width:1280px;padding:22px 32px 64px}
+body.kf-proj #view h1{font:600 20px/1.3 var(--kf-sans);letter-spacing:-.01em;gap:8px}
+body.kf-proj #view h1 .fr-hi .ni,body.kf-proj #view h1 .fr-hi svg{width:20px;height:20px}
+body.kf-proj #view h1 .fr-info{width:20px;height:20px;border-width:1px;box-shadow:none;font-size:11px}
+body.kf-proj #view .wrap > h3,body.kf-proj #view .side > h3,body.kf-proj #view .sec > h3{font:500 10.5px/1.4 var(--kf-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--kf-text3)}
+body.kf-proj #view .hsec{font:600 14px/1.3 var(--kf-sans);gap:10px}
+body.kf-proj #view .hsec span{width:22px;height:22px;min-width:22px;border-radius:6px;font:500 11px/22px var(--kf-mono);background:var(--kf-cut);color:var(--kf-onCut)!important}
+body.kf-proj #view .card,body.kf-proj #view .banner,body.kf-proj #view .person{border-radius:10px;border-color:var(--kf-line)!important}
+body.kf-proj #view .scard,body.kf-proj #view .hword,body.kf-proj #view .hcard,body.kf-proj #view .vcard,body.kf-proj #view .opt{border-radius:10px;box-shadow:none!important}
+body.kf-proj #view .btn{border-radius:8px}
+body.kf-proj #view .btn.sm{border-radius:7px}
+body.kf-proj #view textarea,body.kf-proj #view input[type=text],body.kf-proj #view input:not([type]),body.kf-proj #view select,body.kf-proj #view .vnote{border-radius:8px}
+/* Style's three template groups: one segmented control, like the editor's tool groups */
+body.kf-proj #view .galTabs{display:flex;gap:2px;padding:3px;background:var(--kf-raise);border:1px solid var(--kf-line);border-radius:10px}
+body.kf-proj #view .galTab{flex:1;border:0!important;border-radius:7px;background:transparent!important;box-shadow:none!important;padding:9px 14px}
+body.kf-proj #view .galTab:hover{background:var(--kf-raise2)!important}
+body.kf-proj #view .galTab.on{background:var(--kf-panel)!important;box-shadow:0 1px 2px rgba(16,24,40,.08),0 0 0 1px var(--kf-line)!important}
+body.kf-proj #view .galTab small{font-size:11.5px}
+
+/* editor steps (Rough cut, Faces, The look): the video on the dotted canvas, the controls in an inspector on the right */
+@media (min-width:1101px){
+  body.kf-proj #view:has(> .cutGrid),body.kf-proj #view:has(> .faceGrid){display:flex;flex-direction:column;overflow:hidden}
+  body.kf-proj #view > .cutGrid,body.kf-proj #view > .faceGrid,body.kf-proj #view > .cutGrid.landscape,body.kf-proj #view > .faceGrid.landscape{flex:1;min-height:0;height:auto;margin:0;padding:0;gap:0;grid-template-columns:minmax(0,1fr) minmax(460px,44%)}
+  body.kf-proj #view > .faceGrid,body.kf-proj #view > .faceGrid.landscape{grid-template-columns:minmax(0,1fr) minmax(400px,520px)}
+  body.kf-proj #view > .cutGrid > .player,body.kf-proj #view > .faceGrid > .player{padding:20px 32px;min-height:0;overflow:auto;
+    background:var(--kf-ground) radial-gradient(circle,var(--kf-dot,#d5d9df) 1px,transparent 1.2px) 0 0/18px 18px}
+  body.kf-proj #view > .cutGrid,body.kf-proj #view > .faceGrid{padding:0!important}      /* the page sets its own inline padding */
+  body.kf-proj #view > .faceGrid > .player{align-items:center;justify-content:center}
+  /* an upright video: the black box hugs the picture, so the canvas shows around it */
+  body.kf-proj #view > .cutGrid:not(.landscape) .cplayer .vbox,body.kf-proj #view > .faceGrid:not(.landscape) > .player > .vbox{align-self:center;width:auto;max-width:100%;aspect-ratio:var(--ar);background:#151821}
+  body.kf-proj #view > .cutGrid > .txPanel{border:0;border-left:1px solid var(--kf-line);border-radius:0}
+  body.kf-proj #view > .faceGrid > div:not(.player){min-height:0;overflow:auto;padding:20px 22px 40px;background:var(--kf-panel);border-left:1px solid var(--kf-line)}
+  /* The look: the phone on the canvas (left, full height), the title + tabs + settings in the inspector (right) */
+  body.kf-proj #view > .wrap:has(> .lookGrid){max-width:none;height:100%;box-sizing:border-box;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(400px,40%);grid-template-rows:auto auto minmax(0,1fr);overflow:hidden}
+  body.kf-proj #view:has(> .wrap > .lookGrid){overflow:hidden}
+  body.kf-proj #view > .wrap > .lookGrid{display:contents}
+  body.kf-proj #view > .wrap:has(> .lookGrid) > :not(.lookGrid){grid-column:2;margin-left:0;padding:0 22px;background:var(--kf-panel);border-left:1px solid var(--kf-line)}
+  body.kf-proj #view > .wrap:has(> .lookGrid) > h1:not(.lookGrid){padding-top:18px;margin:0;padding-bottom:6px}
+  /* The look's category tabs read as the inspector's header tabs: flat, underlined, one row, pinned while the panel scrolls */
+  body.kf-proj #view .lookGrid > .side > .clypTabs{position:sticky;top:0;z-index:3;display:flex;flex-wrap:nowrap;gap:0;margin:0 -22px 14px;padding:0 14px;height:44px;align-items:stretch;
+    background:var(--kf-panel);border-bottom:1px solid var(--kf-line);overflow-x:auto;scrollbar-width:none}
+  body.kf-proj #view .lookGrid > .side > .clypTabs button{flex:none;height:44px;padding:0 9px;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;
+    color:var(--kf-text3);font:600 12.5px/1 var(--kf-sans);white-space:nowrap;transform:none!important}
+  body.kf-proj #view .lookGrid > .side > .clypTabs button:hover{color:var(--kf-text)}
+  body.kf-proj #view .lookGrid > .side > .clypTabs button.on{color:var(--kf-text);box-shadow:inset 0 -2px 0 var(--kf-cut)!important}
+  body.kf-proj #view > .wrap > .lookGrid > .frameCol{grid-column:1;grid-row:1 / -1;position:static;justify-content:center;min-height:0;overflow:auto;padding:20px 32px;
+    background:var(--kf-ground) radial-gradient(circle,var(--kf-dot,#d5d9df) 1px,transparent 1.2px) 0 0/18px 18px}
+  body.kf-proj #view > .wrap > .lookGrid > .side{grid-column:2;grid-row:3;min-width:0;max-width:none;min-height:0;overflow:auto;padding:0 22px 40px;background:var(--kf-panel);border-left:1px solid var(--kf-line)}
+  body.kf-proj #view > .wrap > .lookGrid > .frameCol .phone.wide{width:min(100%,820px)}
+}
+/* the cut page's player bits in the editor's type */
+body.kf-proj .cutGrid .stats{font:500 11px/1.4 var(--kf-mono);color:var(--kf-text3)}
+body.kf-proj .cutGrid .stats b{color:var(--kf-text)}
+body.kf-proj .cutGrid .transport .t{font-family:var(--kf-mono);font-size:11.5px}
+body.kf-proj .txPanel .legend{font-family:var(--kf-mono);font-size:10.5px;letter-spacing:.02em}
+body.kf-proj .txPanel .line .ts{font-family:var(--kf-mono);font-size:10.5px}
+body.kf-proj .vbox{border-radius:6px}
+body.kf-proj .phone{box-shadow:0 0 0 1px var(--kf-line2),0 18px 40px rgba(16,24,40,.14)}
+/* the look's layout picker and "Check for" chips float on the canvas as tool groups */
+body.kf-proj #view .frameCol > .layTabs{display:inline-flex;flex-wrap:nowrap;gap:2px;padding:3px;background:var(--kf-float,rgba(255,255,255,.94));border:1px solid var(--kf-line);border-radius:10px;box-shadow:0 1px 2px rgba(16,24,40,.06)}
+body.kf-proj #view .frameCol > .layTabs .ltab{border:0;border-radius:7px;background:transparent;padding:6px 12px}
+body.kf-proj #view .frameCol > .layTabs .ltab:hover{background:var(--kf-raise)}
+body.kf-proj #view .frameCol > .layTabs .ltab.on{background:var(--selBg,#eaf6fb);box-shadow:inset 0 0 0 1px var(--selEdge,#a9d8ec)}
+body.kf-proj #view .frameCol > .layTabs .ltab small{font-family:var(--kf-mono);font-size:10px;letter-spacing:.02em;color:var(--kf-text3)}
+body.kf-proj #view .frameCol > .safeCtl{padding:3px 3px 3px 10px;background:var(--kf-float,rgba(255,255,255,.94));border:1px solid var(--kf-line);border-radius:10px}
+body.kf-proj #view .frameCol > .safeCtl > .small{font:500 10.5px/1 var(--kf-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--kf-text3)}
+body.kf-proj #view .frameCol > .safeCtl .zchip{border-radius:7px}

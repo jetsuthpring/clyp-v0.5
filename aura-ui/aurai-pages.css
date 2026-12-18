@@ -1,0 +1,357 @@
+/* AURAi's own pages: Gallery and Sort footage (aurai-pages.js), in the cartoon AURAi look of aurai-frame.css. */
+
+/* ---- Home: the Sort my footage button ------------------------------------------------------------------------------ */
+.frSortBtn{display:flex;align-items:center;gap:12px;margin:14px 0 4px;padding:12px 16px 12px 12px;border:2px solid var(--line);border-radius:16px;
+  background:var(--panel);box-shadow:0 3px 0 var(--line);color:var(--text);text-decoration:none;font:900 15px/1.2 var(--round);transition:transform .1s,box-shadow .1s,border-color .12s}
+.frSortBtn:hover{border-color:var(--line2)} .frSortBtn:active{transform:translateY(3px);box-shadow:0 0 0 var(--line)}
+.frSortBtn i{display:grid;place-items:center;width:36px;height:36px} .frSortBtn i .ni{width:30px;height:30px}
+.frSortBtn .arr{margin-left:auto;color:var(--dim)} .frSortBtn:hover .ni{animation:ni-hop .5s var(--spring)}
+.vgal{grid-column:1/-1;justify-self:start;margin-top:4px;font:800 13px/1 var(--round);color:var(--selInk);text-decoration:none;padding:9px 14px;border-radius:12px;background:var(--selBg);border:2px solid var(--selEdge)}
+.vgal:hover{filter:brightness(1.15)}
+
+/* ---- Gallery ------------------------------------------------------------------------------------------------------- */
+.galHead h1{margin-bottom:14px} .galN{color:var(--dim);font-weight:800;font-size:22px}
+.galBar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.galSeg{display:flex;gap:8px;flex-wrap:wrap} .galC{margin-left:7px;color:var(--dim);font-variant-numeric:tabular-nums}
+.galSeg button.on .galC{color:var(--selInk);opacity:.75}
+.galQ{height:40px;min-width:200px;flex:0 1 260px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:var(--text);padding:0 14px;font:700 14px var(--round)}
+.galQ:focus{border-color:var(--selEdge);outline:none}
+.galDay{margin-top:24px} .galDay h3{margin:0 0 10px}
+.galGrid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.galTh{aspect-ratio:9/16!important;overflow:hidden} .galTh.wide{aspect-ratio:16/10!important}
+.galTh video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+.galTh .badge,.galTh .cmBtn{z-index:2}
+.galCard .vt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.galAct{display:flex;align-items:center;margin-top:8px}
+.galPill{height:30px;padding:0 12px;border-radius:99px;border:2px solid var(--line2);background:none;color:var(--muted);font:800 12.5px/1 var(--round);cursor:pointer;white-space:nowrap}
+.galPill:hover{color:var(--text);border-color:var(--muted)}
+.galPill.on{background:rgba(88,204,2,.14);border-color:transparent;color:var(--green)}
+.galEmpty{margin-top:30px;padding:40px;text-align:center;border:2px dashed var(--line);border-radius:var(--r);color:var(--dim);font:800 15px var(--round)}
+
+/* ---- Sort footage -------------------------------------------------------------------------------------------------- */
+.srt{max-width:1100px}
+.srtHead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap} .srtHead h1{margin-bottom:14px}
+/* Sort setup: one panel (the owner 2026-11-09 "combine it with that motion bar, make it simple and cool"): title on top, the
+   motion demo in the middle, the path + Scan it in a frosted bar at the bottom; drag a folder anywhere on it. */
+.srtPanel{position:relative;display:flex;flex-direction:column;border:1.5px solid var(--line);border-radius:24px;overflow:hidden;
+  background:radial-gradient(60% 70% at 50% 55%,color-mix(in srgb,var(--aura) 16%,transparent),transparent 72%),var(--panel);transition:border-color .15s,box-shadow .15s}
+.srtPanel.over{border-color:var(--aura);box-shadow:0 0 0 5px color-mix(in srgb,var(--aura) 28%,transparent),0 14px 40px color-mix(in srgb,var(--aura) 30%,transparent)}
+.srtPanel.over .sdLayer{opacity:1 !important}
+.srtPHead{display:flex;flex-direction:column;align-items:center;gap:4px;padding:22px 20px 0;text-align:center;position:relative;z-index:2}
+.srtPHead > b{font:900 22px/1.2 var(--round);color:var(--text)}
+.srtPanel .sdStage{margin:0;border:0;border-radius:0;background:transparent;height:330px}
+.srtBar{position:relative;z-index:2;display:flex;align-items:center;gap:8px;padding:10px;margin:0 12px 12px;border-radius:16px;
+  background:color-mix(in srgb,var(--panel) 82%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1.5px solid var(--line);box-shadow:0 6px 20px rgba(21,24,33,.06)}
+.srtBar .btn{flex:none}
+.srtPath{flex:1;min-width:0;height:40px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--text);padding:0 14px;font:600 13.5px var(--round)}
+.srtPath:focus,.srtOwn:focus,.srtIn:focus{border-color:var(--selEdge);outline:none}
+.srtCount{min-height:16px;color:var(--muted);font:700 13px var(--round)} .srtCount.err,.srtErr{color:var(--accentInk)}
+/* a Drive link: download first, or just scan (the owner 2026-11-09: "make those two options available") */
+.srtModes{position:relative;z-index:2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 12px 8px}
+.srtMode{display:flex;align-items:flex-start;gap:10px;padding:11px 13px;border-radius:14px;border:1.5px solid var(--line);text-align:left;cursor:pointer;font:inherit;color:var(--text);
+  background:color-mix(in srgb,var(--panel) 82%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:border-color .15s,background .15s}
+.srtMode.on{border-color:var(--selEdge);background:color-mix(in srgb,var(--selBg) 90%,transparent)}
+.srtMode i{flex:none;width:18px;height:18px;margin-top:1px;border-radius:50%;border:2px solid var(--line2);display:grid;place-items:center}
+.srtMode.on i{border-color:var(--aura)} .srtMode.on i::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--aura)}
+.srtMode span{display:flex;flex-direction:column;gap:2px;min-width:0}
+.srtMode b{font:800 13.5px/1.3 var(--round)} .srtMode small{color:var(--muted);font:600 12px/1.35 var(--round)}
+.srtNote{padding:12px 16px;border-radius:14px;background:var(--selBg);color:var(--selInk);font:700 13px/1.45 var(--round)}
+/* the options: plain switches that say what they do */
+.srtOpts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 18px;margin-top:14px;align-items:start}
+.srtTog{display:flex;align-items:flex-start;gap:11px;padding:10px 6px;border:0;background:none;color:var(--text);text-align:left;cursor:pointer;border-radius:12px;font:inherit}
+.srtTog:hover{background:var(--hover,color-mix(in srgb,var(--line) 40%,transparent))}
+.srtTog i{flex:none;position:relative;width:36px;height:22px;border-radius:11px;background:var(--line2);transition:background .18s;margin-top:1px}
+.srtTog i::after{content:"";position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:var(--panel);box-shadow:0 1px 3px rgba(21,24,33,.25);transition:translate .18s var(--spring,ease)}
+.srtTog.on i{background:var(--aura)} .srtTog.on i::after{translate:14px 0}
+.srtTog span{display:flex;flex-direction:column;gap:2px;min-width:0}
+.srtTog b{font:800 14px/1.3 var(--round)} .srtTog small{color:var(--muted);font:600 12.5px/1.35 var(--round)}
+.srtOwn{grid-column:1 / -1;height:40px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel);color:var(--text);padding:0 14px;font:700 13.5px var(--round)}
+.srtRecent{margin-top:30px} .srtRecent h3{margin:0 0 10px}
+.srtRec{display:inline-flex;flex-direction:column;gap:3px;margin:0 8px 8px 0;padding:10px 14px;border:2px solid var(--line);border-radius:14px;background:var(--panel);color:var(--text);text-decoration:none;font:800 14px var(--round)}
+.srtRec small{color:var(--dim);font-weight:700;font-size:12px} .srtRec:hover{border-color:var(--line2)}
+.srtRecW{display:inline-flex;flex-direction:column;align-items:flex-start;gap:6px;margin:0 8px 8px 0;vertical-align:top} .srtRecW .srtRec{margin:0}
+.srtUse{border:2px solid var(--line);background:var(--panel);color:var(--dim);border-radius:999px;padding:3px 11px;font:800 12px var(--round);cursor:pointer}
+.srtUse.on{background:var(--okBg);color:var(--ok);border-color:transparent} .srtUse:disabled{opacity:.6;cursor:default}
+.srtUseNote{margin:-4px 0 12px;color:var(--dim);font-size:13px}
+.srtFoot .spacer{flex:1}
+.srtDone{display:flex;flex-direction:column;gap:3px;flex:1} .srtDone b{color:var(--green);font:900 17px var(--round)} .srtDone small{color:var(--muted);font:700 13px var(--round)}
+@media (max-width:640px){
+  .srtBar{flex-wrap:wrap} .srtPath{flex:1 1 100%} .srtModes{grid-template-columns:1fr} .srtOpts{grid-template-columns:1fr} .srtPanel .sdStage{height:300px} .srtTr{grid-template-columns:40px minmax(0,1fr)} .srtF{grid-column:2}
+  .galGrid{grid-template-columns:repeat(2,minmax(0,1fr))} .galQ{flex:1 1 100%}
+}
+
+/* ---- Sort footage: the live view (Yanny Studio's sorting choreography, AURAi's cartoon spin) ---------------------- */
+.srtTop{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:-4px 0 12px}
+.srtTitle{font:900 26px/1.15 var(--round);margin:0} .srtTitle em{font-style:italic;color:var(--selInk)}
+.srtChip{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 14px;border-radius:99px;background:var(--panel);border:2px solid var(--line);color:var(--muted);font:800 13px var(--round)}
+.srtChip i{width:9px;height:9px;border-radius:50%;background:var(--dim)}
+.srtChip.on i{background:var(--aura);animation:srt-pulse 1s ease-in-out infinite} .srtChip.ok i{background:var(--green)}
+@keyframes srt-pulse{50%{transform:scale(1.6);opacity:.5}}
+.srtStats2{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:2px solid var(--line);border-radius:18px;background:var(--panel);box-shadow:0 4px 0 var(--line);overflow:hidden}
+.srtS2{display:flex;flex-direction:column;gap:6px;padding:12px 16px;border-left:2px solid var(--line)} .srtS2:first-child{border-left:0;background:var(--selBg)}
+.srtS2 span{font:800 10.5px/1.2 var(--round);letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+html[data-lang="my"] .srtS2 span{text-transform:none;letter-spacing:0;font-size:12px}
+.srtS2 b{font:900 28px/1 var(--round);color:var(--text);font-variant-numeric:tabular-nums} .srtS2.total b{color:var(--selInk)}
+/* Yanny's sorting screen, in Clyp's sky blue: a little app window, folder cards on the left, the ball of their footage on the right */
+.srtWin{margin-top:16px;border:1.5px solid var(--line);border-radius:22px;overflow:hidden;background:var(--panel);box-shadow:0 18px 50px color-mix(in srgb,var(--aura) 18%,transparent)}
+.srtWinBar{display:flex;align-items:center;gap:7px;height:42px;padding:0 16px;border-bottom:1.5px solid var(--line);background:color-mix(in srgb,var(--aura) 6%,var(--panel))}
+.srtWinBar i{width:11px;height:11px;border-radius:50%;background:var(--line2)}
+.srtWinBar span{margin-left:10px;color:var(--muted);font:800 13px var(--round)}
+/* the sort's progress in the window bar: files done of the total, the percent, the time left, and a thin bar along its bottom edge */
+.srtWinBar{position:relative} .srtWinBar .srtPrT{margin-left:auto;color:var(--text);font:800 13px var(--round);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.srtPrB{position:absolute;left:0;right:0;bottom:-1.5px;height:3px;background:color-mix(in srgb,var(--aura) 14%,transparent);opacity:0;transition:opacity .3s}
+.srtPrB i{display:block;height:100%;width:0;background:var(--aura);transition:width .6s ease}
+.srtWinBar.prOn .srtPrB{opacity:1}
+.srtStage{position:relative;display:grid;grid-template-columns:0fr 1fr;gap:16px;height:540px;padding:18px;overflow:hidden;
+  background:radial-gradient(55% 75% at 72% 52%,color-mix(in srgb,var(--aura) 30%,transparent),transparent 72%),radial-gradient(60% 60% at 0% 100%,color-mix(in srgb,var(--aura) 12%,transparent),transparent 70%),var(--panel)}
+.srtStage.split{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+.srtStage.settled{grid-template-columns:1fr 0fr;min-height:0;height:auto} .srtStage.settled .srtCards2{overflow:visible;max-height:none} .srtStage.settled .srtPile{display:none}
+.srtCards2{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start;min-width:0;overflow-y:auto;scrollbar-width:none;padding:2px 2px 8px}
+.srtCards2::-webkit-scrollbar{display:none}
+.srtStage.settled .srtCards2{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.srtPile{position:relative;min-height:0} .srtMessLbl{position:absolute;left:50%;bottom:4px;transform:translateX(-50%);font:italic 800 13px var(--round);color:var(--dim);transition:opacity .5s}
+.srtPile.empty .srtMessLbl{opacity:0}
+.srtTile{position:absolute;left:0;top:0;width:42px;height:42px;border-radius:10px;background:color-mix(in srgb,var(--aura) 22%,var(--panel)) center/cover no-repeat;border:2.5px solid #fff;rotate:var(--tilt,0deg);
+  box-shadow:0 1px 2px rgba(21,24,33,.18),0 6px 14px rgba(21,24,33,.16);transition:transform .9s cubic-bezier(.34,1.3,.64,1),opacity .6s;will-change:transform;z-index:2;pointer-events:none}
+.srtTile.k-audio::after,.srtMini.k-audio::after{content:"♪";display:grid;place-items:center;height:100%;color:var(--green);font:900 18px var(--round)}
+.srtTile.k-other::after,.srtMini.k-other::after{content:"•";display:grid;place-items:center;height:100%;color:var(--dim);font:900 18px var(--round)}
+.srtFC{padding:12px 14px 14px;border:1.5px solid color-mix(in srgb,var(--aura) 45%,var(--line));border-radius:18px;background:color-mix(in srgb,var(--panel) 88%,transparent);box-shadow:0 4px 14px color-mix(in srgb,var(--aura) 14%,transparent);animation:os-pop .45s var(--spring) both;min-width:0}
+.srtFC.pop{animation:srt-squash .38s var(--spring),srt-glow .6s ease-out} .srtFC.pop .srtFCh .ni{animation:ni-hop .45s var(--spring)}
+@keyframes srt-squash{30%{transform:scale(1.04,.96)}60%{transform:scale(.98,1.02)}}
+.srtFCh{display:flex;align-items:center;gap:7px;font:900 13.5px var(--round);min-width:0} .srtFCh i{display:grid;place-items:center;flex:none} .srtFCh .ni{width:18px;height:18px}
+.srtFCh b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap} .srtFCn{margin-left:auto;font:900 17px var(--round);color:var(--selInk);font-variant-numeric:tabular-nums}
+.srtFCm{display:flex;flex-direction:row-reverse;justify-content:flex-end;margin-top:10px;padding:4px 0 4px 10px;height:50px;overflow:hidden;-webkit-mask:linear-gradient(90deg,#000 82%,transparent);mask:linear-gradient(90deg,#000 82%,transparent)}
+.srtMini{flex:none;width:40px;height:40px;margin-left:-10px;border-radius:9px;background:color-mix(in srgb,var(--aura) 22%,var(--panel)) center/cover no-repeat;border:2px solid #fff;rotate:var(--tilt,0deg);box-shadow:0 2px 6px rgba(21,24,33,.18)}
+.srtMini.in{animation:srt-land .42s var(--spring) both}
+@keyframes srt-land{0%{transform:scale(1.5)}55%{transform:scale(.82)}100%{transform:none}}
+.srtOver{position:absolute;inset:0;z-index:9;display:grid;place-items:center;text-align:center;opacity:0;pointer-events:none;backdrop-filter:blur(0);transition:opacity .6s,backdrop-filter .6s}
+.srtStage.finale .srtOver{opacity:1;backdrop-filter:blur(10px);background:color-mix(in srgb,var(--panel) 62%,transparent)}
+.srtOver div{display:flex;flex-direction:column;gap:2px;transform:scale(.8);transition:transform .7s var(--spring)} .srtStage.finale .srtOver div{transform:none}
+.srtOver b,.srtOver span{font:900 46px/1.1 var(--round);color:var(--text)} .srtOver em{font-style:italic;color:var(--selInk)}
+@media (max-width:640px){
+  .srtStats2{grid-template-columns:repeat(3,minmax(0,1fr))} .srtS2:nth-child(4){border-left:0} .srtS2:nth-child(n+4){border-top:2px solid var(--line)}
+  .srtStage,.srtStage.split{grid-template-columns:1fr;grid-template-rows:minmax(0,240px) 320px;height:auto} .srtStage:not(.split){grid-template-rows:0 320px} .srtCards2{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px} .srtStage.settled{grid-template-rows:auto} .srtPile{min-height:280px}
+  .srtOver b,.srtOver span{font-size:30px}
+}
+@media (prefers-reduced-motion:reduce){.srtTile{transition:none}.srtFC,.srtMini.in,.srtFC.pop{animation:none}}
+
+/* the wheel (the owner 2026-11-09: "make that spinning wheel effect like yanny ... neat and clean ... avoid those mess look") */
+.srtWheel{position:absolute;left:50%;top:50%;width:0;height:0;animation:srt-spin 90s linear infinite;--ts:40px}
+.srtWheel .srtTile{width:var(--ts);height:var(--ts);border-radius:calc(var(--ts) * .2);
+  transition:left .7s cubic-bezier(.3,.8,.3,1),top .7s cubic-bezier(.3,.8,.3,1),translate 1.1s cubic-bezier(.2,.8,.2,1),scale 1.1s cubic-bezier(.2,.8,.2,1),opacity .6s}
+@keyframes srt-spin{to{transform:rotate(360deg)}}
+@keyframes srt-glow{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--aura) 60%,transparent)}100%{box-shadow:0 0 0 12px transparent}}
+.srtFly{z-index:6;border-radius:9px}
+.srtPile.full .srtLoad{opacity:0;transform:scale(.4);pointer-events:none}
+/* the plan, one group per folder */
+.srtTable{display:flex;flex-direction:column;gap:14px;margin-top:22px}
+.srtGrp{border:2px solid var(--line);border-radius:18px;background:var(--panel);overflow:hidden}
+.srtGrp.dup{opacity:.65}
+.srtGh{display:flex;align-items:center;gap:9px;padding:12px 16px;font:900 14.5px var(--round);border-bottom:2px solid var(--line)}
+.srtGh i{display:grid;place-items:center} .srtGh .ni{width:18px;height:18px} .srtGh small{color:var(--dim);font:700 12px var(--round)}
+.srtGh span{margin-left:auto;min-width:26px;height:24px;padding:0 8px;border-radius:99px;background:var(--selBg);color:var(--selInk);display:grid;place-items:center;font:900 12.5px var(--round)}
+.srtTr{display:grid;grid-template-columns:40px minmax(0,1fr) minmax(130px,220px);gap:12px;align-items:center;padding:8px 14px}
+.srtTr + .srtTr{border-top:1px solid var(--line)}
+.srtTr img,.srtNo{width:40px;height:40px;border-radius:9px;object-fit:cover;background:var(--raised)}
+.srtNo.k-audio::after{content:"♪";display:grid;place-items:center;height:100%;color:var(--green);font:900 17px var(--round)}
+.srtNm{display:flex;flex-direction:column;gap:1px;min-width:0}
+.srtNm small{color:var(--dim);font:600 12px var(--round);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-left:8px}
+.srtIn{height:30px;border-radius:9px;border:2px solid transparent;background:none;color:var(--text);padding:0 8px;font:800 13.5px var(--round);min-width:0}
+.srtIn:hover:not(:disabled){border-color:var(--line)} .srtIn:disabled{opacity:1}
+.srtF{color:var(--muted);font-weight:700;border-radius:99px;background:var(--bg);padding:0 12px}
+.srtFoot{position:sticky;bottom:0;z-index:3;display:flex;align-items:center;gap:12px;margin-top:16px;padding:14px 0;background:var(--bg);border-top:2px solid var(--line)}
+@media (max-width:640px){.srtTr{grid-template-columns:36px minmax(0,1fr)} .srtTr .srtF{grid-column:2}}
+@media (prefers-reduced-motion:reduce){.srtWheel,.srtWheel .srtTile,.srtReel,.srtStrip i{animation:none}}
+/* the clean Videos tab: the cards live in the Gallery; drop zone big on the left, one line into the Gallery */
+.homeGrid.fr-clean .drop{min-height:300px}
+.homeGrid.fr-clean .vhome{display:block;margin-top:16px}
+.vgalRow{display:flex;gap:10px;flex-wrap:wrap} .vgalRow:empty{display:none}
+a.frStat{text-decoration:none;cursor:pointer;transition:border-color .12s} a.frStat:hover{border-color:var(--selEdge)}
+@media (max-width:1100px){.homeGrid.fr-clean>div:last-child{order:0}}
+/* plain text until touched: the names read like a list, the folder shows on hover (same box, still editable) */
+.srtTr .srtIn{border:2px solid transparent!important;background:transparent!important;box-shadow:none!important}
+.srtTr .srtIn:hover:not(:disabled),.srtTr .srtIn:focus{border-color:var(--line2)!important;background:var(--bg)!important}
+.srtTr .srtF{color:transparent;text-align:right} .srtTr:hover .srtF,.srtTr .srtF:focus{color:var(--muted)}
+@media (hover:none){.srtTr .srtF{color:var(--muted)}}
+
+/* AURAi's spinner: a film reel that turns while the film strip runs out of it */
+.srtLoad{position:absolute;left:50%;top:50%;width:230px;height:130px;margin:-65px 0 0 -115px;transition:opacity .5s,transform .5s}
+.srtReel{position:absolute;left:0;top:5px;width:120px;height:120px;animation:srt-spin 2.4s linear infinite} .srtReel svg{width:100%;height:100%;display:block}
+.srtStrip{position:absolute;left:96px;top:96px;width:134px;height:30px;overflow:hidden;border-radius:6px;background:var(--accentInk);border-top:4px dashed color-mix(in srgb,var(--panel) 45%,var(--accentInk));border-bottom:4px dashed color-mix(in srgb,var(--panel) 45%,var(--accentInk));display:flex;gap:6px;padding:3px 0}
+.srtStrip i{flex:none;width:36px;height:100%;border-radius:3px;background:linear-gradient(135deg,color-mix(in srgb,var(--aura) 60%,#fff),var(--aura));opacity:.9;animation:srt-run 1.2s linear infinite}
+.srtStrip i:nth-child(2n){background:linear-gradient(135deg,#fff,color-mix(in srgb,var(--aura) 60%,#fff))}
+@keyframes srt-run{from{transform:translateX(0)}to{transform:translateX(42px)}}
+.srtPile.full .srtLoad{opacity:0;transform:scale(.5);pointer-events:none}
+/* the live preview in the middle of the wheel */
+.srtNow{position:absolute;left:50%;top:50%;z-index:4;width:var(--now,120px);transform:translate(-50%,-50%) scale(.6);opacity:0;transition:opacity .4s,transform .5s var(--spring);pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:8px}
+.srtNow.on{opacity:1;transform:translate(-50%,-50%)}
+.srtNow.pop .srtNowM{animation:srt-land .45s var(--spring)}
+.srtNowM{width:var(--now,120px);height:var(--now,120px);border-radius:22%;overflow:hidden;background:var(--accentInk);border:4px solid #fff;box-shadow:0 0 0 6px color-mix(in srgb,var(--aura) 45%,transparent),0 16px 34px rgba(21,24,33,.28)}
+.srtNowM video,.srtNowM img{width:100%;height:100%;object-fit:cover;display:block}
+.srtNowK{display:grid;place-items:center;width:100%;height:100%} .srtNowK.k-audio::after{content:"♪";color:var(--green);font:900 34px var(--round)}
+.srtNowT{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:1px;white-space:nowrap;padding:5px 12px;border-radius:12px;background:var(--panel);border:1.5px solid var(--line);box-shadow:0 6px 18px rgba(21,24,33,.12)}
+.srtNowT small{font:800 10.5px var(--round);color:var(--dim);letter-spacing:.06em;text-transform:uppercase}
+html[data-lang="my"] .srtNowT small{text-transform:none;letter-spacing:0}
+.srtNowT b{font:900 13px var(--round);color:var(--text);max-width:240px;overflow:hidden;text-overflow:ellipsis}
+.srtStage.split .srtNowT b{max-width:180px}
+/* ---- the setup page's demo loop (sortDemo in aurai-pages.js, the owner 2026-11-09 "cool motion like yanny", neat and clean).
+   Everything is placed from CSS variables set in JS; the animations only move the registered numbers below. ---------- */
+@property --kin{syntax:"<number>";inherits:false;initial-value:0}
+@property --kout{syntax:"<number>";inherits:false;initial-value:0}
+@property --split{syntax:"<number>";inherits:true;initial-value:0}
+@property --sp{syntax:"<angle>";inherits:true;initial-value:0deg}
+@property --rs{syntax:"<number>";inherits:false;initial-value:1}
+@property --n{syntax:"<integer>";inherits:false;initial-value:0}
+.sdStage{position:relative;height:400px;margin-top:22px;border:1px solid var(--line);border-radius:22px;overflow:hidden;contain:layout paint;
+  background:radial-gradient(55% 65% at 50% 50%,color-mix(in srgb,var(--aura) 16%,transparent),transparent 72%),var(--panel);
+  --wx0:50%;--wy0:50%;--wx1:50%;--wy1:50%;--wr1:1;--ts:36px;--hub:70px;--ms:22px;
+  --WX:calc(var(--wx0) + (var(--wx1) - var(--wx0)) * var(--split));--WY:calc(var(--wy0) + (var(--wy1) - var(--wy0)) * var(--split));--WR:calc(1 + (var(--wr1) - 1) * var(--split))}
+.sdLayer{position:absolute;inset:0}
+.sdCards{position:absolute;left:16px;top:16px;bottom:16px;width:46%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:center;gap:10px}
+.sdStage .srtFC{animation:none;background:var(--panel)}
+.sdStage .srtFCh b{color:var(--text)}
+.sdStage .srtFCh .ni{animation:none}
+.sdSlots{grid-template-columns:repeat(auto-fill,var(--ms));max-height:none;min-height:calc(var(--ms) * 2 + 3px)}
+.sdSlot{width:var(--ms);height:var(--ms);border-radius:calc(var(--ms) * .24)}
+.sdN{counter-reset:sdn var(--n)} .sdN::after{content:counter(sdn)}
+.sdTiles{position:absolute;inset:0;pointer-events:none}
+.sdT{position:absolute;left:0;top:0;width:var(--ts);height:var(--ts);border-radius:calc(var(--ts) * .26);border:2px solid var(--panel);box-shadow:0 2px 8px rgba(21,24,33,.14);
+  --w:calc(1 - var(--kin) - var(--kout));--ang:calc(var(--a0) + var(--sp) * var(--dir));
+  translate:calc(var(--w) * (var(--WX) + cos(var(--ang)) * var(--r) * var(--WR)) + var(--kin) * var(--sx) + var(--kout) * var(--cx) - var(--ts) / 2)
+            calc(var(--w) * (var(--WY) + sin(var(--ang)) * var(--r) * var(--WR)) + var(--kin) * var(--sy) + var(--kout) * var(--cy) - sin(var(--kout) * 180deg) * var(--lift) - var(--ts) / 2);
+  scale:calc(var(--w) * var(--WR) + var(--kin) * .45 + var(--kout) * var(--sm));opacity:calc(1.3 - var(--kin) * 1.3)}
+.sdT::after{content:"";position:absolute;inset:0;background:var(--onAccent);opacity:.5;-webkit-mask:var(--g) center/48% no-repeat;mask:var(--g) center/48% no-repeat}
+.sdT.k-video{background:linear-gradient(140deg,#9fd6ec,#e3f3fa);--g:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5.5v13l10.5-6.5z'/%3E%3C/svg%3E")}
+.sdT.k-video.v1{background:linear-gradient(140deg,#b7c8f2,#e8edfb)}
+.sdT.k-photo{background:linear-gradient(140deg,#ffd2b8,#fff1e7);--g:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='16.5' cy='7.5' r='2.6'/%3E%3Cpath d='M2.5 19.5l6.5-9 4.5 5.5 3-3 5 6.5z'/%3E%3C/svg%3E")}
+.sdT.k-photo.v1{background:linear-gradient(140deg,#f5df9f,#fdf6df)}
+.sdT.k-shot{background:linear-gradient(140deg,#d6cdf6,#f1eefd);--g:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M8 2h8a2.5 2.5 0 0 1 2.5 2.5v15A2.5 2.5 0 0 1 16 22H8a2.5 2.5 0 0 1-2.5-2.5v-15A2.5 2.5 0 0 1 8 2zM8 5v12.5h8V5z'/%3E%3C/svg%3E")}
+.sdT.k-shot.v1{background:linear-gradient(140deg,#ebcdee,#f9eefa)}
+.sdT.k-music{background:linear-gradient(140deg,#a9e2c6,#e5f6ee);--g:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='8.5' cy='17' r='3.6'/%3E%3Cpath d='M9.6 3.5h9v4.4h-5.6V17h-3.4z'/%3E%3C/svg%3E")}
+.sdT.k-music.v1{background:linear-gradient(140deg,#c6e8b2,#eef8e7)}
+/* the hub: our film reel, big while it gets ready, then the centre of the wheel */
+.sdHub{position:absolute;left:0;top:0;width:var(--hub);height:var(--hub);translate:calc(var(--WX) - var(--hub) / 2) calc(var(--WY) - var(--hub) / 2);scale:calc(var(--rs) * var(--WR))}
+.sdReel{width:100%;height:100%;filter:drop-shadow(0 3px 6px rgba(21,24,33,.14))} .sdReel svg{display:block;width:100%;height:100%}
+.sdReel .r0{fill:var(--aura)} .sdReel .r1{fill:none;stroke:var(--panel);stroke-width:3;opacity:.6} .sdReel .r2{fill:var(--panel)} .sdReel .r3{fill:var(--accentInk)}
+.sdPulse{position:absolute;inset:0;border-radius:50%;border:2px solid var(--aura);opacity:0}
+.sdStage.still{--split:1}
+@media (max-width:640px){
+  .sdStage{height:340px;--ms:12px} .sdCards{left:10px;right:10px;top:10px;bottom:auto;width:auto;gap:8px}
+  .sdStage .srtFC{padding:8px} .sdStage .srtFCh{font-size:12.5px} .sdStage .srtFCn{font-size:15px} .sdSlots{gap:2px;margin-top:6px;min-height:calc(var(--ms) * 2 + 2px)}
+}
+@media (prefers-reduced-motion:reduce){.sdT,.sdCard,.sdHub{transition:none;animation:none}}
+
+/* Colour grade log clips (sorted folder, 2026-11-20) */
+.srtGradeBox{display:flex;align-items:center;gap:12px;flex:1 1 100%;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--raised)}
+.srtGradeBox > div{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0} .srtGradeBox b{font:800 14px var(--round)} .srtGradeBox small{color:var(--muted);font:600 12.5px var(--round)}
+.srtGrade{padding-left:8px;font:700 11.5px var(--round);color:var(--dim)} .srtGrade.g-graded{color:var(--green)} .srtGrade.g-failed{color:var(--accentInk)} .srtGrade.g-grading,.srtGrade.g-checking{color:var(--blue,var(--muted))}
+
+/* the plan as cards, one group per folder (the owner 2026-11-26: "proper card style with their own related category ... remove
+   the clips that they dont want to use ... a clean library, so the client can see it properly") */
+.srtSum{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:2px 0 4px}
+.srtSumI{display:inline-flex;align-items:center;gap:4px;height:32px;padding:0 13px;border-radius:99px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font:600 13px var(--round);cursor:default}
+button.srtSumI{cursor:pointer} button.srtSumI:hover{border-color:var(--line2);color:var(--text)}
+.srtSumI b{color:var(--text);font-weight:700}
+.srtSumI.ok{background:var(--okBg);border-color:transparent;color:var(--ok)} .srtSumI.ok b{color:var(--ok)}
+.srtSumI.un b{color:var(--warn)} .srtSumI.off b{color:var(--bad)}
+.srtSum small{flex:1 1 220px;color:var(--dim);font:500 12.5px/1.4 var(--round);text-align:right}
+.srtGh .srtGt{margin-left:auto;display:flex;align-items:center;gap:8px}
+.srtGh .srtGn{min-width:26px;height:24px;padding:0 8px;border-radius:99px;background:var(--selBg);color:var(--selInk);display:grid;place-items:center;font:700 12.5px var(--round)}
+.srtGrp{scroll-margin-top:16px}
+.srtGrp.un{border-color:color-mix(in srgb,var(--warn) 35%,var(--line))} .srtGrp.un .srtGn{background:color-mix(in srgb,var(--warn) 14%,transparent);color:var(--warn)}
+.srtGrp.off .srtGh{color:var(--muted)} .srtGrp.off .srtGn{background:var(--raised);color:var(--muted)}
+.srtGrp.dup{opacity:1}
+.srtGp{margin:0;padding:12px 16px 0;color:var(--dim);font:500 13px/1.45 var(--round)}
+.srtRe{display:inline-flex;align-items:center;gap:7px;color:var(--muted);font:600 12.5px var(--round)}
+.srtRe i{width:8px;height:8px;border-radius:50%;background:var(--aura);animation:srt-glow 1.2s ease-out infinite}
+.srtCards{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:12px;padding:14px 16px 16px}
+.srtCard{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden;transition:border-color .12s,box-shadow .12s}
+.srtCard:hover{border-color:var(--line2);box-shadow:var(--shadowHover)}
+.srtCPic{position:relative;aspect-ratio:16/10;background:var(--frameEmpty);overflow:hidden}
+.srtCPic img,.srtCPic video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.srtCNo{position:absolute;inset:0;display:grid;place-items:center;color:var(--dim);font:700 22px var(--round)}
+.srtCPic.k-audio .srtCNo{color:var(--green)}
+.srtCDur{position:absolute;right:7px;bottom:7px;padding:2px 7px;border-radius:7px;background:rgba(0,0,0,.62);color:#fff;font:600 11.5px var(--round)}
+.srtCX{position:absolute;top:7px;right:7px;z-index:2;display:inline-flex;align-items:center;gap:5px;height:30px;min-width:30px;padding:0 7px;justify-content:center;border-radius:9px;
+  border:0;background:rgba(0,0,0,.55);color:#fff;font:600 12px var(--round);cursor:pointer;opacity:0;transition:opacity .12s,background .12s}
+.srtCard:hover .srtCX,.srtCX:focus-visible,.srtCX.back,.srtCX.lock{opacity:1}
+.srtCX:hover{background:var(--bad)} .srtCX.back{background:var(--panel);color:var(--text);box-shadow:var(--shadow)} .srtCX.back:hover{background:var(--selBg);color:var(--selInk)}
+.srtCX i{display:grid;place-items:center} .srtCX.lock{cursor:default;background:var(--raised);color:var(--muted)}
+@media (hover:none){.srtCX{opacity:1}}
+.srtCB{display:flex;flex-direction:column;gap:4px;padding:9px 10px 10px;min-width:0}
+.srtCB .srtCN{width:100%;height:28px;padding:0 6px;margin:0 -6px;font:600 13px var(--round);color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.srtCB b.srtCN{display:block;line-height:28px}
+.srtCB .srtIn.srtCN{border:1px solid transparent!important;background:transparent!important;box-shadow:none!important;width:calc(100% + 12px)}
+.srtCB .srtIn.srtCN:hover,.srtCB .srtIn.srtCN:focus{border-color:var(--line2)!important;background:var(--bg)!important}
+.srtCB small{color:var(--dim);font:500 12px/1.35 var(--round);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:32px}
+.srtCF{height:28px;max-width:100%;margin-top:2px;padding:0 8px;border-radius:8px;border:1px solid var(--line);background:var(--raised);color:var(--muted);font:600 12px var(--round);cursor:pointer}
+.srtCF:hover{border-color:var(--line2);color:var(--text)}
+.srtCard.off .srtCPic img{filter:grayscale(1);opacity:.55} .srtCard.off .srtCB{opacity:.7}
+.srtCard.un .srtCPic{background:repeating-linear-gradient(135deg,var(--frameEmpty) 0 10px,var(--raised) 10px 20px)}
+.srtMore{display:block;width:calc(100% - 32px);margin:0 16px 16px;height:38px;border-radius:11px;border:1px dashed var(--line2);background:transparent;color:var(--muted);font:600 13px var(--round);cursor:pointer}
+.srtMore:hover{border-color:var(--selEdge);color:var(--selInk);background:var(--selBg)}
+@media (max-width:640px){.srtCards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding:12px} .srtSum small{text-align:left} .srtGh{flex-wrap:wrap}}
+.srtStage.settled .srtFC{cursor:pointer} .srtStage.settled .srtFC:hover{border-color:var(--selEdge)}
+
+/* category tabs over the cards: click one to see only that folder (the owner 2026-11-26: "make a category and i will click it
+   from top so i dont need to drag down alot"). They stay at the top while the cards scroll. */
+.srtTabsAt{height:0;scroll-margin-top:8px}
+.srtTabs{position:sticky;top:0;z-index:6;display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 -2px;padding:10px 0;background:var(--bg)}
+.srtTab{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font:700 13px var(--round);cursor:pointer;white-space:nowrap}
+.srtTab:hover{border-color:var(--line2);color:var(--text)}
+.srtTab b{min-width:18px;padding:1px 6px;border-radius:99px;background:var(--raised);color:var(--muted);font:800 11.5px var(--round);text-align:center}
+.srtTab.on{background:var(--text);border-color:var(--text);color:var(--bg)} .srtTab.on b{background:rgba(127,127,127,.28);color:var(--bg)}
+.srtTab.un:not(.on) b{color:var(--warn)} .srtTab.off:not(.on) b{color:var(--bad)}
+.srtTab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:640px){.srtTabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:10px 16px} .srtTabs::-webkit-scrollbar{display:none}}
+
+/* watch a downloaded clip with its sound (the owner 2026-11-26: "make it watchable but only for the ones we download") */
+.srtCPlay{position:absolute;left:50%;top:50%;z-index:2;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;border-radius:50%;background:rgba(0,0,0,.55);display:grid;place-items:center;cursor:pointer;transition:transform .15s,background .15s}
+.srtCPlay i{width:0;height:0;margin-left:4px;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff}
+.srtCPlay:hover{background:rgba(0,0,0,.78);transform:scale(1.08)} .srtCPlay:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.srtCPic:hover .srtCPlay{opacity:.9}
+.srtWatch{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:24px;background:rgba(0,0,0,.78)}
+.srtWBox{display:flex;flex-direction:column;width:min(960px,100%);max-height:100%;border-radius:16px;overflow:hidden;background:#000}
+.srtWBox video{width:100%;max-height:calc(100vh - 140px);background:#000;display:block}
+.srtWBar{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#111;color:#fff}
+.srtWT{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px} .srtWT b{font:800 14px var(--round);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.srtWT small{color:rgba(255,255,255,.65);font:600 12px/1.35 var(--round);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.srtWN,.srtWX{flex:none;width:36px;height:36px;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:transparent;color:#fff;font:700 20px/1 var(--round);cursor:pointer}
+.srtWN:hover,.srtWX:hover{background:rgba(255,255,255,.12)}
+.srtNote.soft{opacity:.85}
+@media (max-width:640px){.srtWatch{padding:0} .srtWBox{border-radius:0}}
+
+/* sorts that aren't finished, with a button to carry each one on (the owner 2026-11-26: "make sure it show on the dashboard and
+   add an icon when i can command to keep/continue working on them"): Videos page + Sort footage */
+.srtTodo{display:flex;flex-direction:column;gap:0;margin:0 0 18px;border:2px solid var(--line);border-radius:18px;background:var(--panel);overflow:hidden}
+.srtTodo.hidden{display:none}
+.homeGrid .srtTodo{margin:18px 0 0}
+.srtTodoH{display:flex;align-items:center;gap:9px;padding:12px 16px;font:900 14.5px var(--round);border-bottom:2px solid var(--line)}
+.srtTodoH .srtGn{margin-left:auto}
+.srtTodoR{display:flex;align-items:center;gap:12px;padding:12px 16px} .srtTodoR + .srtTodoR{border-top:1px solid var(--line)}
+.srtTodoDot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--warn)}
+.srtTodoR.k-stop .srtTodoDot{background:var(--bad)} .srtTodoR.k-run .srtTodoDot{background:var(--ok);animation:srtTodoP 1.4s ease-in-out infinite}
+@keyframes srtTodoP{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.srtTodoR.k-run .srtTodoDot{animation:none}}
+.srtTodoN{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;color:var(--text);text-decoration:none}
+.srtTodoN b{font:800 14px var(--round);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.srtTodoN small{color:var(--muted);font:600 12.5px/1.4 var(--round)}
+.srtTodoN:hover b{text-decoration:underline}
+.srtTodoB{flex:none;display:flex;align-items:center;gap:6px}
+.srtTodoB .btn{display:inline-flex;align-items:center;gap:5px;text-decoration:none}
+.srtTodoB .btn i{display:inline-grid;place-items:center}
+@media (max-width:640px){.srtTodoR{flex-wrap:wrap} .srtTodoB{width:100%;justify-content:flex-end}}
+.srtTodoH .srtGn{min-width:26px;height:24px;padding:0 8px;border-radius:99px;background:var(--selBg);color:var(--selInk);display:grid;place-items:center;font:700 12.5px var(--round)}
+
+/* Gallery error cards (the owner 2026-11-26: "make these error card look minimalistic, clean style"): one line and ↻ */
+.errCard .errLine{display:flex;align-items:center;gap:8px;margin-top:8px}
+.errCard .errDot{flex:none;width:7px;height:7px;border-radius:50%;background:#e5484d}
+.errCard .errTxt{flex:1;min-width:0;font:600 13px/1.35 var(--round,inherit);color:var(--muted,#777);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.errCard .errRe{flex:none;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line,#ddd);background:var(--panel,#fff);color:var(--text,#111);font:700 15px/1 var(--round,inherit);cursor:pointer;padding:0}
+.errCard .errRe:hover{border-color:var(--text,#111)} .errCard .errRe:disabled{opacity:.5;cursor:default}
+.errCard .errRe:focus-visible{outline:2px solid var(--accent,#3b82f6);outline-offset:2px}
+.errCard .errRe.spin{animation:errSpin 1s linear infinite} @keyframes errSpin{to{transform:rotate(360deg)}}
+/* Remove from the list (2026-12-15): a quiet bin beside each folder's In use switch, and on each unfinished row */
+.srtRecA{display:flex;align-items:center;gap:6px}
+.srtForget{width:30px;height:28px;padding:0;display:inline-grid;place-items:center;color:var(--dim)}
+.srtForget:hover{color:#c0392b}

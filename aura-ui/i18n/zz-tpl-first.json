@@ -1,0 +1,18 @@
+{
+"Templates": "Template တွေ",
+"Pick a <em>template</em>": "<em>Template</em> တစ်ခု ရွေးပါ",
+"Choose how your video should look first, then add the video. Hover a card to see it move.": "ဗီဒီယို ဘယ်လို ပုံစံ ထွက်စေချင်လဲဆိုတာ အရင်ရွေးပြီးမှ ဗီဒီယိုကို ထည့်ပါ။ Card ပေါ်ကို mouse တင်ထားရင် လှုပ်ရှားပုံကို ကြည့်လို့ရပါတယ်။",
+"Add your video": "ဗီဒီယို ထည့်မယ်",
+"Drop your video anywhere on this page, or choose it.": "ဗီဒီယိုကို ဒီစာမျက်နှာ ဘယ်နေရာမှာမဆို ဆွဲချလို့ရတယ်၊ ဒါမှမဟုတ် ရွေးပြီး ထည့်ပါ။",
+"Picked template": "ရွေးထားတဲ့ template",
+"Know the look you want?": "လိုချင်တဲ့ ပုံစံကို သိပြီးသားလား။",
+"Pick a template first →": "Template အရင်ရွေးမယ် →",
+"Pick a template first, then drop your video.": "Template တစ်ခု အရင်ရွေးပြီးမှ ဗီဒီယိုကို ဆွဲချပါ။",
+"Your next video starts on this template.": "နောက်ထည့်မယ့် ဗီဒီယိုက ဒီ template နဲ့ စပါမယ်။",
+"Loading templates…": "Template တွေ ဖွင့်နေတယ်…",
+"Starting on {1}": "{1} နဲ့ စနေပါပြီ",
+"Using {1}. Claude is getting your video ready.": "{1} ကို သုံးထားပါတယ်။ Claude က သင့်ဗီဒီယိုကို ပြင်ဆင်နေပါတယ်။",
+"{1} isn't installed any more.": "{1} က install လုပ်ထားတာ မရှိတော့ပါဘူး။",
+"{1} needs a vertical video. This one isn't, so pick a style for it here.": "{1} က ဒေါင်လိုက် ဗီဒီယို လိုပါတယ်။ ဒီဗီဒီယိုက ဒေါင်လိုက် မဟုတ်လို့ ဒီမှာ style တစ်ခု ရွေးပေးပါ။",
+"{1} needs a horizontal video. This one isn't, so pick a style for it here.": "{1} က အလျားလိုက် ဗီဒီယို လိုပါတယ်။ ဒီဗီဒီယိုက အလျားလိုက် မဟုတ်လို့ ဒီမှာ style တစ်ခု ရွေးပေးပါ။"
+}

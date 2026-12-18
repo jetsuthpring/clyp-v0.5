@@ -1,0 +1,4 @@
+#!/bin/bash
+# clyp-find "<question>" --in "<folder or file>" [-k 8]  ·  clyp-find --hooks "<topic>" — the chats' small search (RAG):
+# the few passages that answer a question instead of whole files. chief-api.js allows only "Bash(clyp-find:*)".
+exec "${CLYP_NODE:-node}" "$(dirname "$0")/clyp-find.mjs" "$@"

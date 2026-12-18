@@ -1,0 +1,95 @@
+{
+ "_about": "Descriptions written by looking at each picture (2026-11-08), for pictures whose only description was a file name or a shared generic line. 'licence' is set only where the picture is plainly a still of the owner's own footage; otherwise the licence from library/images/SOURCES.md stands. Read by brain/ingest.py image_items(); library/images is never written.",
+ "pictures": {
+  "gs-typing.jpg": {
+   "text": "the owner typing on a laptop at a white desk by a big window, trees outside, face cropped, daylight",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "prop-mic.png": {
+   "text": "cut-out of a black clip-on lavalier microphone with a foam windscreen, product shot on black"
+  },
+  "sb-m1.jpg": {
+   "text": "close-up of the owner's legs in red football boots dribbling a ball past orange cones on an artificial pitch, more balls and a goal behind, sunny",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "sb-m2.jpg": {
+   "text": "the owner with a backpack looks back at the camera in an empty car park at sunset, sun flare, a traffic cone",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "sb-m3.jpg": {
+   "text": "the owner in black stands under trees by a lake at dusk, looking up, city buildings across the water",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "sb-m4.jpg": {
+   "text": "from behind, the owner walks along a green chain-link fence onto an outdoor court at dusk, floodlights glowing, a bag on the ground",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "sb-m5.jpg": {
+   "text": "the owner doing a football cone drill on a green pitch, small goal and trees behind, bright blue sky",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "sb-m6.jpg": {
+   "text": "bright campus study area by big windows: the owner stands by a long table where a friend works on a laptop",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "sb-s1.jpg": {
+   "text": "wide shot of the owner alone on a big grass football field juggling a ball, floodlight poles, overcast sky",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "sb-s2.jpg": {
+   "text": "low angle of the owner running along a lakeside path under trees, only his legs and back in frame",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "sb-s3.jpg": {
+   "text": "point of view looking down at the owner's feet and black shorts with a football on the grass",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "sb-s4.jpg": {
+   "text": "the owner with a football inside a big goal on a grass field, arms up to throw, overcast sky",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "sb-s5.jpg": {
+   "text": "the owner walks along a green chain-link fence onto a court at dusk, teal sky, floodlights",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "sb-s6.jpg": {
+   "text": "wide empty lakeside road with lane markings, the owner running far away, cloudy sky",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "sb-s7.jpg": {
+   "text": "close-up of legs in red football boots with a ball and orange cones on an artificial pitch, balls and a goal behind",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "sb-s8.jpg": {
+   "text": "the owner running away along a lakeside bike lane under green trees, water on the right",
+   "licence": "the owner's own footage (still from his B-roll, checked by eye 2026-11-08)"
+  },
+  "own-desk-night.jpg": {
+   "text": "vertical: the owner in a grey tee reads a book at a desk in a dark room at night, lamp light"
+  },
+  "own-gate.jpg": {
+   "text": "vertical: the owner from behind with a bag on his shoulder at a wire gate onto a football pitch, blue sky"
+  },
+  "own-gym.jpg": {
+   "text": "vertical: the owner hanging from a pull-up bar in a gym with blue steel racks, a friend resting behind"
+  },
+  "own-rooftop-laptop.jpg": {
+   "text": "vertical: the owner on a laptop lounging on a rooftop pool deck, tall buildings and trees behind, golden light"
+  },
+  "own-take-a.jpg": {
+   "text": "vertical: the owner talking to camera in a black tee at a podcast microphone on a boom arm, plain white wall"
+  },
+  "own-take-b.jpg": {
+   "text": "vertical: the owner talking to camera in a black tee at a podcast microphone, plain white wall, a second take"
+  },
+  "own-team.jpg": {
+   "text": "vertical: the owner resting his chin on his hand at a cafe table beside a colleague on a laptop, red patterned window"
+  },
+  "own-typing.jpg": {
+   "text": "vertical close-up: a hand typing on a dark laptop keyboard by a bright window"
+  },
+  "own-writing.jpg": {
+   "text": "vertical close-up: a hand writing with a pen in a notebook by a window, trees outside"
+  }
+ }
+}

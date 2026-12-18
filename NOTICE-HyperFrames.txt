@@ -1,0 +1,9 @@
+The nine hyperframes* folders (hyperframes, hyperframes-animation, hyperframes-audio, hyperframes-cli,
+hyperframes-core, hyperframes-creative, hyperframes-keyframes, hyperframes-registry, hyperframes-studio) are the
+HyperFrames agent skills, copied unmodified from the HyperFrames project (https://github.com/heygen-com/hyperframes).
+In the whole-pack zip they are in skills/; in hyperframes-engine-skills.zip they are in this folder.
+
+They are licensed under the Apache License, Version 2.0. A copy of the licence is in LICENSE-Apache-2.0.txt, next to
+this file (also at https://www.apache.org/licenses/LICENSE-2.0). They are included so the editing skills in this pack
+work out of the box. HyperFrames is a trademark and product of its authors; this pack is not affiliated with them.
+The HyperFrames program itself is not bundled: it runs through `npx hyperframes`, which downloads it from npm.

@@ -1,0 +1,85 @@
+{
+ "about": "New edit's The look step (the owner 2026-11-06: \"copy his step, and mix with our base\", after the engine's The look). The small choice lists the step offers, in our words. The filter is applied at the grade, never as a wash on the previews (the owner: preview colour = the footage's own). Read by web/src/LookParts.tsx; jobs.ts turns the picks into brief lines.",
+ "filters": [
+  {
+   "id": "none",
+   "name": "Original",
+   "line": "Your footage's own colour",
+   "css": "none"
+  },
+  {
+   "id": "warm",
+   "name": "Warm",
+   "line": "A little warmer",
+   "css": "sepia(.18) saturate(1.12) brightness(1.02)"
+  },
+  {
+   "id": "cool",
+   "name": "Cool",
+   "line": "A little cooler",
+   "css": "saturate(.95) hue-rotate(8deg) brightness(1.02)"
+  },
+  {
+   "id": "punch",
+   "name": "Punchy",
+   "line": "More contrast and colour",
+   "css": "contrast(1.14) saturate(1.22)"
+  },
+  {
+   "id": "film",
+   "name": "Film",
+   "line": "Softer contrast, a little grain",
+   "css": "contrast(.92) saturate(.88) sepia(.12) brightness(1.03)"
+  },
+  {
+   "id": "soft",
+   "name": "Soft",
+   "line": "Lighter and gentle",
+   "css": "contrast(.88) brightness(1.06) saturate(.92)"
+  },
+  {
+   "id": "mono",
+   "name": "Black & white",
+   "line": "No colour",
+   "css": "grayscale(1) contrast(1.1)"
+  }
+ ],
+ "sfx": [
+  {
+   "id": "style",
+   "name": "From the style",
+   "line": "The style's own sound effects"
+  },
+  {
+   "id": "off",
+   "name": "Off",
+   "line": "No sound effects"
+  },
+  {
+   "id": "key",
+   "name": "Key moments",
+   "line": "The hook, layout switches and graphics landing"
+  },
+  {
+   "id": "all",
+   "name": "Key moments + caption ticks",
+   "line": "Key moments and a soft tick on the captions"
+  }
+ ],
+ "zoomIntro": [
+  {
+   "id": "none",
+   "name": "None"
+  },
+  {
+   "id": "in",
+   "name": "Zoom in",
+   "line": "Starts on your shot and eases in on your eyes"
+  },
+  {
+   "id": "out",
+   "name": "Zoom out",
+   "line": "Starts close on your eyes and eases back out"
+  }
+ ]
+}

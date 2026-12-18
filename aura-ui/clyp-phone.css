@@ -1,0 +1,211 @@
+/* Clyp on a phone (2026-11-13): body.onPhone, set by clyp-phone.js on a narrow screen and always in the phone app.
+   the owner: "simple and clean, few items". Same Clyp tokens and fonts as the Mac, plus a dark set (html.phDark) for phones
+   in dark mode. Bottom tabs outside a video; Back / Next (or Export) pinned to the bottom inside one. Taps are 44px or
+   more, nothing needs hover, nothing scrolls sideways except the style row, inputs are 16px so iOS doesn't zoom.
+   Also the Mac's Phone page (#/phone, .rm*). Remove this file's <link> in index.html (with clyp-phone.js and
+   clyp-remote-mac.js) to undo. */
+
+/* ---------- the Mac's Phone page */
+.rmPage{max-width:720px}
+.rmCard{margin:0 0 14px;padding:18px 20px}
+.rmRow{display:flex;align-items:center;gap:16px}
+.rmTxt{flex:1;min-width:0}
+.rmTxt b{display:block;font-size:15px}
+.rmLine{margin-top:2px} .rmLine.ok{color:var(--ok)} .rmLine.warn{color:var(--warn)} .rmLine.bad{color:var(--bad)} .rmLine.off{color:var(--dim)}
+.rmNote:empty{display:none} .rmNote{margin-top:10px}
+.rmSwitch{flex:0 0 auto;width:52px;height:30px;border-radius:15px;border:0;background:var(--line2);position:relative;cursor:pointer;padding:0;transition:background .15s}
+.rmSwitch i{position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:left .15s}
+.rmSwitch.on{background:var(--green)} .rmSwitch.on i{left:25px}
+.rmPair{display:flex;gap:20px;align-items:center;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.rmQr{flex:0 0 auto;line-height:0;border:1px solid var(--line);border-radius:12px;padding:6px;background:#fff}
+.rmQr svg{width:220px;height:220px}
+.rmQrTxt{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.rmDev{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.rmDev:first-child{border-top:0}
+.rmList{margin-top:8px} .rmEmpty{padding:8px 0}
+.rmTest{display:inline-block;margin:4px 2px 30px;color:var(--dim)}
+#railPhone.on{background:var(--hover)}
+.phTabs,.phPop,.phBack,.phExp{display:none}
+
+/* ---------- dark (phone only): Clyp's cool greys, the same sky blue */
+:root.phDark{
+  --bg:#0f1114; --side:#121418; --surface:#15181c; --panel:#171a1f; --raised:#1e2228; --hover:#252a31;
+  --line:#262b32; --line2:#363c45; --text:#eef1f5; --muted:#b4bcc7; --dim:#9aa3ae;
+  --aura:#82c8e5; --auraPress:#6dbbdc; --onAura:#0b2230;
+  --selBg:#12303d; --selEdge:#2f6f8c; --selInk:#9fd6ee; --accentInk:#9fd6ee; --blue:#9fd6ee;
+  --green:#3fb36f; --ok:#5fd08f; --okBg:rgba(76,194,122,.14); --warn:#f0c15a; --bad:#ff7b70;
+  --shadow:none; --shadowHover:none; --shadowPop:0 18px 40px rgba(0,0,0,.55); --scrim:rgba(0,0,0,.6); --frameEmpty:#0b0c0e;
+  color-scheme:dark;
+}
+:root.phDark body{background:var(--bg);color:var(--text)}
+:root.phDark .btn.armed{background:#3a2e10;border-color:#6b5520;color:#f6dd9b}
+:root.phDark .card,:root.phDark .scard,:root.phDark .hword,:root.phDark .hcard,:root.phDark .opt,:root.phDark .ftile,:root.phDark .dtile{background:var(--panel)}
+:root.phDark input,:root.phDark textarea,:root.phDark select{background:var(--raised);color:var(--text);border-color:var(--line2)}
+:root.phDark .phOff{background:rgba(15,17,20,.97)}
+:root.phDark .rmQr{background:#fff}
+
+/* ---------- the frame: the whole screen, the notch and the home bar respected */
+body.onPhone{--phPad:16px;--phTabH:64px;--phSafeB:env(safe-area-inset-bottom,0px);height:100dvh;overflow-x:hidden}
+body.onPhone #rail{display:none!important}
+body.onPhone .appcol{grid-template-columns:minmax(0,1fr)!important;width:100%;height:100dvh;min-height:0}
+body.onPhone #view{overflow-x:hidden}
+body.onPhone #view .wrap{padding-left:var(--phPad)!important;padding-right:var(--phPad)!important;max-width:none}
+body.onPhone .btn{min-height:44px;border-radius:12px}
+body.onPhone .btn.sm{min-height:44px}
+body.onPhone input,body.onPhone textarea,body.onPhone select{font-size:16px!important}
+body.onPhone #toast{left:12px!important;right:12px!important;bottom:calc(var(--phTabH) + 12px + var(--phSafeB))!important;transform:none!important;max-width:none!important;z-index:70}
+body.onPhone.phBarOn #toast{bottom:calc(84px + var(--phSafeB))!important}
+body.onPhone header#top{padding-top:env(safe-area-inset-top);min-height:calc(52px + env(safe-area-inset-top));box-sizing:border-box}
+body.onPhone #skipBtn .long{display:none} body.onPhone #skipBtn .short{display:inline}
+body.onPhone *{-webkit-tap-highlight-color:transparent}
+/* outside a video the header is just the name and the Mac's dot: the tabs do the moving around */
+body.onPhone:not(.kf-proj) header#top .picker,body.onPhone:not(.kf-proj) header#top .kfBack,body.onPhone:not(.kf-proj) header#top .fr-back{display:none!important}
+body.onPhone:not(.kf-proj) header#top{padding-left:var(--phPad)}
+
+/* ---------- bottom tabs: Videos · New · Make more · Settings */
+body.onPhone:not(.kf-proj) .phTabs{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;
+  padding:4px 6px var(--phSafeB);background:var(--bg);border-top:1px solid var(--line)}
+:root.phKb body.onPhone .phTabs{display:none!important}
+.phTab{appearance:none;border:0;background:transparent;color:var(--dim);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  min-height:56px;padding:6px 2px;font:600 11.5px/1.2 var(--round);border-radius:12px;cursor:pointer}
+.phTab span:last-child{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.phTab.on{color:var(--accentInk)}
+.phTab[data-k="new"] .phIco{background:var(--aura);color:var(--onAura);border-radius:12px;width:40px;height:30px;display:grid;place-items:center}
+.phTab[data-k="new"] .phIco svg{width:20px;height:20px}
+.phTab:active{background:var(--raised)}
+.phIco{display:inline-grid;place-items:center;line-height:0}
+body.onPhone:not(.kf-proj) #view{padding-bottom:calc(var(--phTabH) + 12px + var(--phSafeB))!important}
+
+/* ---------- Videos: title, + New video, two-line cards */
+body.onPhone.phHomeOn #view .wrap > :not(.phHome){display:none!important}
+.phHome{padding:6px 0 8px}
+.phH1{font:650 26px/1.2 var(--round);letter-spacing:-.02em;margin:10px 0 14px}
+.phNew{width:100%;min-height:56px!important;border-radius:16px!important;font-size:17px;display:flex;align-items:center;justify-content:center;gap:8px}
+.phNew .phIco svg{width:22px;height:22px}
+.phSub{text-align:center;margin:8px 0 18px}
+.phCards{display:flex;flex-direction:column;gap:10px}
+.phCard{display:flex;align-items:center;gap:14px;padding:10px 12px 10px 10px;min-height:84px;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--text);text-decoration:none}
+.phCard:active{background:var(--raised)}
+.phTh{position:relative;flex:0 0 64px;width:64px;height:64px;border-radius:12px;overflow:hidden;background:var(--frameEmpty,#eef0f3)}
+.phTh img{width:100%;height:100%;object-fit:cover;display:block}
+.phTag{position:absolute;left:4px;bottom:4px;font:700 10px/1 var(--round);font-style:normal;padding:3px 5px;border-radius:6px;background:var(--aura);color:var(--onAura)}
+.phTx{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.phTx b{font:650 15.5px/1.3 var(--round);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.phSt{font:500 13px/1.35 var(--round);color:var(--dim);display:flex;align-items:center;gap:6px;min-width:0}
+.phSt i{flex:none;width:7px;height:7px;border-radius:50%;background:var(--line2)}
+.phSt.you i{background:var(--accentInk)} .phSt.work i{background:var(--warn)} .phSt.done i{background:var(--ok)} .phSt.bad i{background:var(--bad)}
+.phSt.done{color:var(--ok)}
+.phCard > .phIco{color:var(--dim);flex:none}
+.phEmpty{padding:18px!important;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.phWait{padding:12px 4px}
+.phTip{display:flex!important;align-items:center;gap:10px;padding:12px 8px 12px 14px!important;margin:0 0 14px!important;border-color:var(--selEdge)!important;background:var(--selBg)!important}
+.phTipTx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px} .phTipTx b{font-size:15px}
+.phTipX{min-width:44px;padding:0!important;color:var(--dim)!important}
+
+/* ---------- a bottom sheet (Make more, the install tip) */
+.phPop{display:flex;position:fixed;inset:0;z-index:90;background:var(--scrim,rgba(21,24,33,.3));align-items:flex-end;opacity:0;transition:opacity .15s}
+.phPop.on{opacity:1}
+.phPopIn{width:100%;background:var(--bg);border-radius:20px 20px 0 0;padding:18px 16px calc(14px + env(safe-area-inset-bottom,0px));max-height:85dvh;overflow:auto;transform:translateY(20px);transition:transform .2s}
+.phPop.on .phPopIn{transform:none}
+.phPopT{display:block;font:650 18px/1.3 var(--round);margin:2px 4px 10px}
+.phPopNote{margin:-4px 4px 12px;color:var(--muted);font-size:14px}
+.phPopRows{display:flex;flex-direction:column;gap:8px}
+.phRow{appearance:none;display:flex;align-items:center;gap:12px;width:100%;min-height:64px;padding:10px 12px 10px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--text);text-align:left;font:inherit;cursor:pointer}
+.phRow > span:first-child{flex:1;display:flex;flex-direction:column;gap:2px} .phRow b{font:650 16px/1.3 var(--round)} .phRow small{color:var(--dim);font-size:13px}
+.phRow:active{background:var(--raised)}
+.phPopX{width:100%;margin-top:10px;min-height:50px!important}
+.phSteps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.phSteps li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;line-height:1.45}
+.phSteps li > i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--selBg);color:var(--selInk);font:700 14px/28px var(--round);font-style:normal;text-align:center}
+.phSteps .phIco{vertical-align:-5px;color:var(--accentInk)} .phSteps .phIco svg{width:20px;height:20px}
+
+/* ---------- the step bar: "Step 3 of 6 · Hook" over plain dots */
+body.onPhone.kf-proj #stages{position:relative;height:auto!important;padding:30px var(--phPad) 10px!important;overflow:visible!important}
+body.onPhone .phStep{position:absolute;top:8px;left:var(--phPad);right:var(--phPad);font:650 13px/1.3 var(--round);color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.onPhone.kf-proj #stages a{min-width:0!important;height:14px!important;padding:0!important;font-size:0!important;gap:0!important}
+body.onPhone.kf-proj #stages a::before{top:6px!important}
+body.onPhone.kf-proj #stages a b{width:12px!important;height:12px!important;min-width:12px!important;font-size:0!important;line-height:0!important;border-width:1.5px!important;box-shadow:0 0 0 3px var(--kf-panel,#fff)!important}
+body.onPhone.kf-proj #stages a.cur b{width:14px!important;height:14px!important;min-width:14px!important;margin-top:-1px}
+body.onPhone.kf-pv #stages{padding-right:var(--phPad)!important}
+body.onPhone.kf-proj{--nav:auto}
+
+/* ---------- Back / Next pinned to the bottom (Export on Preview), above the keyboard when it's open */
+body.onPhone.phBarOn .frBar{display:flex!important;position:fixed;left:0;right:0;bottom:var(--kb,0px);z-index:50;min-height:0!important;gap:8px!important;
+  padding:10px 12px calc(10px + var(--phSafeB))!important;background:var(--bg)!important;border-top:1px solid var(--line)!important}
+:root.phKb body.onPhone.phBarOn .frBar{padding-bottom:10px!important}
+body.onPhone.phBarOn .frBar .frProg,body.onPhone.phBarOn .frBar .spacer{display:none!important}
+body.onPhone.phBarOn .phBack{display:inline-flex;flex:none;align-items:center;justify-content:center;gap:2px;min-width:52px;height:50px!important;padding:0 12px 0 8px!important;border-radius:14px!important}
+body.onPhone.phBarOn .phBack span:not(.phIco){font-size:15px}
+body.onPhone.phBarOn .frBar #nextBtn,body.onPhone.phBarOn .phExp{flex:1;min-width:0;height:50px!important;border-radius:14px!important;font:650 16px/1.2 var(--round)!important;padding:0 12px!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body.onPhone.phBarOn .phExp{display:block}
+body.onPhone.phBarOn .phExp.hidden{display:none}
+body.onPhone.phBarOn .frBar #skipBtn{height:50px!important;border-radius:14px!important;padding:0 12px!important;flex:none;font-size:14px!important}
+@media (max-width:380px){body.onPhone.phBarOn .phBack span:not(.phIco){display:none} body.onPhone.phBarOn .phBack{padding:0!important}}
+body.onPhone.phBarOn #view{padding-bottom:calc(84px + var(--phSafeB))!important}
+body.onPhone .visSide{display:none!important}
+body.onPhone.fr-bar .visSide{bottom:auto!important}
+
+/* ---------- Style: the templates swipe sideways, one big card at a time */
+body.onPhone .styleGrid{display:flex!important;gap:12px!important;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;
+  margin:0 calc(-1 * var(--phPad));padding:4px var(--phPad) 12px;scroll-padding:0 var(--phPad);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+body.onPhone .styleGrid::-webkit-scrollbar{display:none}
+body.onPhone .styleGrid > .scard{flex:0 0 min(74vw,300px);scroll-snap-align:center;scroll-snap-stop:always}
+body.onPhone .styleGrid.wide > .scard{flex-basis:min(86vw,360px)}
+body.onPhone .scard .art{aspect-ratio:9/13}
+body.onPhone .scard .art video.phLoop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .2s;pointer-events:none}
+body.onPhone .scard .art video.phLoop.on{opacity:1}
+body.onPhone .scard > video:not(.phLoop),body.onPhone .scard .art > video:not(.phLoop){display:none!important}                 /* the Mac's hover clip: the phone plays its own */
+body.onPhone .scard .sb{padding:12px 14px 14px}
+body.onPhone .scard .sn{font-size:16px}
+body.onPhone .scard .sd{font-size:13.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+
+/* ---------- Preview & export: one column, the player full width, Export pinned to the bottom */
+body.onPhone.kf-pv #view,body.onPhone.kf-pv .rvWrap{height:auto!important;min-height:0!important;overflow:visible!important;display:block!important}
+body.onPhone.kf-pv #view{overflow-y:auto!important}
+body.onPhone .rvWrap > .phFiles{margin:12px var(--phPad) 4px!important}
+body.onPhone .rvBar{display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important;height:auto!important;padding:10px var(--phPad)!important;align-items:stretch}
+body.onPhone .rvBar .hist{grid-column:1/-1;display:flex!important;flex-direction:row!important;flex-wrap:wrap;gap:6px;position:static!important;width:auto!important;height:auto!important}
+body.onPhone .rvBar .hist > *{min-height:40px}
+body.onPhone .rvBar .spacer{display:none}
+body.onPhone .rvBar > .btn{width:100%;min-height:52px;font-size:16px;white-space:normal;grid-column:1/-1}
+body.onPhone.phBarOn .rvBar > .btn.primary{display:none!important}                 /* it's in the bottom bar (clyp-phone.js presses it) */
+body.onPhone .rvBar > .btn.quiet,body.onPhone .rvBar details.expDrop{display:none!important}   /* other editing apps and the file list: Mac only (the files are above) */
+body.onPhone .pvMore{display:flex!important;flex-wrap:wrap;gap:8px;padding:4px var(--phPad) 12px!important;height:auto!important;align-items:center}
+body.onPhone .pvMore > span{flex:0 0 100%}
+body.onPhone .pvMore .btn{flex:1}
+body.onPhone iframe.rvFrame{display:block;width:100%!important;height:calc(100dvh - 40px)!important;min-height:620px;border:0}
+body.onPhone.kf-pv{overflow-y:auto!important;height:auto!important}
+body.onPhone.kf-pv .appcol{height:auto!important;min-height:100dvh}
+
+/* ---------- finished videos: two-line rows with Save / Share */
+.phFiles{padding:14px 16px!important;margin:0 0 16px!important}
+.phFiles.hidden{display:none!important}
+.phFilesT{display:block;font-size:15px;margin-bottom:2px}
+.phFilesSub{display:block;margin-bottom:6px}
+.phFile{display:flex;align-items:center;gap:8px;padding:10px 0;border-top:1px solid var(--line)}
+.phFilesSub + .phFile{border-top:0}
+.phFileTxt{flex:1;min-width:0;display:flex;flex-direction:column}
+.phFileTxt b{font-size:14px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.phFile .btn{flex:0 0 auto;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:64px}
+.phShare .phIco svg{width:18px;height:18px}
+
+/* ---------- upload progress, "Mac offline", Settings */
+.phSheet{position:fixed;left:12px;right:12px;bottom:calc(var(--phTabH,0px) + 12px + env(safe-area-inset-bottom,0px));z-index:60;background:var(--surface,#fff);border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:var(--shadowPop)}
+.phProgT{font-weight:650;font-size:14px;margin-bottom:10px}
+.phProg{height:8px;border-radius:4px;background:var(--raised);overflow:hidden} .phProg i{display:block;height:100%;width:0;background:var(--aura);transition:width .3s}
+.phOff{position:fixed;inset:0;z-index:95;background:rgba(255,255,255,.97);display:flex;align-items:center;justify-content:center;padding:24px}
+.phOffIn{max-width:420px;width:100%} .phOffIn b{display:block;font-size:24px;line-height:1.25;margin-bottom:10px} .phOffIn p{color:var(--muted);margin:0 0 24px}
+.phBig{width:100%;min-height:56px;font-size:17px}
+.phSet{padding-bottom:12px}
+.phSetCard{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:16px!important;margin:0 0 12px!important}
+.phSetCard > b{font-size:15px}
+.phSeg{display:flex;width:100%;gap:6px}
+.phSeg button{flex:1;min-height:44px;border-radius:12px;font-size:15px}
+.phOut{color:var(--bad)!important}
+.phSetFoot{margin:8px 4px 0}
+
+/* Mac-only buttons in the phone app */
+body.remote .finder,body.remote .fr-q.finder{display:none!important}
+/* the top bar's back arrow and the Clyp logo: thumb-sized taps (the logo goes to Videos) */
+body.onPhone header#top .frBack{width:44px!important;height:44px!important;min-width:44px}
+body.onPhone header#top a.brand{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;flex:none}

@@ -1,0 +1,5 @@
+#!/bin/bash
+# clyp-at <video id> <seconds|m:ss> — what is on screen and in the ear at one moment of a video (aura-ui/chief-at.js): the
+# caption, picture, graphic, sound and music with their ids, the words said around it, the scene. For the owner's notes at a time
+# ("at 11 seconds, fix that"). chief-api.js allows only "Bash(clyp-at:*)". Reads only.
+exec "${CLYP_NODE:-node}" "$(dirname "$0")/chief-tool.mjs" at "$@"
