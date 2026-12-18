@@ -21,7 +21,7 @@ the untouched footage), start `review_wait.py` from the same folder in the backg
 (`http://localhost:4190/v2/?r=<n>#<id>`) in Claude's built-in browser pane. The creator leaves timestamped notes there:
 apply them, re-render the preview, register it again and reply on each note. Render the final (and any phone copy)
 only after they approve. Follow `edit-review` for the details; the delivery steps below come after approval. **A creator's first edit in this style is always reviewed in Edit Review, whatever the review answer in their setup says**: they need to see how it works and steer it. A "render the final straight away" answer only applies from their second edit on. Edits
-made inside Clyp use the Studio's own Preview stage instead.
+made inside Edit Studio use the Studio's own Preview stage instead.
 
 ## Step 0: setup gate (every session, before anything else)
 
@@ -236,7 +236,7 @@ raw file, and render one reel at a time.
 Changing a finished reel: copy `build.py` to `build_vN.py` first, edit, re-run step 8 with a new suffix. The creator
 compares versions.
 
-## In Clyp
+## In Edit Studio
 
 The Studio has already made the cut and the camera layers, so steps 1-3 are skipped: never transcribe or cut again. `<proj>` = the
 Studio's project folder, `OUT` = a folder for this reel next to the Studio's footage (`<media dir>/<id>/reel`).
@@ -244,6 +244,9 @@ Studio's project folder, `OUT` = a folder for this reel next to the Studio's foo
 - **`cut` `next`**, once the footage is ready: `python3 $S/studio_layers.py <proj> $W "$OUT"` (`cam_top.mp4` = the Studio's silent
   `cam_split.mp4` with the cut's voice, `cam_full.mp4`, the cut-out, `$W/edl.json`, `$W/cut/words.json`), then steps 4-6. Plan one
   `visuals.json` slot per block's graphic (`layout` `full`, `split` or `anim`), each with at least two other graphics.
+  **Every option shows its picture** (Jet 2026-12-19: "these aren't working, show properly"): each one carries a real `thumb`
+  (or `src`), the built frame for the graphic you chose and the asset search's page + PNG for the others, never a name alone.
+  If the picture search isn't ready (`library/brain/.venv` missing), run `tools/setup-brain.sh` first (about a minute), then plan.
 - **The hook**: the brief's two lines go in `K.hook(line1, line2, out)`, and `build.py` always runs as `STUDIO_PROJECT=<proj> python3 build.py`: the hook then draws the style the creator picked on The look (`white-block`, the default and the approved look; `block-accent`, `glass-pill`, `serif-headline`, `stacked-caps`, `lower-box`, or `none` for no hook), with their hook options, a moved hook and the bracket line. By hand: `K.hook(a, b, out, style="glass-pill", opts={"tint": "dark"}, pos={"x": 0.5, "y": 0.2})`. The brief's caption, sound and layout lines win over the defaults here.
 - **Preview**: step 7, then `QUALITY=draft $S/09_render.sh <project> "$OUT" "<Title>" " (prev - no SFX)"` and `python3 mix.py "$OUT" "<Title>" prev [music] [start]`.
   Scale the mix to 720x1280 for `preview.json`. `build.py` writes `events.json` in the project (captions, hook, sound effects and one

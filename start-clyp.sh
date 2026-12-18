@@ -62,6 +62,13 @@ if [ -n "$L" ] && C=$(cmd_of "$L") && echo "$C" | grep -q 'aura-ui/serve\.js' &&
   stop_pid "$L"
 fi
 
+# The picture search (library/brain) must be set up, or Claude plans each picture option as a name with no picture (a test
+# copy started without install.sh, 2026-12-19: 27 options, none with a preview). Set up here once, in the background (~1 min).
+if [ ! -e "$DIR/library/brain/.venv/bin/python" ] && [ -f "$DIR/tools/setup-brain.sh" ]; then
+  BPY=""; [ -x "$DIR/runtime/bin/python3" ] && BPY="$DIR/runtime/bin/python3"; [ -n "$WIN" ] && [ -f "$DIR/runtime/python/python.exe" ] && BPY="$DIR/runtime/python/python.exe"
+  if [ -n "$BPY" ]; then echo "Setting up the picture search in the background (about a minute)."
+    CLYP_HOME="$DIR" CLYP_PYTHON="$BPY" bg "$STUDIO_HOME/picture-search-setup.log" bash "$DIR/tools/setup-brain.sh"; fi
+fi
 PORT="$EP" CLYP_UI_PORT="$UP" bash "$HOME/.claude/skills/edit-studio/scripts/start_studio.sh" --no-open \
   || { echo "FAILED: the editing engine didn't start."; exit 1; }
 if ! up "$UP"; then
