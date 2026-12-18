@@ -244,13 +244,15 @@ Studio's project folder, `OUT` = a folder for this reel next to the Studio's foo
 - **`cut` `next`**, once the footage is ready: `python3 $S/studio_layers.py <proj> $W "$OUT"` (`cam_top.mp4` = the Studio's silent
   `cam_split.mp4` with the cut's voice, `cam_full.mp4`, the cut-out, `$W/edl.json`, `$W/cut/words.json`), then steps 4-6. Plan one
   `visuals.json` slot per block's graphic (`layout` `full`, `split` or `anim`), each with at least two other graphics.
-  **Three options on every moment, each with its picture, from what Clyp already has** (Jet 2026-12-19: "need to show 3 option
-  variations for all ... with what it has"; "these aren't working, show properly"): every slot has exactly 3 options (the one you
-  chose + 2 real alternatives) made from the pack's own library, kit graphics and asset search, never a paid generator, and each carries a real `thumb`.
-  **A pack with `library/offer-only.json`** (Clyp v0.5): its `only` list (the kit animations it ships) is the WHOLE choice: every option
-  on every moment is one of those pieces (different pieces, or one piece with different words), with no web search, no other library
-  piece and no hand-made page. Make each with `aura-library/scripts/lib_option.py` (the kit piece as a page + PNG thumb, with your words)
-  (or `src`), the built frame for the graphic you chose and the asset search's page + PNG for the others, never a name alone.
+  **One moment, three style variations** (Jet 2026-12-19: "those variations should be one moment for three different style
+  variations ... right now it's showing three different moments"; "need to show 3 option variations for all ... with what it
+  has"): every slot has exactly 3 options showing the SAME idea with the SAME words on screen (the line's meaning, written once),
+  only the style differs. Option 1 = the template's own graphic as built (its real frame); options 2 and 3 = those same words in
+  two different animations. Never three different ideas, scenes or texts for one moment. Every option carries a real `thumb`
+  that opens. **A pack with `library/offer-only.json`** (Clyp v0.5): options 2-3 come only from its `only` list (the kit
+  animations it ships), each made with `aura-library/scripts/lib_option.py` (the kit piece as a page + PNG thumb, with the
+  moment's words); no web search, no other library piece, no hand-made page. **Before handing Visuals over, run
+  `python3 <studio>/scripts/options_check.py <proj>`; fix every FAIL (COUNT, NO PREVIEW, NOT OFFERED) and run it again.**
   If the picture search isn't ready (`library/brain/.venv` missing), run `tools/setup-brain.sh` first (about a minute), then plan.
 - **The hook**: the brief's two lines go in `K.hook(line1, line2, out)`, and `build.py` always runs as `STUDIO_PROJECT=<proj> python3 build.py`: the hook then draws the style the creator picked on The look (`white-block`, the default and the approved look; `block-accent`, `glass-pill`, `serif-headline`, `stacked-caps`, `lower-box`, or `none` for no hook), with their hook options, a moved hook and the bracket line. By hand: `K.hook(a, b, out, style="glass-pill", opts={"tint": "dark"}, pos={"x": 0.5, "y": 0.2})`. The brief's caption, sound and layout lines win over the defaults here.
 - **Preview**: step 7, then `QUALITY=draft $S/09_render.sh <project> "$OUT" "<Title>" " (prev - no SFX)"` and `python3 mix.py "$OUT" "<Title>" prev [music] [start]`.
