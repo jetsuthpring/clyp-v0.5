@@ -251,7 +251,11 @@ Studio's project folder, `OUT` = a folder for this reel next to the Studio's foo
   two different animations. Never three different ideas, scenes or texts for one moment. Every option carries a real `thumb`
   that opens. **A pack with `library/offer-only.json`** (Clyp v0.5): options 2-3 come only from its `only` list (the kit
   animations it ships), each made with `aura-library/scripts/lib_option.py` (the kit piece as a page + PNG thumb, with the
-  moment's words); no web search, no other library piece, no hand-made page. **Before handing Visuals over, run
+  moment's words); no web search, no other library piece, no hand-made page. **The three must look different at a glance**
+  (Jet 2026-12-19: "why its all look same pattern, play around so they think its different"): options 2 and 3 come from two
+  different look families (rows = steps/checklist, stack = notifications, number = counter, words = hook-box, card = offer,
+  split = versus), never two row lists on one moment; vary the light/dark ground, the size and where it sits; and no piece
+  sits on two moments in a row, so the whole video rotates through the set. **Before handing Visuals over, run
   `python3 <studio>/scripts/options_check.py <proj>`; fix every FAIL (COUNT, NO PREVIEW, NOT OFFERED) and run it again.**
   If the picture search isn't ready (`library/brain/.venv` missing), run `tools/setup-brain.sh` first (about a minute), then plan.
 - **The hook**: the brief's two lines go in `K.hook(line1, line2, out)`, and `build.py` always runs as `STUDIO_PROJECT=<proj> python3 build.py`: the hook then draws the style the creator picked on The look (`white-block`, the default and the approved look; `block-accent`, `glass-pill`, `serif-headline`, `stacked-caps`, `lower-box`, or `none` for no hook), with their hook options, a moved hook and the bracket line. By hand: `K.hook(a, b, out, style="glass-pill", opts={"tint": "dark"}, pos={"x": 0.5, "y": 0.2})`. The brief's caption, sound and layout lines win over the defaults here.

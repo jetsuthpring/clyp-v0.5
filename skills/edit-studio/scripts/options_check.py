@@ -31,6 +31,18 @@ for i, s in enumerate(slots, 1):
         lib = x.get("libraryId") or x.get("asset")
         if only is not None and k > 1 and lib not in only:
             bad.append(f"NOT OFFERED {at} option {k}: {lib or 'not a pack animation'} (use one of {sorted(only)})")
+# Jet 2026-12-19 ("why its all look same pattern, play around so they think its different"): the styles on one moment come
+# from different look families, and the same piece doesn't sit on two moments in a row.
+FAMILY = {"kit:steps": "rows", "kit:checklist": "rows", "kit:notifications": "stack", "kit:counter": "number",
+          "kit:hook-box": "words", "kit:offer": "card", "kit:versus": "split"}
+prev = set()
+for i, s in enumerate(slots, 1):
+    libs = [x.get("libraryId") or x.get("asset") for x in (s.get("options") or [])[1:]]
+    fams = [FAMILY.get(l, l) for l in libs if l]
+    at = f"moment {i} ({s.get('t0', 0):.1f}s)"
+    if len(fams) != len(set(fams)): bad.append(f"SAME LOOK {at}: {libs} look alike (pick two different families: {sorted(set(FAMILY.values()))})")
+    if prev & set(libs): bad.append(f"REPEAT {at}: {sorted(prev & set(libs))} was also on the moment before")
+    prev = set(libs)
 for b in bad: print("FAIL", b)
 print(f"{'FAIL' if bad else 'PASS'}: {len(slots)} moments checked, {len(bad)} problem(s)")
 sys.exit(1 if bad else 0)
