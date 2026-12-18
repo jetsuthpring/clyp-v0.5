@@ -8,6 +8,10 @@ Clyp is a video editor you drive by talking to Claude. v0.5 is a small test pack
 Head** (short vertical talking-head reels with clean captions that stay off your face), plus Clyp's web app for your
 videos, templates, gallery and settings. Transcription runs locally on your computer.
 
+> **⚠️ Not open source. No cloning, forking, copying, re-uploading or reselling.** Clyp is owned by Jet (AI for Burma).
+> You may download it from the official [Releases](../../releases/latest) page and use it yourself; nothing else is
+> allowed without written permission. See [LICENSE](LICENSE).
+
 ## Install
 
 Download the zip for your computer from **[Releases](../../releases/latest)**. It carries everything Clyp needs
@@ -34,4 +38,4 @@ they are too big for git. `windows/` holds the Windows installer files.
 
 - **Telegram:** [t.me/learnwithjet](https://t.me/learnwithjet)
 
-© Jet, AI for Burma. All rights reserved.
+© 2026 Jet, AI for Burma. All rights reserved. Proprietary: see [LICENSE](LICENSE).
