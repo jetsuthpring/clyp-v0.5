@@ -244,7 +244,9 @@ Studio's project folder, `OUT` = a folder for this reel next to the Studio's foo
 - **`cut` `next`**, once the footage is ready: `python3 $S/studio_layers.py <proj> $W "$OUT"` (`cam_top.mp4` = the Studio's silent
   `cam_split.mp4` with the cut's voice, `cam_full.mp4`, the cut-out, `$W/edl.json`, `$W/cut/words.json`), then steps 4-6. Plan one
   `visuals.json` slot per block's graphic (`layout` `full`, `split` or `anim`), each with at least two other graphics.
-  **Every option shows its picture** (Jet 2026-12-19: "these aren't working, show properly"): each one carries a real `thumb`
+  **Three options on every moment, each with its picture, from what Clyp already has** (Jet 2026-12-19: "need to show 3 option
+  variations for all ... with what it has"; "these aren't working, show properly"): every slot has exactly 3 options (the one you
+  chose + 2 real alternatives) made from the pack's own library, kit graphics and asset search, never a paid generator, and each carries a real `thumb`
   (or `src`), the built frame for the graphic you chose and the asset search's page + PNG for the others, never a name alone.
   If the picture search isn't ready (`library/brain/.venv` missing), run `tools/setup-brain.sh` first (about a minute), then plan.
 - **The hook**: the brief's two lines go in `K.hook(line1, line2, out)`, and `build.py` always runs as `STUDIO_PROJECT=<proj> python3 build.py`: the hook then draws the style the creator picked on The look (`white-block`, the default and the approved look; `block-accent`, `glass-pill`, `serif-headline`, `stacked-caps`, `lower-box`, or `none` for no hook), with their hook options, a moved hook and the bracket line. By hand: `K.hook(a, b, out, style="glass-pill", opts={"tint": "dark"}, pos={"x": 0.5, "y": 0.2})`. The brief's caption, sound and layout lines win over the defaults here.
