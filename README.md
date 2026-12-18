@@ -1,5 +1,9 @@
 # Clyp v0.5
 
+**Made by Jet · [AI for Burma](https://t.me/learnwithjet)**
+
+👉 **Join the Telegram channel: [t.me/learnwithjet](https://t.me/learnwithjet)** for updates, new templates and help.
+
 Clyp is a video editor you drive by talking to Claude. v0.5 is a small test pack: one editing template, **UI Talking
 Head** (short vertical talking-head reels with clean captions that stay off your face), plus Clyp's web app for your
 videos, templates, gallery and settings. Transcription runs locally on your computer.
@@ -25,3 +29,9 @@ line saying which one.
 The pack's own files: the web app (`aura-ui/`), the editing skills (`skills/`), the picture library (`library/`) and the
 setup scripts. The bundled programs (`runtime/`) and the picture-search models are only in the release zips, because
 they are too big for git. `windows/` holds the Windows installer files.
+
+## Follow AI for Burma
+
+- **Telegram:** [t.me/learnwithjet](https://t.me/learnwithjet)
+
+© Jet, AI for Burma. All rights reserved.
